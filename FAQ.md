@@ -35,6 +35,38 @@ System => Backup/Flash Firmware
 ![image](https://user-images.githubusercontent.com/64090632/141359903-58c2f4ac-5078-4927-86e1-619a49d883fd.png)
 
 
+***
+
+### У меня не ставятся пакеты или установились не все пакеты
+**Если наблюдаете проблемы с установкой пакетов и что-то не установилось, то выяснить это можно, записав установку в лог. Файлик с логами "basic_installation.log" будет находиться в папке /mnt.**
+
+```
+wget https://raw.githubusercontent.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/main/scripts/initial_installation_for_openwrt.sh -O - | sh > /mnt/basic_installation.log 2>&1
+```
+
+***
+
+
+## Есть два способа мониторить установку в реальном времени, через одну консоль или через две
+
+**Вариант 1. Вывод информации через одну консоль**
+
+```
+wget https://raw.githubusercontent.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/main/scripts/initial_installation_for_openwrt.sh -O - | sh 2>&1 | tee /mnt/basic_installation.log 
+```
+
+***
+
+**Вариант 2. Вывод информации через две консоли**
+
+Запускаем на первой консоли
+```
+wget https://raw.githubusercontent.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/main/scripts/initial_installation_for_openwrt.sh -O - | sh > /mnt/basic_installation.log 2>&1
+```
+
+Запускаем на второй консоли
+```
+tail -f /mnt/basic_installation.log 2>&1
 
 
 
