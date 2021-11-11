@@ -1,1 +1,1 @@
-Welcome to the Openwrt-scripts-for-gateway-zhwg11lm wiki!
+Здесь будут ответы на часто задаваемые вопросы
