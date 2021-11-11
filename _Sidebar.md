@@ -1,3 +1,3 @@
-###  Обновление\даунгрейд OpenWRT
-###  Установка HomeAssistant
-###  FAQ
+[Обновление\даунгрейд OpenWRT](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki#Обновлениедаунгрейд-openwrt)
+Установка HomeAssistant
+FAQ
