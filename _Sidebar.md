@@ -1,13 +1,14 @@
 ###  Обновление\даунгрейд OpenWRT
+Обновляем\даунгрейд OpenWRT на шлюзах
 * [Xiaomi DGNWG05LM](https://github.com/DivanX10/Openwrt-scripts-for-gateway-dgnwg05lm)
 * [Aqara ZHWG11LM](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm)
 
 ###  Установка HomeAssistant
+Cкрипты для установки и удаления Home Assistant, а также создания бэкапа
 [Установка, удаление и бэкап Home Assistant](https://github.com/DivanX10/OpenWRT-and-Home-Assistant)
 
 ###  FAQ
 Здесь вы сможете найти ответы на часто задаваемые вопросы
-
 
 * [Где взять прошивки для модуля zigbee?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Где-взять-прошивки-для-модуля-zigbee%3F)
 * [Если сбросил шлюз к заводским настройкам, нужно ли делать Erase PDM?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Если-сбросил-шлюз-к-заводским-настройкам,-нужно-ли-делать-Erase-PDM%3F)
