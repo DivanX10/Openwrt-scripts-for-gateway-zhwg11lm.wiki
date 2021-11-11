@@ -1,5 +1,4 @@
 ###  Обновление\даунгрейд OpenWRT
-Обновляем\даунгрейд OpenWRT на шлюзах
 * [Xiaomi DGNWG05LM](https://github.com/DivanX10/Openwrt-scripts-for-gateway-dgnwg05lm)
 * [Aqara ZHWG11LM](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm)
 
