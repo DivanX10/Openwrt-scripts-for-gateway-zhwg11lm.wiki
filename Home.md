@@ -3,9 +3,7 @@
 * [Aqara ZHWG11LM](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm)
 
 ###  Установка HomeAssistant
-Cкрипты для установки и удаления Home Assistant, а также создания бэкапа
-
-[Установка, удаление и бэкап Home Assistant](https://github.com/DivanX10/OpenWRT-and-Home-Assistant)
+Cкрипты для установки и удаления Home Assistant, а также создания бэкапа находятся [здесь](https://github.com/DivanX10/OpenWRT-and-Home-Assistant)
 
 ###  FAQ
 Здесь вы сможете найти ответы на часто задаваемые вопросы
