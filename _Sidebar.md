@@ -1,6 +1,6 @@
 # Обновление\даунгрейд OpenWRT
-1
-2
+* [Xiaomi DGNWG05LM](https://github.com/DivanX10/Openwrt-scripts-for-gateway-dgnwg05lm)
+* [Aqara ZHWG11LM](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm)
 
 # Установка HomeAssistant
 1
