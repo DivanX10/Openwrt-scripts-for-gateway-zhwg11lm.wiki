@@ -1,3 +1,27 @@
-* [Обновление\даунгрейд OpenWRT](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki#Обновлениедаунгрейд-openwrt)
-* [Установка HomeAssistant](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki#Обновлениедаунгрейд-openwrt)
-* [FAQ](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki#faq)
+<details>
+  <summary>Обновление\даунгрейд OpenWRT</summary>
+
+* [Xiaomi DGNWG05LM](https://github.com/DivanX10/Openwrt-scripts-for-gateway-dgnwg05lm)
+
+* [Aqara ZHWG11LM](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm)
+</details>
+
+<details>
+  <summary>Установка HomeAssistant</summary>
+
+* [Cкрипты](https://github.com/DivanX10/OpenWRT-and-Home-Assistant)
+</details>
+
+<details>
+  <summary>FAQ</summary>
+
+1. [Если сбросил шлюз к заводским настройкам, нужно ли делать Erase PDM?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Если-сбросил-шлюз-к-заводским-настройкам,-нужно-ли-делать-Erase-PDM%3F)
+1. [При установке базовых пакетов возникают ошибки](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/При-установке-базовых-пакетов-возникают-ошибки)
+1. [У меня не ставятся пакеты или установились не все пакеты](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/У-меня-не-ставятся-пакеты-или-установились-не-все-пакеты)
+1. [Установил mosquitto, а подключиться через MQTT Explorer к mqtt не могу](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Установил-mosquitto,-а-подключиться-через-MQTT-Explorer-к-mqtt-не-могу)
+1. [MQTT-мост](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/MQTT-мост)
+1. [Где взять прошивки для модуля zigbee?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Где-взять-прошивки-для-модуля-zigbee%3F)
+1. [Установил zigbee2mqtt. Не работает веб страница zigbee2mqtt](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Установил-zigbee2mqtt.-Не-работает-веб-страница-zigbee2mqtt)
+1. [Ведение журнала отладки Zigbee herdsman. Как получить лог zigbee herdsman?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Ведение-журнала-отладки-Zigbee-herdsman.-Как-получить-лог-zigbee-herdsman%3F)
+1. [Чем отличается Erase PDM от Soft reset?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Чем-отличается-Erase-PDM-от-Soft-reset%3F)
+</details>
