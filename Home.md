@@ -15,3 +15,4 @@ Cкрипты для установки и удаления Home Assistant, а �
 * [Установил mosquitto, а подключиться через MQTT Explorer к mqtt не могу](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Установил-mosquitto,-а-подключиться-через-MQTT-Explorer-к-mqtt-не-могу)
 * [Установил zigbee2mqtt. Не работает веб страница zigbee2mqtt](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Установил-zigbee2mqtt.-Не-работает-веб-страница-zigbee2mqtt)
 * [MQTT-мост](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/MQTT-мост)
+* [11](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Ведение-журнала-отладки-Zigbee-herdsman.-Как-получить-лог-zigbee-herdsman%3F)
