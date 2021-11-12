@@ -24,4 +24,5 @@
 1. [Установил zigbee2mqtt. Не работает веб страница zigbee2mqtt](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Установил-zigbee2mqtt.-Не-работает-веб-страница-zigbee2mqtt)
 1. [Ведение журнала отладки Zigbee herdsman. Как получить лог zigbee herdsman?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Ведение-журнала-отладки-Zigbee-herdsman.-Как-получить-лог-zigbee-herdsman%3F)
 1. [Чем отличается Erase PDM от Soft reset?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Чем-отличается-Erase-PDM-от-Soft-reset%3F)
+1. [Как шлюз перевести в режим роутера или в режим координатора?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Как-шлюз-перевести-в-режим-роутера-или-в-режим-координатора%3F)
 </details>
