@@ -14,3 +14,5 @@ ZIGBEE2MQTT_DATA=/etc/zigbee2mqtt/ DEBUG=zigbee-herdsman* node /opt/zigbee2mqtt/
 4) Добавляем устройство в zigbee2mqtt
 5) Смотрим в лог z2m.log, который находится по пути /tmp/log/z2m.log
 
+
+Дополнительная информация про [Zigbee-herdsman debug logging](https://www.zigbee2mqtt.io/guide/usage/debug.html#enabling-logging)
