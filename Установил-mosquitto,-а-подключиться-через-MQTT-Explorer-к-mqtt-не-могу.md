@@ -2,9 +2,10 @@
 
 Подробно про authentication methods можете прочитать [здесь](https://mosquitto.org/documentation/authentication-methods/)
 
-Необходимо дописать в файлик mosquitto.conf, находящемся по адресу /etc/mosquitto/mosquitto.conf две строчки. Добавить можно просто в самом верху
+Необходимо дописать в файлик mosquitto.conf, находящемся по адресу /etc/mosquitto/mosquitto.conf две строчки. Добавить можно, просто в самом верху
 
-* listener 1883
-* allow_anonymous true
-
+```
+listener 1883
+allow_anonymous true
+```
 
