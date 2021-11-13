@@ -2,8 +2,10 @@
 * [Xiaomi DGNWG05LM](https://github.com/DivanX10/Openwrt-scripts-for-gateway-dgnwg05lm)
 * [Aqara ZHWG11LM](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm)
 
-###  Установка HomeAssistant
-Cкрипты для установки и удаления Home Assistant, а также создания бэкапа находятся [здесь](https://github.com/DivanX10/OpenWRT-and-Home-Assistant)
+###  HomeAssistant и полезные интеграции
+* Cкрипты для установки и удаления Home Assistant, а также создания бэкапа находятся [здесь](https://github.com/DivanX10/OpenWRT-and-Home-Assistant)
+* Интеграция [Updater for Home Assistant](https://github.com/AlexxIT/Updater)
+* Интеграция [Облачный Yandex Smart Home](https://github.com/dmitry-k/yandex_smart_home)
 
 ###  FAQ
 Здесь вы сможете найти ответы на часто задаваемые вопросы
