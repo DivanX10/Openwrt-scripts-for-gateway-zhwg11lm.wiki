@@ -8,6 +8,7 @@ Cкрипты для установки и удаления Home Assistant, а �
 ###  FAQ
 Здесь вы сможете найти ответы на часто задаваемые вопросы
 
+1. [Какой шлюз я могу взять, чтобы залить OpenWRT?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Какой-шлюз-я-могу-взять,-чтобы-залить-OpenWRT%3F)
 1. [Если сбросил шлюз к заводским настройкам, нужно ли делать Erase PDM?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Если-сбросил-шлюз-к-заводским-настройкам,-нужно-ли-делать-Erase-PDM%3F)
 1. [При установке базовых пакетов возникают ошибки](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/При-установке-базовых-пакетов-возникают-ошибки)
 1. [У меня не ставятся пакеты или установились не все пакеты](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/У-меня-не-ставятся-пакеты-или-установились-не-все-пакеты)
