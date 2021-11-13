@@ -7,9 +7,11 @@
 </details>
 
 <details>
-  <summary>Установка HomeAssistant</summary>
+  <summary>HomeAssistant и интеграции</summary>
 
 * [Cкрипты](https://github.com/DivanX10/OpenWRT-and-Home-Assistant)
+* Интеграция [Updater for Home Assistant](https://github.com/AlexxIT/Updater)
+* Интеграция [Облачный Yandex Smart Home](https://github.com/dmitry-k/yandex_smart_home)
 </details>
 
 <details>
