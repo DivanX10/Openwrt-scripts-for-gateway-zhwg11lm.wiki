@@ -34,3 +34,5 @@ nano /etc/lumimqtt.json
 ```
 
 Перезагружаем шлюз и после в Home Assistant появится управление подсветкой шлюза
+
+![Gateway Home Assistant](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/blob/main/image/Gateway%20Home%20Assistant.jpg)
