@@ -26,4 +26,5 @@
 1. [Чем отличается Erase PDM от Soft reset?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Чем-отличается-Erase-PDM-от-Soft-reset%3F)
 1. [Как шлюз перевести в режим роутера или в режим координатора?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Как-шлюз-перевести-в-режим-роутера-или-в-режим-координатора%3F)
 1. [ZHA. Какую прошивку ставить?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/ZHA.-Какую-прошивку-ставить%3F)
+1. [Устройства Zigbee часто отваливаются](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Устройства-zigbee-часто-отваливаются)
 </details>
