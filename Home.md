@@ -12,7 +12,7 @@ Cкрипты для установки и удаления Home Assistant, а �
 1. [При установке базовых пакетов возникают ошибки](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/При-установке-базовых-пакетов-возникают-ошибки)
 1. [У меня не ставятся пакеты или установились не все пакеты](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/У-меня-не-ставятся-пакеты-или-установились-не-все-пакеты)
 1. [Установил mosquitto, а подключиться через MQTT Explorer к mqtt не могу](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Установил-mosquitto,-а-подключиться-через-MQTT-Explorer-к-mqtt-не-могу)
-1. [MQTT-мост](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/MQTT-мост)
+1. [Как настроить mqtt мост?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/MQTT-мост)
 1. [Где взять прошивки для модуля zigbee?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Где-взять-прошивки-для-модуля-zigbee%3F)
 1. [Установил zigbee2mqtt. Не работает веб страница zigbee2mqtt](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Установил-zigbee2mqtt.-Не-работает-веб-страница-zigbee2mqtt)
 1. [Ведение журнала отладки Zigbee herdsman. Как получить лог zigbee herdsman?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Ведение-журнала-отладки-Zigbee-herdsman.-Как-получить-лог-zigbee-herdsman%3F)
