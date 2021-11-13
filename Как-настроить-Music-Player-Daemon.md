@@ -12,8 +12,8 @@ state_file			"/etc/mpd.state" # Читаем примечание внизу "К
 music_directory			"/mpd/music" # Указываем путь к папке music, в моем случае папка mpd находится в корне
 playlist_directory		"/mpd/playlists" # Указываем путь к папке playlists, в моем случае папка mpd находится в корне
 db_file 			"/mpd/database" # Указываем путь к базе database, в моем случае папка mpd находится в корне
-#log_file			"/mpd/log" # Указываем путь к файлу log, в моем случае папка mpd находится в корне
-#log_level			"default"
+#log_file			"/mpd/log" # Раскомментировать строку, если хотите писать в лог
+#log_level			"default" # Раскомментировать строку, если хотите писать в лог
 bind_to_address			"any"
 port				"6600"
 user				"root"
