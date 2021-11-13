@@ -35,30 +35,40 @@ audio_output {
 
 ## Справочная информация
 
+### Можно ли указать другие пути?
+> Можно. Все зависит от того, где у вас расположена папка mpd. Вы можете создать папку mpd в любом месте, тогда нужно указать полный путь к папке. Например вы решили создать папку mpd в папке homeassistant, тогда указываем путь таким образом 
+
+```
+music_directory			"/etc/homeassistant/mpd/music" 
+playlist_directory		"/etc/homeassistant/mpd/playlists" 
+db_file 			"/etc/homeassistant/mpd/database"
+log_file			"/etc/homeassistant/mpd/log"
+```
+
 ### Как настроить MPD, чтобы сохранял уровень громкости?
-* Создать файлик mpd.state через консоль, командой 
+> Создать файлик mpd.state через консоль, командой 
 
 ```
 touch /etc/mpd.state
 ```
 
-* В конфиг mpd.conf добавить строчку state_file "/etc/mpd.state"
+В конфиг mpd.conf добавить строчку state_file "/etc/mpd.state"
 
 ### Как Вызвать микшер MPD?
-* Вызвать микшер MPD через консоль, командой
+> Вызвать микшер MPD через консоль, командой
 
 ```
 alsamixer
 ```
 
 ### Где взять базу database?
-* Базу database создаем вручную
+> Базу database создаем вручную
 
 ```
 touch /mpd/database
 ```
 ### Нет файлика log
-* Файлик log создаем вручную
+> Файлик log создаем вручную
 
 ```
 touch /mpd/log
