@@ -20,3 +20,4 @@ Cкрипты для установки и удаления Home Assistant, а �
 1. [Как шлюз перевести в режим роутера или в режим координатора?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Как-шлюз-перевести-в-режим-роутера-или-в-режим-координатора%3F)
 1. [ZHA. Какую прошивку ставить?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/ZHA.-Какую-прошивку-ставить%3F)
 1. [Устройства Zigbee часто отваливаются](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Устройства-zigbee-часто-отваливаются)
+1. [Как настроить Music Player Daemon](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Как-настроить-Music-Player-Daemon)
