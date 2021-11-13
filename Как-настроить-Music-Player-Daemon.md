@@ -45,7 +45,11 @@ touch /etc/mpd.state
 * В конфиг mpd.conf добавить строчку state_file "/etc/mpd.state"
 
 ### Как Вызвать микшер MPD?
-* Вызвать микшер MPD через консоль: alsamixer
+* Вызвать микшер MPD через консоль, командой
+
+```
+alsamixer
+```
 
 ### Где взять базу database?
 * Базу database создаем вручную
