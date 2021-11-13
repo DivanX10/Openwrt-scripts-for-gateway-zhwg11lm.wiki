@@ -32,3 +32,21 @@
 1. [Как настроить управление LED шлюза?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Как-настроить-управление-LED-шлюза%3F)
 
 </details>
+
+<details>
+  <summary>Видео инструкции</summary>
+
+* [OpenWRT для шлюзов Xiaomi DGNWG05LM и Aqara ZHWG11LM. Установка. Обновление. Даунгрейд](https://youtu.be/QhVWqDHjWu8)
+* [Openwrt. Ставим Music Player Daemon (MPD) + Lumi MQTT](https://youtu.be/ur4laA1UsbI)
+* [MQTT Bridge: NAS Synology. Docker. OpenWRT.](https://youtu.be/Th6fD4bEhTM)
+* [Шлюз с OpenWRT. Автобэкап со шлюза на NAS. Автобэкап на шлюзе](https://youtu.be/QuBYscSGPS4)
+
+</details>
+
+<details>
+  <summary>Контакты</summary>
+
+* [Чат в телеграмм Xiaomi Gateway hack](https://t.me/xiaomi_gw_hack)
+* [Чат в телеграмм SmartHomeDivan](https://t.me/smart_home_divan)
+
+</details>
