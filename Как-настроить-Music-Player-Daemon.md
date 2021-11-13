@@ -36,9 +36,26 @@ audio_output {
 ## Справочная информация
 
 ### Как настроить MPD, чтобы сохранял уровень громкости?
-* Создать файлик mpd.state через консоль touch /etc/mpd.state, 
+* Создать файлик mpd.state через консоль, командой 
+
+```
+touch /etc/mpd.state
+```
+
 * В конфиг mpd.conf добавить строчку state_file "/etc/mpd.state"
 
 ### Как Вызвать микшер MPD?
 * Вызвать микшер MPD через консоль: alsamixer
 
+### Где взять базу database?
+* Базу database создаем вручную
+
+```
+touch /mpd/database
+```
+### Нет файлика log
+* Файлик log создаем вручную
+
+```
+touch /mpd/log
+```
