@@ -25,4 +25,4 @@
 1. [Устройства Zigbee часто отваливаются](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Устройства-zigbee-часто-отваливаются)
 1. [Как настроить Music Player Daemon?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Как-настроить-Music-Player-Daemon%3F)
 1. [Как настроить lumimqtt?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Как-настроить-lumimqtt%3F)
-1. [Как установить и настроить mosquitto на OpenWRT? Зачем это нужно?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Как-установить-mosquitto%3F)
+1. [Как установить и настроить mosquitto? Зачем это нужно?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Как-установить-и-настроить-mosquitto%3F-Зачем-это-нужно%3F)
