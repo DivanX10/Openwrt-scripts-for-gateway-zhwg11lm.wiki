@@ -4,7 +4,7 @@ Last Will and Testament feature of MQTT, что в переводе "После�
 
 
 
-## Практическое пособие
+## Общие сведения
 
 Опытным путем выявлено, что MQTT мост может передавать актуальные статусы offline\online `(zigbee2mqtt/bridge/state = offline\online)` только в том случае, если шлюз включен, а также может передавать актуальные статусы девайсов `(zigbee2mqtt/FRIENDLY_NAME/availability = offline\online)`, когда шлюз работает и MQTT брокер запущен.
 
