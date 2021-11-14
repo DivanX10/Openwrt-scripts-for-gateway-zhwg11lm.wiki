@@ -22,6 +22,7 @@
 1. [Чем отличается Erase PDM от Soft reset?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Чем-отличается-Erase-PDM-от-Soft-reset%3F)
 1. [При установке базовых пакетов возникают ошибки](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/При-установке-базовых-пакетов-возникают-ошибки)
 1. [У меня не ставятся пакеты или установились не все пакеты](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/У-меня-не-ставятся-пакеты-или-установились-не-все-пакеты)
+1. [Как установить и настроить mosquitto? Зачем это нужно?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Как-установить-и-настроить-mosquitto%3F-Зачем-это-нужно%3F)
 1. [Установил mosquitto, а подключиться через MQTT Explorer к mqtt не могу](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Установил-mosquitto,-а-подключиться-через-MQTT-Explorer-к-mqtt-не-могу)
 1. [Как настроить mqtt мост?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/MQTT-мост)
 1. [Где взять прошивки для модуля zigbee?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Где-взять-прошивки-для-модуля-zigbee%3F)
