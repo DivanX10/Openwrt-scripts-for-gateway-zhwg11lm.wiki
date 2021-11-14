@@ -29,4 +29,23 @@ listener 1883
 allow_anonymous true
 ```
 
+## Как включить авторизацию?
+Чтобы включить авторизацию в mosquitto, необходимо добавить следующие строки в конфигурационный файлик mosquitto.conf
 
+```
+acl_file /etc/mosquitto/mosquitto.acl
+password_file /etc/mosquitto/passwordfile
+
+```
+Файлики mosquitto.acl и passwordfile создаем вручную
+
+```
+touch /etc/mosquitto/mosquitto.acl /etc/mosquitto/passwordfile
+
+```
+
+Далее в файлик mosquitto.acl добавить логин подключаемого MQTT клиента и указываем принимать все топики
+```
+user Andromeda
+topic #
+``
