@@ -4,6 +4,7 @@
 1. Обновить список пакетов
 1. В поиске ввести lumimqtt
 1. Установить найденный пакет lumimqtt
+1. Установить на шлюз mosquitto (lumimqtt будет смотреть на локальный MQTT)
 
 ![lumimqtt](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/blob/main/image/install-lumimqtt.jpg)
 
