@@ -19,6 +19,7 @@ Last Will and Testament feature of MQTT, что в переводе "После�
 
 ## Примеры
 
+### Сенсоры
 Пример сенсора, который следит за MQTT Broker и за Home Assistant. Это нужно для автоматизации. Если шлюз будет обесточен и оба сенсора будут иметь значение off, то будет статус "Выключен". В таком случае сработает триггер и отправится топик, который выставит статус MQTT брокера в offline и тогда Home Assistant отобразит, что девайсы не доступны
 
 ```
@@ -64,6 +65,23 @@ sensor:
           MQTT Broker: "{{ states('binary_sensor.mqtt_broker_connection_gatelivingroom') }}"
           Ping: "{{ states('binary_sensor.rest_ping_gatelivingroom') }}"
 
+```
+
+### Автоматизация
+```
+alias: 'Шлюз в гостиной: Шлюз обесточен. Статус MQTT брокера OFFLINE'
+description: ''
+trigger:
+  - platform: state
+    entity_id: sensor.gatelivingroom_status
+    to: Выключен
+condition: []
+action:
+  - service: mqtt.publish
+    data:
+      topic: zigbee2mqtt_gatelivingroom/bridge/state
+      payload: offline
+mode: single
 ```
 
 
