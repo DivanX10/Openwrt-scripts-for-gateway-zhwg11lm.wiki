@@ -18,6 +18,7 @@
 1. [Как установить и настроить mosquitto? Зачем это нужно?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Как-установить-и-настроить-mosquitto%3F-Зачем-это-нужно%3F)
 1. [Установил mosquitto, а подключиться через MQTT Explorer к mqtt не могу](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Установил-mosquitto,-а-подключиться-через-MQTT-Explorer-к-mqtt-не-могу)
 1. [Как настроить mqtt мост?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/MQTT-мост)
+1. [MQTT LWT последнее состояние](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/MQTT-LWT---последнее-состояние)
 1. [Где взять прошивки для модуля Zigbee?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Где-взять-прошивки-для-модуля-zigbee%3F)
 1. [Установил zigbee2mqtt. Не работает веб страница zigbee2mqtt](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Установил-zigbee2mqtt.-Не-работает-веб-страница-zigbee2mqtt)
 1. [Ведение журнала отладки Zigbee herdsman. Как получить лог Zigbee herdsman?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Ведение-журнала-отладки-Zigbee-herdsman.-Как-получить-лог-zigbee-herdsman%3F)
@@ -26,5 +27,5 @@
 1. [Устройства Zigbee часто отваливаются](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Устройства-zigbee-часто-отваливаются)
 1. [Как настроить Music Player Daemon?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Как-настроить-Music-Player-Daemon%3F)
 1. [Как настроить lumimqtt?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Как-настроить-lumimqtt%3F)
-1. [MQTT LWT последнее состояние](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/MQTT-LWT---последнее-состояние)
+
 
