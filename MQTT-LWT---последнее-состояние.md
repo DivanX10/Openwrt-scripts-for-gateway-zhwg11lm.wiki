@@ -16,6 +16,7 @@ Last Will and Testament feature of MQTT, что в переводе "После�
 
 В моем варианте выступает Home Assistant, где я буду использовать два сенсора: RestFull и mqtt сенсор `(SYS/broker/connection/#)`. Зачем два сенсора? Все дело в том, что если на шлюзе MQTT брокер будет выключен, то статусы MQTT моста offline\online `(zigbee2mqtt/bridge/state = offline\online)` прилетят на второй MQTT и Home Assistant отобразит, что девайсы не доступны, но если шлюз полностью обесточен, то статусы MQTT моста offline\online `(zigbee2mqtt/bridge/state = offline\online)` не прилетят на второй MQTT брокер и второй MQTT брокер не будет знать, что первый MQTT брокер (шлюз) выключены, он покажет статус online. Чтобы решить данную проблему, необходимо задействовать RestFull, который будет следить за состоянием любого сенсора и который выберем мы для отслеживания. Если SYS/broker/connection = 0 и RestFull сенсор будет недоступным, то сработает автоматизация, которая пошлет топик zigbee2mqtt/bridge/state = offline, тогда Home Assistant отобразит, что девайсы не доступны  
 
+![broker connection](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/blob/main/image/mqtt_broker_status.jpg)
 
 ## Примеры
 
