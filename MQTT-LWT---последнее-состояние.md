@@ -81,7 +81,12 @@ action:
     data:
       topic: zigbee2mqtt_gatelivingroom/bridge/state
       payload: offline
+  - service: notify.notify
+    data:
+      title: '*Шлюз в гостиной*'
+      message: Шлюз вероятно завис или обесточен. Требуется проверка
 mode: single
+
 ```
 
 
