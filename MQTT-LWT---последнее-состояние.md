@@ -19,6 +19,53 @@ Last Will and Testament feature of MQTT, что в переводе "После�
 
 ## Примеры
 
+Пример сенсора, которые следит за MQTT Broker и за Home Assistant.
+
+```
+binary_sensor:
+  - platform: mqtt
+    name: "MQTT Broker connection GateLivingRoom"
+    state_topic: "$SYS/broker/connection/GateLivingRoom/state"
+    payload_on: 1
+    payload_off: 0
+
+
+  - platform: rest
+    resource: http://192.168.1.20:8123/api/states/binary_sensor.ping_gatelivingroom
+    name: "rest ping GateLivingRoom"
+    force_update: true
+    headers:
+      authorization: !secret token_rest_ping_gatelivingroom
+      content-type: 'application/json'
+    value_template: "{{ value_json.state }}"
+    device_class: connectivity
+
+
+sensor:
+  - platform: template
+    sensors:
+      gatelivingroom_status:
+        friendly_name: "Статус шлюза в Гостиной"
+        value_template: >
+           {% set ping = states('binary_sensor.rest_ping_gatelivingroom') %}
+           {% set mqtt_broker = states('binary_sensor.mqtt_broker_connection_gatelivingroom') %}
+           {% if ping == 'on' and mqtt_broker == 'on' %} В сети
+           {% elif ping == 'on' and mqtt_broker == 'off' %} Home Assistant
+           {% elif ping in ('unknown', 'unavailable') and mqtt_broker == 'on' %} MQTT
+           {% elif ping in ('unknown', 'unavailable') and mqtt_broker == 'off' %} Выключен
+           {% endif %}
+        icon_template: >
+           {% set ping = states('binary_sensor.rest_ping_gatelivingroom') %}
+           {% set mqtt_broker = states('binary_sensor.mqtt_broker_connection_gatelivingroom') %}
+           {% if ping in ('unknown', 'unavailable') and mqtt_broker == 'off' %} mdi:server-network-off
+           {% else %} mdi:server-network
+           {% endif %}
+        attribute_templates:
+          MQTT Broker: "{{ states('binary_sensor.mqtt_broker_connection_gatelivingroom') }}"
+          Ping: "{{ states('binary_sensor.rest_ping_gatelivingroom') }}"
+
+```
+
 
 ## Литература
 * [Mosquitto](https://mosquitto.org/man/mosquitto-8.html)
