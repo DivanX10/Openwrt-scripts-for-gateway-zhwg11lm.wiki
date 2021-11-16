@@ -31,22 +31,23 @@
   "iot_class": "local_polling"
 }
 ```
-6) Через консоль ставим пакеты
+6) В configuration.yaml добавить строчку ble_monitor:
+7) Через консоль ставим пакеты
 ```
 pip install janus==0.6.2 aioblescan==0.2.9
 ```
-7) Проверяем версии установленных пакетов. Версии пакетов должны совпадать, как указано в manifest.json
+8) Проверяем версии установленных пакетов. Версии пакетов должны совпадать, как указано в manifest.json
 ```
 pip show janus aioblescan
 ```
 * janus==0.6.2 
 * aioblescan==0.2.9
 
-8) Перезагружаем шлюз командой
+9) Перезагружаем шлюз командой
 ```
 reboot
 ```
-9) Ждем загрузки Home Assistant и заходим в интеграции, там должна появиться интеграция Passive BLE Monitor
+10) Ждем загрузки Home Assistant и заходим в интеграции, там должна появиться интеграция Passive BLE Monitor
 
 ## Литература
 [Passive BLE Monitor integration](https://custom-components.github.io/ble_monitor/)
