@@ -1,8 +1,6 @@
-### Интеграция [Passive BLE Monitor](https://github.com/custom-components/ble_monitor) будет работать только на шлюзе Xiaomi DGNWG05LM!
+### Внимание. Интеграция [Passive BLE Monitor](https://github.com/custom-components/ble_monitor) будет работать только на шлюзе Xiaomi DGNWG05LM!
 
 ***
-
-**Как установить интеграцию [Passive BLE Monitor](https://github.com/custom-components/ble_monitor)?**
 
 1) Остановить службу Home Assistant через System => Startup
 
