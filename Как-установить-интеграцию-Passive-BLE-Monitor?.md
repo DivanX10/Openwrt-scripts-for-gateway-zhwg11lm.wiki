@@ -49,6 +49,22 @@ reboot
 ```
 9) Ждем загрузки Home Assistant и заходим в интеграции, там должна появиться интеграция Passive BLE Monitor
 
+
+***
+
+
+Перезагрузка служб bluetooth
+```
+service bluetooth restart
+```
+
+
+Можно добавить в CRON перезагрузку служб bluetooth
+```
+*/1 * * * * service bluetoothd restart
+```
+
+
 ## Литература
 [Passive BLE Monitor integration](https://custom-components.github.io/ble_monitor/)
 
