@@ -38,11 +38,13 @@ pip show janus aioblescan
 * janus==0.6.2 
 * aioblescan==0.2.9
 
-7) Перезагружаем шлюз командой
+7) В файлик main.conf добавить строчку `AutoEnable=true`. Файлик main.conf находится по адресу /etc/bluetooth
+
+8) Перезагружаем шлюз командой
 ```
 reboot
 ```
-8) Ждем загрузки Home Assistant и заходим в интеграции, там должна появиться интеграция Passive BLE Monitor
+9) Ждем загрузки Home Assistant и заходим в интеграции, там должна появиться интеграция Passive BLE Monitor
 
 ## Литература
 [Passive BLE Monitor integration](https://custom-components.github.io/ble_monitor/)
