@@ -59,9 +59,9 @@ service bluetooth restart
 ```
 
 
-Можно добавить в CRON перезагрузку служб bluetooth
+Можно добавить в CRON перезагрузку служб bluetooth. Для удобства можете воспользоваться [CRON генератором](https://crontab.guru)
 ```
-*/1 * * * * service bluetoothd restart
+0 3 * * * service bluetoothd restart
 ```
 
 
