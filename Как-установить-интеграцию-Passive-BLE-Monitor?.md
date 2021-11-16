@@ -66,6 +66,7 @@ service bluetooth restart
 ```
 
 **Как добавить перезапуск службы bluetooth в CRON?**
+
 Делается это в Scheduled Tasks. System => Scheduled Tasks. Для удобства можете воспользоваться [CRON генератором](https://crontab.guru)
 ```
 0 3 * * * service bluetoothd restart
