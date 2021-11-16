@@ -2,12 +2,7 @@
 * [Xiaomi DGNWG05LM](https://github.com/DivanX10/Openwrt-scripts-for-gateway-dgnwg05lm)
 * [Aqara ZHWG11LM](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm)
 
-###  HomeAssistant и полезные интеграции
-* Cкрипты для установки и удаления Home Assistant, а также создания бэкапа находятся [здесь](https://github.com/DivanX10/OpenWRT-and-Home-Assistant)
-* Интеграция [Updater for Home Assistant](https://github.com/AlexxIT/Updater)
-* Интеграция [Облачный Yandex Smart Home](https://github.com/dmitry-k/yandex_smart_home)
-
-###  FAQ
+###  FAQ OpenWRT
 Здесь вы сможете найти ответы на часто задаваемые вопросы
 
 1. [Какой шлюз я могу взять, чтобы залить OpenWRT?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Какой-шлюз-я-могу-взять,-чтобы-залить-OpenWRT%3F)
@@ -29,3 +24,7 @@
 1. [Как настроить lumimqtt?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Как-настроить-lumimqtt%3F)
 
 
+### FAQ HomeAssistant и полезные интеграции
+* Cкрипты для установки и удаления Home Assistant, а также создания бэкапа находятся [здесь](https://github.com/DivanX10/OpenWRT-and-Home-Assistant)
+* Интеграция [Updater for Home Assistant](https://github.com/AlexxIT/Updater)
+* Интеграция [Облачный Yandex Smart Home](https://github.com/dmitry-k/yandex_smart_home)
