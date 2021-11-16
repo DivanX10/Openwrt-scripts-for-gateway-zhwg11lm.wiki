@@ -28,7 +28,7 @@
 }
 ```
 5) В configuration.yaml (Home Assistant) добавить строчку ble_monitor:
-6) Через консоль ставим пакеты
+6) Через консоль ставим пакеты той версии, как указано в manifest.json. Например на текущий момент в manifest.json указаны версии janus==0.6.2 aioblescan==0.2.9
 ```
 pip install janus==0.6.2 aioblescan==0.2.9
 ```
