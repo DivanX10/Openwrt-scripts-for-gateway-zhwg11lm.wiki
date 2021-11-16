@@ -3,7 +3,7 @@
 * [Aqara ZHWG11LM](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm)
 
 <details>
-  <summary><b>FAQ OpenWRT</b></summary>
+  <summary><b>FAQ Общее</b></summary>
 
 1. [В чем разница между Aqara ZHWG11LM и Xiaomi DGNWG05LM?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/В-чем-разница-между-Aqara-ZHWG11LM-и-Xiaomi-DGNWG05LM%3F)
 1. [Какой шлюз я могу взять, чтобы залить OpenWRT?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Какой-шлюз-я-могу-взять,-чтобы-залить-OpenWRT%3F)
