@@ -5,6 +5,7 @@
 <details>
   <summary><b>FAQ OpenWRT</b></summary>
 
+1. [В чем разница между Aqara ZHWG11LM и Xiaomi DGNWG05LM?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/В-чем-разница-между-Aqara-ZHWG11LM-и-Xiaomi-DGNWG05LM%3F)
 1. [Какой шлюз я могу взять, чтобы залить OpenWRT?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Какой-шлюз-я-могу-взять,-чтобы-залить-OpenWRT%3F)
 1. [Если сбросил шлюз к заводским настройкам, нужно ли делать Erase PDM?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Если-сбросил-шлюз-к-заводским-настройкам,-нужно-ли-делать-Erase-PDM%3F)
 1. [Чем отличается Erase PDM от Soft reset?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Чем-отличается-Erase-PDM-от-Soft-reset%3F)
