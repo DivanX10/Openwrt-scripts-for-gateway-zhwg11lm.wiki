@@ -4,7 +4,7 @@
 
 **Как установить интеграцию [Passive BLE Monitor](https://github.com/custom-components/ble_monitor)?**
 
-1) Остановить службу Home Assisatnt через System => Startup
+1) Остановить службу Home Assistant через System => Startup
 
 2) Ставим пакеты через LuCI
  * python3-base
@@ -31,7 +31,7 @@
   "iot_class": "local_polling"
 }
 ```
-6) В configuration.yaml (Home Assisatnt) добавить строчку ble_monitor:
+6) В configuration.yaml (Home Assistant) добавить строчку ble_monitor:
 7) Через консоль ставим пакеты
 ```
 pip install janus==0.6.2 aioblescan==0.2.9
