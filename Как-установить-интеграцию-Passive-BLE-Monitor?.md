@@ -39,6 +39,9 @@ pip show janus aioblescan
 * aioblescan==0.2.9
 
 7) В файлик main.conf добавить строчку `AutoEnable=true`. Файлик main.conf находится по адресу /etc/bluetooth
+```
+sed -i 's/#AutoEnable=false/AutoEnable=true/' /etc/bluetooth/main.conf
+```
 
 8) Перезагружаем шлюз командой
 ```
