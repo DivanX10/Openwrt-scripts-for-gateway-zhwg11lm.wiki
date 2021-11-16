@@ -45,3 +45,8 @@
 * Контакты для припайки проводов облужены
 * Продается в комплекте с датчиками
 * Нет поддержки Apple HomeKit
+
+# Статьи
+* [Шлюз Aqara Hub, взаимодействие устройств в экосистеме умного дома Xiaomi](https://www.ixbt.com/live/chome/shlyuz-aqara-hub-vzaimodeystvie-ustroystv-v-ekosisteme-umnogo-doma-xiaomi.html)
+* [Обзор шлюза для умного дома Xiaomi GateWay 2](https://www.ixbt.com/live/technoreview/obzor-shlyuza-dlya-umnogo-doma-xiaomi-gateway-2-v3-raspakovka-ustanovka-nastroyka-i-specifikacii.html)
+* [BLE шлюз из Xiaomi Gateway DGNWG05LM](https://habr.com/ru/post/549058/)
