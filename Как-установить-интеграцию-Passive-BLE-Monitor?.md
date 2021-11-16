@@ -50,16 +50,23 @@ reboot
 9) Ждем загрузки Home Assistant и заходим в интеграции, там должна появиться интеграция Passive BLE Monitor
 
 
-***
+
+## Справочная информация
+
+**Устройства не появляются, что делать?**
+* Удалите интеграцию Passive BLE Monitor через GUI Home Assistant, нажав на 3 точки и удалите.
+* Перезагрузите Home Assistant, иначе не позволит добавить интеграцию
+* Добавьте интеграцию по новой
+* Устройства могут быть обнаружены
 
 
-Перезагрузка служб bluetooth
+**Перезагрузка служб bluetooth**
 ```
 service bluetooth restart
 ```
 
-
-Можете добавить в CRON перезагрузку служб bluetooth. Делается это в Scheduled Tasks, найти его можно System => Scheduled Tasks. Для удобства можете воспользоваться [CRON генератором](https://crontab.guru)
+**Как добавить перезапуск службы bluetooth в CRON?**
+Делается это в Scheduled Tasks. System => Scheduled Tasks. Для удобства можете воспользоваться [CRON генератором](https://crontab.guru)
 ```
 0 3 * * * service bluetoothd restart
 ```
