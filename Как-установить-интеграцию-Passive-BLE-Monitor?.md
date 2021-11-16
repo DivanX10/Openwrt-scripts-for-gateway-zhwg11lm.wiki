@@ -31,7 +31,7 @@
   "iot_class": "local_polling"
 }
 ```
-6) В configuration.yaml добавить строчку ble_monitor:
+6) В configuration.yaml (Home Assisatnt) добавить строчку ble_monitor:
 7) Через консоль ставим пакеты
 ```
 pip install janus==0.6.2 aioblescan==0.2.9
