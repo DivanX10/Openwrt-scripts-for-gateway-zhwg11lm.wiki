@@ -7,15 +7,7 @@
 </details>
 
 <details>
-  <summary>HomeAssistant и интеграции</summary>
-
-* [Cкрипты](https://github.com/DivanX10/OpenWRT-and-Home-Assistant)
-* Интеграция [Updater for Home Assistant](https://github.com/AlexxIT/Updater)
-* Интеграция [Облачный Yandex Smart Home](https://github.com/dmitry-k/yandex_smart_home)
-</details>
-
-<details>
-  <summary>FAQ</summary>
+  <summary>FAQ OpenWRT</summary>
 
 1. [Какой шлюз я могу взять, чтобы залить OpenWRT?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Какой-шлюз-я-могу-взять,-чтобы-залить-OpenWRT%3F)
 1. [Если сбросил шлюз к заводским настройкам, нужно ли делать Erase PDM?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Если-сбросил-шлюз-к-заводским-настройкам,-нужно-ли-делать-Erase-PDM%3F)
@@ -34,8 +26,19 @@
 1. [Устройства Zigbee часто отваливаются](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Устройства-zigbee-часто-отваливаются)
 1. [Как настроить Music Player Daemon?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Как-настроить-Music-Player-Daemon%3F)
 1. [Как настроить lumimqtt?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Как-настроить-lumimqtt%3F)
+</details>
+
+<details>
+  <summary>FAQ HomeAssistant и полезные интеграции</summary>
+
+1. Cкрипты для установки и удаления Home Assistant, а также создания бэкапа находятся [здесь](https://github.com/DivanX10/OpenWRT-and-Home-Assistant)
+1. Интеграция [Updater for Home Assistant](https://github.com/AlexxIT/Updater)
+1. Интеграция [Облачный Yandex Smart Home](https://github.com/dmitry-k/yandex_smart_home)
+1. [Как установить интеграцию Passive BLE Monitor?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Как-установить-интеграцию-Passive-BLE-Monitor%3F)
 
 </details>
+
+
 
 <details>
   <summary>Видео инструкции</summary>
