@@ -9,9 +9,7 @@
  * python3-light
 
 3) Скачать [Passive BLE Monitor](https://github.com/custom-components/ble_monitor) и скопировать в custom_components
-4) Открыть manifest.json. Файл manifest.json находится в /custom-components/ble_monitor
-5) В manifest.json удалить строку pycryptodomex>=3.11.0, должно получиться вот так
-
+4) Открыть manifest.json и удалить строку pycryptodomex>=3.11.0 , должно получиться как показано ниже. Файл manifest.json находится в /custom-components/ble_monitor. Это нужно для того, чтобы интеграция Passive BLE Monitor не пыталась скачать и установить пакет pycryptodomex, а также это приводит к зависанию шлюза.
 ```
 {
   "domain": "ble_monitor",
@@ -29,23 +27,23 @@
   "iot_class": "local_polling"
 }
 ```
-6) В configuration.yaml (Home Assistant) добавить строчку ble_monitor:
-7) Через консоль ставим пакеты
+5) В configuration.yaml (Home Assistant) добавить строчку ble_monitor:
+6) Через консоль ставим пакеты
 ```
 pip install janus==0.6.2 aioblescan==0.2.9
 ```
-8) Проверяем версии установленных пакетов. Версии пакетов должны совпадать, как указано в manifest.json
+7) Проверяем версии установленных пакетов. Версии пакетов должны совпадать, как указано в manifest.json
 ```
 pip show janus aioblescan
 ```
 * janus==0.6.2 
 * aioblescan==0.2.9
 
-9) Перезагружаем шлюз командой
+8) Перезагружаем шлюз командой
 ```
 reboot
 ```
-10) Ждем загрузки Home Assistant и заходим в интеграции, там должна появиться интеграция Passive BLE Monitor
+9) Ждем загрузки Home Assistant и заходим в интеграции, там должна появиться интеграция Passive BLE Monitor
 
 ## Литература
 [Passive BLE Monitor integration](https://custom-components.github.io/ble_monitor/)
