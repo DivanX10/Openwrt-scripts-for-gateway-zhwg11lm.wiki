@@ -4,4 +4,58 @@
 
 2) [Скачайте архивный файл](https://github.com/home-assistant/core/tags) соответствующий вашей версии Home Assistant и распакуйте из архива папку `components`. Полный путь к папке `core-2021.11.4.zip\core-2021.11.4\homeassistant\components\`
 
+3) Находим в папке `components` нужную нам интеграцию и копируем в `/usr/lib/python3.9/site-packages/homeassistant-2021.11.2-py3.9.egg/homeassistant/components`, где `homeassistant-2021.11.2-py3.9.egg` это версия вашего Home Assistant. 
+
+Для понимания ниже приведу примеры
+* Если у вас стоит Home Assistant версии `2021.09.1`, то здесь будет `homeassistant-2021.09.1-py3.9.egg`
+* Если у вас стоит Home Assistant версии `2021.10.5`, то здесь будет `homeassistant-2021.10.5-py3.9.egg`
+* Если у вас стоит Home Assistant версии `2021.11.0`, то здесь будет `homeassistant-2021.11.0-py3.9.egg`
+
+4) Также в каждой интеграции есть файл манифест manifest.json, где содержится полезная информация
+
+**Пример интеграции Mobile App**
+
+Открываем manifest.json интеграции Mobile App и ищем строчку requirements. В requirements указываются зависимые пакеты `["PyNaCl==1.4.0", "emoji==1.5.0"]`
+```
+{
+  "domain": "mobile_app",
+  "name": "Mobile App",
+  "config_flow": true,
+  "documentation": "https://www.home-assistant.io/integrations/mobile_app",
+  "requirements": ["PyNaCl==1.4.0", "emoji==1.5.0"],
+  "dependencies": ["http", "webhook", "person", "tag", "websocket_api"],
+  "after_dependencies": ["cloud", "camera", "notify"],
+  "codeowners": ["@robbiet480"],
+  "quality_scale": "internal",
+  "iot_class": "local_push"
+}
+```
+Делаем проверку зависимых пакетов командой `pip show PyNaCl emoji`, версии пакетов не указываем, всегда указываем без версии.
+Если пакеты не установлены, то будет сообщение, что таких пакетов нет, значит, значит надо установить эти пакеты с указанием версии как в manifest.json
+```
+pip install PyNaCl==1.4.0 emoji==1.5.0
+```
+
+
+
+
+
+
+**Пример интеграции Xiaomi**
+
+```
+{
+  "domain": "wled",
+  "name": "WLED",
+  "config_flow": true,
+  "documentation": "https://www.home-assistant.io/integrations/wled",
+  "requirements": ["wled==0.8.0"],
+  "zeroconf": ["_wled._tcp.local."],
+  "codeowners": ["@frenck"],
+  "quality_scale": "platinum",
+  "iot_class": "local_push"
+}
+```
+
+
 
