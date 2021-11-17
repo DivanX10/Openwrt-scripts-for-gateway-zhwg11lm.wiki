@@ -1,4 +1,4 @@
-1) Установить пакет hass-configurator через консоль и перезагрузить шлюз. В LuCI должна появиться служба hass-configurator
+1) Установить пакет `hass-configurator` через консоль и перезагрузить шлюз. В LuCI должна появиться служба hass-configurator
 ```
 pip install hass-configurator
 ```
