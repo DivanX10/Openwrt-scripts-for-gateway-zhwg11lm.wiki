@@ -124,3 +124,9 @@ pip install PyXiaomiGateway==0.13.4
 Примеры
 * Удаляем пакет wled `pip uninstall wled`
 * Удаляем пакет PyXiaomiGateway `pip uninstall PyXiaomiGateway`
+
+
+## Литература
+[pip documentation](https://pip.pypa.io/en/stable/)
+[pip_install](https://pip.pypa.io/en/stable/cli/pip_install/)
+[pip_uninstall](https://pip.pypa.io/en/stable/cli/pip_uninstall/)
