@@ -9,7 +9,11 @@
 * По адресу http://ip:8123/config/info
 * Настройки => О системе
 
+***
+
 2) [Скачайте архивный файл](https://github.com/home-assistant/core/tags) соответствующий вашей версии Home Assistant и распакуйте из архива папку `components`. Полный путь к папке `core-2021.11.4.zip\core-2021.11.4\homeassistant\components\`
+
+***
 
 3) Находим в папке `components` нужную нам интеграцию и копируем в `/usr/lib/python3.9/site-packages/homeassistant-2021.11.2-py3.9.egg/homeassistant/components`, где `homeassistant-2021.11.2-py3.9.egg` это версия вашего Home Assistant. 
 
@@ -17,6 +21,8 @@
 > * Если у вас стоит Home Assistant версии `2021.09.1`, то здесь будет `homeassistant-2021.09.1-py3.9.egg`
 > * Если у вас стоит Home Assistant версии `2021.10.5`, то здесь будет `homeassistant-2021.10.5-py3.9.egg`
 > * Если у вас стоит Home Assistant версии `2021.11.0`, то здесь будет `homeassistant-2021.11.0-py3.9.egg`
+
+***
 
 4) Проверяем файлик config_flows.py. Файлик config_flows.py находится по адресу `/usr/lib/python3.9/site-packages/homeassistant-2021.11.2-py3.9.egg/homeassistant/generated/config_flows.py`, где `homeassistant-2021.11.2-py3.9.egg` это версия вашего Home Assistant.
 
@@ -26,6 +32,8 @@
 > * Если у вас стоит Home Assistant версии `2021.11.0`, то здесь будет `homeassistant-2021.11.0-py3.9.egg`
 
 В файлике config_flows.py есть список интеграции, все они закомментированы. Сделано это специально для экономии места на шлюзе. Найдите из списка нужную интеграцию и расскомментируйте ее
+
+***
 
 5) Также в каждой интеграции есть файл манифест manifest.json, где содержится полезная информация
 
