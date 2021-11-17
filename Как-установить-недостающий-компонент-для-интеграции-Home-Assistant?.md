@@ -1,3 +1,10 @@
+## Вступление
+
+Установка зависимых пакетов процедура не сложная, но требует понимания, а также обязательно нужно посещать сайт [pypi.org](https://pypi.org) для уточнения. Не все пакеты ставятся через консоль `pip install` и некоторые пакеты требуют предварительно скомпилированные библиотеки, такие пакеты ставятся через LuCI, через менеджер пакетов.  
+
+
+
+## Инструкция
 1) Сперва вы должны знать версию установленного Home Assistant, если вы не знаете какая у вас стоит версия Home Assistant, то посмотреть версию можно перейти 
 * По адресу http://ip:8123/config/info
 * Настройки => О системе
@@ -39,6 +46,9 @@ pip install emoji==1.5.0
 ```
 
 
+***
+
+
 **Пример интеграции WLED**
 
 Открываем manifest.json интеграции WLED и ищем строчку requirements. В requirements указываются зависимый пакет `wled==0.8.0`
@@ -67,4 +77,33 @@ pip install wled==0.8.0
 Но, тут есть один нюанс, пакет wled собран в poetry, поэтому, даже, если вы поставите `wled==0.8.0`, то интеграция не запустится, потому что надо до установить зависимый пакет. Ставим вот этот пакет `packaging`
 ```
 pip install packaging
+```
+
+
+***
+
+**Пример интеграции Xiaomi Gateway**
+
+Открываем manifest.json интеграции Xiaomi Gateway и ищем строчку requirements. В requirements указываются зависимый пакет `PyXiaomiGateway==0.13.4`
+
+```
+{
+  "domain": "xiaomi_aqara",
+  "name": "Xiaomi Gateway (Aqara)",
+  "config_flow": true,
+  "documentation": "https://www.home-assistant.io/integrations/xiaomi_aqara",
+  "requirements": ["PyXiaomiGateway==0.13.4"],
+  "after_dependencies": ["discovery"],
+  "codeowners": ["@danielhiversen", "@syssi"],
+  "zeroconf": ["_miio._udp.local."],
+  "iot_class": "local_push"
+}
+```
+
+Делаем проверку зависимых пакетов командой `pip show PyXiaomiGateway`. Версии пакетов не указываем, всегда указываем без версии.
+Если пакеты не установлены, то будет сообщение, что таких пакетов нет, значит, значит надо установить эти пакеты с указанием версии как в manifest.json
+Снова воспользуемся сайтом [pypi.org](https://pypi.org). Смотрим про пакет [PyXiaomiGateway](https://pypi.org/project/PyXiaomiGateway/), автор тут ничего не указал, поэтому его будем ставить через консоль.
+
+```
+pip install PyXiaomiGateway==0.13.4
 ```
