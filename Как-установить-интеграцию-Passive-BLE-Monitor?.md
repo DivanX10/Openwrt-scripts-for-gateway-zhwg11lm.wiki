@@ -7,6 +7,7 @@
 2) Ставим пакеты через LuCI
  * python3-base
  * python3-light
+ * python3-cryptodomex
 
 3) Скачать [Passive BLE Monitor](https://github.com/custom-components/ble_monitor) и скопировать в custom_components
 4) Открыть manifest.json и удалить строку pycryptodomex>=3.11.0 , должно получиться как показано ниже. Файл manifest.json находится в /custom-components/ble_monitor. Это нужно для того, чтобы интеграция Passive BLE Monitor не пыталась скачать и установить пакет pycryptodomex, а также это приводит к зависанию шлюза.
@@ -69,8 +70,36 @@ service bluetooth restart
 
 Делается это в Scheduled Tasks. System => Scheduled Tasks. Для удобства можете воспользоваться [CRON генератором](https://crontab.guru)
 ```
-0 3 * * * service bluetoothd restart
+0 3 * * * service bluetoothd restart  
 ```
+
+**Как ввести журналирование в Home Assistant?**
+
+Добавить в configuration.yaml строчку `custom_components.ble_monitor: info`
+
+Примерно будет выглядеть вот так
+```
+logger:
+  default: warn
+  logs:
+    custom_components.ble_monitor: info
+```
+
+**Если получили ошибку `Disable scan failed: Input/output error`?**
+
+Сделайте сброс hciconfig двумя способами
+
+Вариант1
+```
+hciconfig hci0 down
+hciconfig hci0 up
+```
+
+Вариант 2
+```
+hciconfig hci0 reset
+```
+
 
 
 ## Литература
