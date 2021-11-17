@@ -88,3 +88,8 @@ round_robin false
 round_robin false  (переключать только, когда первый MQTT брокер не доступен)
 
 round_robin true (подключаться ко всем MQTT брокерам)
+
+
+## Литература
+* [Mosquitto](https://mosquitto.org/man/mosquitto-8.html)
+* [Mosquitto MQTT Bridge -Usage and Configuration](http://www.steves-internet-guide.com/mosquitto-bridge-configuration/)
