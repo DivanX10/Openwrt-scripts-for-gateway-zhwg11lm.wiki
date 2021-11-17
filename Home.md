@@ -33,6 +33,7 @@
 1. Интеграция [Облачный Yandex Smart Home](https://github.com/dmitry-k/yandex_smart_home)
 1. [Как установить интеграцию Passive BLE Monitor?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Как-установить-интеграцию-Passive-BLE-Monitor%3F)
 1. [Как установить недостающий компонент для интеграции Home Assistant?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Как-установить-недостающий-компонент-для-интеграции-Home-Assistant%3F)
+1. [Как установить интеграцию HASS Configurator?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Как-установить-интеграцию-HASS-Configurator%3F)
 
 </details>
 
