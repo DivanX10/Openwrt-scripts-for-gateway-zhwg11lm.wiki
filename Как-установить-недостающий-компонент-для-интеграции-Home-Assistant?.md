@@ -11,7 +11,7 @@
 
 ***
 
-2) [Скачайте архивный файл](https://github.com/home-assistant/core/tags) соответствующий вашей версии Home Assistant и распакуйте из архива папку `components`. Полный путь к папке `core-2021.11.4.zip\core-2021.11.4\homeassistant\components\`
+2) [Скачайте архивный файл](https://github.com/home-assistant/core/tags) соответствующий вашей версии Home Assistant и распакуйте из архива папку `components`. Полный путь к папке `core-год.месяц.число.zip\core-год.месяц.число\homeassistant\components\`
 
 ***
 
