@@ -68,7 +68,7 @@ pip install emoji==1.5.0
 
 **Пример интеграции WLED**
 
-Открываем manifest.json интеграции WLED и ищем строчку requirements. В requirements указываются зависимый пакет `wled==0.8.0`
+Открываем manifest.json интеграции WLED и ищем строчку requirements. В requirements указывается зависимый пакет `wled==0.8.0`
 
 ```
 {
@@ -101,7 +101,7 @@ pip install packaging
 
 **Пример интеграции Xiaomi Gateway**
 
-Открываем manifest.json интеграции Xiaomi Gateway и ищем строчку requirements. В requirements указываются зависимый пакет `PyXiaomiGateway==0.13.4`
+Открываем manifest.json интеграции Xiaomi Gateway и ищем строчку requirements. В requirements указывается зависимый пакет `PyXiaomiGateway==0.13.4`
 
 ```
 {
