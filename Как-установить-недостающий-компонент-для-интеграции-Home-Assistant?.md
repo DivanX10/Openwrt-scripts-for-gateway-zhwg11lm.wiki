@@ -116,3 +116,11 @@ pip install PyXiaomiGateway==0.13.4
 
 Пример запуска интеграции WLED через Home Assistant  
 ![install wled](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/blob/main/image/pip%20install%20wled.jpg)
+
+**Как удалить пакет?**
+
+Пакет удаляется такой строчкой кода `pip uninstall` (имя пакета)
+
+Примеры
+* Удаляем пакет wled `pip uninstall wled`
+* Удаляем пакет PyXiaomiGateway `pip uninstall PyXiaomiGateway`
