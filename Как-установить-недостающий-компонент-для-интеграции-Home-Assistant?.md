@@ -39,7 +39,7 @@
 
 **Пример интеграции Mobile App**
 
-Открываем manifest.json интеграции Mobile App и ищем строчку requirements. В requirements указываются зависимые пакеты `["PyNaCl==1.4.0", "emoji==1.5.0"]`
+Открываем manifest.json интеграции Mobile App и ищем строчку requirements. В requirements указываются требуемые пакеты `["PyNaCl==1.4.0", "emoji==1.5.0"]`
 ```
 {
   "domain": "mobile_app",
@@ -68,7 +68,7 @@ pip install emoji==1.5.0
 
 **Пример интеграции WLED**
 
-Открываем manifest.json интеграции WLED и ищем строчку requirements. В requirements указывается зависимый пакет `wled==0.8.0`
+Открываем manifest.json интеграции WLED и ищем строчку requirements. В requirements указывается требуемый пакет `wled==0.8.0`
 
 ```
 {
@@ -101,7 +101,7 @@ pip install packaging
 
 **Пример интеграции Xiaomi Gateway**
 
-Открываем manifest.json интеграции Xiaomi Gateway и ищем строчку requirements. В requirements указывается зависимый пакет `PyXiaomiGateway==0.13.4`
+Открываем manifest.json интеграции Xiaomi Gateway и ищем строчку requirements. В requirements указывается требуемый пакет `PyXiaomiGateway==0.13.4`
 
 ```
 {
