@@ -24,6 +24,11 @@ panel_iframe:
 
 4) Перезагружаем Home Assistant
 
+## Справочник
+**Не открывается HASS Configurator, ошибка "Не удается получить доступ к сайту"**
+
+> Возможно не запущена служба `hass-configurator`. Запустить службу `hass-configurator`
+
 
 
 ## Источники
