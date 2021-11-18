@@ -104,6 +104,10 @@ pip uninstall hass-configurator -y
 > Установка интеграции HASS-конфигуратор будет производиться с помощью скрипта, но в конфигурационный файл configuration.yaml вам придется добавить строки вручную, а также будут два скрипта на удаление интеграции HASS-конфигуратор, где один скрипт не только удаляет интеграцию, но и закомментирует строки для HASS-конфигуратора, а после перезагрузит Home Assistant, а второй скрипт только удаляет интеграцию без вмешательства в configuration.yaml. Вы сами должны удалить из configuration.yaml строки или закомментировать их, а также сами должны перезагрузить Home Assistant
 
 **Установка интеграции HASS-конфигуратор**
+
+**Важно!**
+> Если нет интеграции `panel_iframe`, то надо скопировать в папку `components` интеграцию `panel_iframe`. Если не знаете как это сделать, то читаем [Как установить недостающий компонент для интеграции Home Assistant?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Как-установить-недостающий-компонент-для-интеграции-Home-Assistant%3F)
+
 ```
 wget https://raw.githubusercontent.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/main/integration/hass_configurator/install_hass_configurator.sh -O - | sh
 ```
@@ -158,6 +162,9 @@ wget  https://raw.githubusercontent.com/DivanX10/Openwrt-scripts-for-gateway-zhw
 pip show hass-configurator
 ```
 
+**Что делать, если нет интеграции panel_iframe?**
+
+> Надо скопировать в папку components интеграцию panel_iframe. Если не знаете как это сделать, то читаем Как установить недостающий компонент для интеграции Home Assistant?
 
 
 
