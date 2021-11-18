@@ -1,0 +1,68 @@
+## Описание
+HASS-конфигуратор - это небольшое веб-приложение (вы получаете к нему доступ через веб-браузер), которое предоставляет файловую систему-браузер и текстовый редактор для изменения файлов на компьютере, на котором запущен конфигуратор. Он был создан для того, чтобы упростить настройку домашнего помощника. Он оснащен редактором Ace, который поддерживает подсветку синтаксиса для различных языков кода/разметки. Файлы YAML (язык по умолчанию для файлов конфигурации Home Assistant) будут автоматически проверены на наличие синтаксических ошибок при редактировании.
+
+ВАЖНО: Конфигуратор извлекает библиотеки JavaScript, CSS и шрифты из CDNS. Следовательно, он не работает, когда ваше клиентское устройство находится в автономном режиме. И он доступен только для Python 3.
+
+## Установка вручную
+
+1) Установить пакет `hass-configurator` через консоль и перезагрузить шлюз. В LuCI должна появиться служба hass-configurator
+```
+pip install hass-configurator
+```
+
+2) Скопировать в папку `components` интеграцию `panel_iframe`. Если не знаете как это сделать, то читаем [Как установить недостающий компонент для интеграции Home Assistant?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Как-установить-недостающий-компонент-для-интеграции-Home-Assistant%3F)
+
+3) В configuration.yaml добавить
+
+```
+panel_iframe:
+  configurator:
+    title: Configurator
+    icon: mdi:square-edit-outline
+    url: http://ip:3218 # указываем IP адрес своего Home Assistant
+```
+
+4) Создадим службу `hass-configurator`. Копируем и вставляем код в консоль как есть, после чего в папке /etc/init.d/ появится файлик hass-configurator
+```
+cat > /etc/init.d/hass-configurator <<EOF
+#!/bin/sh /etc/rc.common
+START=99
+USE_PROCD=1
+start_service()
+{
+    procd_open_instance
+    procd_set_param command hass-configurator -b /etc/homeassistant
+    procd_set_param stdout 1
+    procd_set_param stderr 1
+    procd_close_instance
+}
+EOF
+```  
+
+5) Назначим права для управления службой hass-configurator
+```
+chmod +x /etc/init.d/hass-configurator
+```
+6) Активируем службу hass-configurator
+```
+/etc/init.d/hass-configurator enable
+```
+
+7) Запустим службу hass-configurator
+```
+/etc/init.d/hass-configurator start
+```
+
+8) Перезагружаем Home Assistant
+
+
+## Справочник
+**Не открывается HASS Configurator, ошибка "Не удается получить доступ к сайту"**
+
+> Возможно не запущена служба `hass-configurator`. Запустить службу `hass-configurator`
+
+
+
+## Источники
+* [HASS Configurator](https://github.com/danielperna84/hass-configurator)
+* [HASS Configurator WiKi](https://github.com/danielperna84/hass-configurator/wiki/Installation)
