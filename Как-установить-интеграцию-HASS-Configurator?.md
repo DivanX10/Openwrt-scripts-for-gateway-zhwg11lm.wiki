@@ -3,7 +3,7 @@ HASS-конфигуратор - это небольшое веб-приложе�
 
 ВАЖНО: Конфигуратор извлекает библиотеки JavaScript, CSS и шрифты из CDNS. Следовательно, он не работает, когда ваше клиентское устройство находится в автономном режиме. И он доступен только для Python 3.
 
-## Установка вручную (Все действия делаем через консоль)
+## Установка вручную
 
 1) Установить пакет `hass-configurator`
 ```
@@ -39,16 +39,16 @@ start_service()
 EOF
 ```  
 
-5) Назначим права для управления службой hass-configurator
+5) Назначим права для управления службой `hass-configurator`
 ```
 chmod +x /etc/init.d/hass-configurator
 ```
-6) Активируем службу hass-configurator
+6) Активируем службу `hass-configurator`
 ```
 /etc/init.d/hass-configurator enable
 ```
 
-7) Запустим службу hass-configurator
+7) Запустим службу `hass-configurator`
 ```
 /etc/init.d/hass-configurator start
 ```
@@ -56,6 +56,34 @@ chmod +x /etc/init.d/hass-configurator
 8) Перезагружаем Home Assistant
 ```
 /etc/init.d/homeassistant restart
+```
+
+
+## Удаление вручную
+
+Удаляем или комментируем строки в configuration.yaml и перезагружаем Home Assistant
+```
+#panel_iframe:
+#  configurator:
+#    title: Configurator
+#    icon: mdi:square-edit-outline
+#    url: http://ip:3218 # указываем IP адрес своего Home Assistant
+```
+
+
+Останавливаем службу `hass-configurator`
+```
+/etc/init.d/hass-configurator stop
+```
+
+Удаляем службу `hass-configurator`
+```
+rm /etc/init.d/hass-configurator
+```
+
+Удаляем пакет `hass-configurator`
+```
+pip uninstall hass-configurator -y
 ```
 
 
