@@ -1,8 +1,19 @@
 
-* [Link Text](WikiPage)
+
 * [Link Text 111](test#Страница-3)
 * [Страница-3](test#Страница-3)
+* [test#Страница-3][wiki/test#Страница-3]
+* [Страница 3] [id3]:
+
+
+
+***
+Примеры
+* [my internal link][internal-ref]
 * [Page Name](wiki/Page-Name)
+* [Link Text](WikiPage)
+***
+
 
 # Страница 1
 Ссылки
@@ -64,6 +75,7 @@ URL гиперссылки;
 
 
 # Страница 3
+[Страница 3] [id3]:1212
 Ссылки
 Markdown поддерживает два стиля оформления ссылок:
 
