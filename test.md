@@ -4,6 +4,7 @@
 * [Страница-3](test#Страница-3)
 * [test#Страница-3][wiki/test#Страница-3]
 * [Страница 3] [id3]:
+[Страница 3](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/test#Страница-3)
 
 
 
