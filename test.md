@@ -7,6 +7,7 @@
 * [Страница 3](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/test#page-3)
 * <code>[Тег1][https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/test#Страница-3]</code>
 * [[Страница 3 на анг|test#page-3]]
+* [Какой-то текст](#page-3)
 
 
 
