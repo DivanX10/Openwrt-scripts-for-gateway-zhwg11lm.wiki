@@ -149,3 +149,4 @@ wget  https://raw.githubusercontent.com/DivanX10/Openwrt-scripts-for-gateway-zhw
 ## Источники
 * [HASS Configurator](https://github.com/danielperna84/hass-configurator)
 * [HASS Configurator WiKi](https://github.com/danielperna84/hass-configurator/wiki/Installation)
+* [pip documentation](https://pip.pypa.io/en/stable/user_guide/)
