@@ -147,6 +147,10 @@ wget  https://raw.githubusercontent.com/DivanX10/Openwrt-scripts-for-gateway-zhw
 ```
 * Проверьте в configuration.yaml, не допущена ли ошибка. Верно ли указан IP адрес Home Assistant
 * Попробуйте перезагрузить шлюз
+* Проверьте, стоит ли пакет hass-configurator
+```
+pip show hass-configurator
+```
 
 
 
