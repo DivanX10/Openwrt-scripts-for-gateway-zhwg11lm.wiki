@@ -141,9 +141,13 @@ wget  https://raw.githubusercontent.com/DivanX10/Openwrt-scripts-for-gateway-zhw
 ## Справочник
 **Не открывается HASS Configurator, ошибка "Не удается получить доступ к сайту"**
 
-> Возможно не запущена служба `hass-configurator`. Запустить службу `hass-configurator`
+> Возможно не запущена служба `hass-configurator`. 
 
+**Запустить службу `hass-configurator`**
 
+```
+/etc/init.d/hass-configurator start
+```
 ***
 
 ## Источники
