@@ -4,8 +4,10 @@ HASS-конфигуратор - это небольшое веб-приложе�
 ВАЖНО: Конфигуратор извлекает библиотеки JavaScript, CSS и шрифты из CDNS. Следовательно, он не работает, когда ваше клиентское устройство находится в автономном режиме. И он доступен только для Python 3.
 
 В данной инструкции будут представлены два варианта установки и удаления интеграции HASS-конфигуратор
-* [Вручную](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Как-установить-интеграцию-HASS-Configurator%3F#Установка-вручную)
-* Автоматически
+* [Установка Вручную](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Как-установить-интеграцию-HASS-Configurator%3F#Установка-вручную)
+* [Удаление Вручную](https://raw.githubusercontent.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/main/integration/hass_configurator/uninstall_hass_configurator_del_conf_manual.sh)
+* [Установка автоматически]
+* [Удаление автоматически]
 
 ## Установка вручную
 
