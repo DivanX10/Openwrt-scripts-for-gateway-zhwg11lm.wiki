@@ -54,6 +54,9 @@ chmod +x /etc/init.d/hass-configurator
 ```
 
 8) Перезагружаем Home Assistant
+```
+/etc/init.d/homeassistant restart
+```
 
 
 ## Справочник
