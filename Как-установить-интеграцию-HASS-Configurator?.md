@@ -9,7 +9,8 @@ HASS-конфигуратор - это небольшое веб-приложе�
 * [Установка автоматически](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Как-установить-интеграцию-HASS-Configurator%3F#Установка-автоматически)
 * [Удаление автоматически](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Как-установить-интеграцию-HASS-Configurator%3F#Удаление-автоматически)
 
-[[ Справочник | https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Как-установить-интеграцию-HASS-Configurator%3F#Справочник ]]
+[Справочник](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Как-установить-интеграцию-HASS-Configurator%3F/_edit#Справочник)
+
 ## Установка вручную
 
 1) Установить пакет `hass-configurator`
