@@ -92,6 +92,8 @@ rm /etc/init.d/hass-configurator
 pip uninstall hass-configurator -y
 ```
 
+***
+
 ## Установка автоматически
 
 **Важно!**
@@ -102,6 +104,18 @@ pip uninstall hass-configurator -y
 wget https://raw.githubusercontent.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/main/integration/hass_configurator/install_hass_configurator.sh -O - | sh
 ```
 
+**В configuration.yaml добавить**
+```
+panel_iframe:
+  configurator:
+    title: Configurator
+    icon: mdi:square-edit-outline
+    url: http://ip:3218 # указываем IP адрес своего Home Assistant
+
+```
+
+## Удаление автоматически
+
 **Удаление интеграции HASS-конфигуратор с авто удалением и перезагрузкой Home Assistant**
 ```
 wget https://raw.githubusercontent.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/main/integration/hass_configurator/uninstall_hass_configurator_del_conf_auto.sh -O - | sh
@@ -111,10 +125,17 @@ wget https://raw.githubusercontent.com/DivanX10/Openwrt-scripts-for-gateway-zhwg
 ```
 wget  https://raw.githubusercontent.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/main/integration/hass_configurator/uninstall_hass_configurator_del_conf_manual.sh -O - | sh
 ```
+Удаляем или комментируем строки в configuration.yaml и перезагружаем Home Assistant
+```
+#panel_iframe:
+#  configurator:
+#    title: Configurator
+#    icon: mdi:square-edit-outline
+#    url: http://ip:3218 # указываем IP адрес своего Home Assistant
+```
 
 
-
-
+***
 
 
 ## Справочник
@@ -123,6 +144,7 @@ wget  https://raw.githubusercontent.com/DivanX10/Openwrt-scripts-for-gateway-zhw
 > Возможно не запущена служба `hass-configurator`. Запустить службу `hass-configurator`
 
 
+***
 
 ## Источники
 * [HASS Configurator](https://github.com/danielperna84/hass-configurator)
