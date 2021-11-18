@@ -1,7 +1,6 @@
 
 * [Link Text](WikiPage)
-* [Страница 3](WikiPage)
-* [Page Name](wiki/#Страница 3)
+* [Страница-3](wiki/test#Страница-3)
 * [Page Name](wiki/Page-Name)
 
 # Страница 1
