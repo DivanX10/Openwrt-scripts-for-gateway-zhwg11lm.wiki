@@ -102,12 +102,12 @@ wget https://raw.githubusercontent.com/DivanX10/Openwrt-scripts-for-gateway-zhwg
 
 **Удаление интеграции HASS-конфигуратор с авто удалением и перезагрузкой Home Assistant**
 ```
-
+wget https://raw.githubusercontent.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/main/integration/hass_configurator/uninstall_hass_configurator_del_conf_auto.sh -O - | sh
 ```
 
 **Удаление интеграции HASS-конфигуратор. Удаляете строки в в configuration.yaml и перезагружаете вручную Home Assistant**
 ```
-
+wget  https://raw.githubusercontent.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/main/integration/hass_configurator/uninstall_hass_configurator_del_conf_manual.sh -O - | sh
 ```
 
 
