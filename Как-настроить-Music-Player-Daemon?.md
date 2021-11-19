@@ -117,6 +117,21 @@ media_player:
     port: 6600
 ```
 
+### Как с Home Assistant запустить аудиофайл?
+Не важно где стоит у вас Home Assistant, на шлюзе или на сервере или на Raspberry, если MPD настроен верно, то вам достаточно указать как на примере ниже 
+
+```
+service: media_player.play_media
+target:
+  entity_id: media_player.aqara_gateway_01
+data:
+  media_content_type: music
+  media_content_id: notification_washing_finished_alena.mp3
+```
+
+
+
+***
 
 # Источники
 [Music Player Daemon](https://www.home-assistant.io/integrations/mpd/)
