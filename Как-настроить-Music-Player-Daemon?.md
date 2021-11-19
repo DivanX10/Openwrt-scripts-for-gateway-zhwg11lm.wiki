@@ -1,5 +1,8 @@
 Можете посмотреть [видеомануал](https://youtu.be/ur4laA1UsbI) на моем канале "Умный дом с Диваном"
 
+
+# Установка
+
 Установить пакет mpd-full через LuCI. Делаем как на скриншоте.
 1. Обновить список пакетов
 1. В поиске ввести mpd-full
@@ -91,3 +94,30 @@ touch /mpd/database
 ```
 touch /mpd/log
 ```
+
+### Как добавить в Home Assistant на шлюзе?
+Добавить configuration.yaml следующие строки
+
+```
+media_player:
+  - platform: mpd
+    name: "укажите любое имя"
+    host: localhost
+    port: 6600
+```
+
+### Как добавить в Home Assistant не на шлюзе?
+Добавить configuration.yaml следующие строки
+
+```
+media_player:
+  - platform: mpd
+    name: "укажите любое имя"
+    host: укажите ip адрес шлюза
+    port: 6600
+```
+
+
+# Источники
+[Music Player Daemon](https://www.home-assistant.io/integrations/mpd/)
+
