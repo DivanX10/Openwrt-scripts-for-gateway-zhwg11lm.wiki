@@ -35,3 +35,5 @@ data:
 # управлять громкостью каналов ( с обратной связью и получением текущего значения громкости )
 # отправка температуры процессора по mqtt
 ```
+
+Пакет lumimqttd можно скачать [здесь](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/blob/main/packages/lumimqttd_0.0.14-1_arm_cortex-a9_neon.ipk)
