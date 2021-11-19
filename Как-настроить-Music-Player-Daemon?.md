@@ -131,7 +131,7 @@ data:
 ```
 
 ### Как можно проверить работу MPD?
-Установите [MPD клиент Auremo для Windows](https://code.google.com/archive/p/auremo/) на Windows. В настройках укажите IP адрес шлюза и если настроено все верно, то MPD клиент подключится и будет работать
+Установите [MPD клиент Auremo для Windows](https://code.google.com/archive/p/auremo/) на Windows. В настройках укажите IP адрес шлюза и если настроено верно, то MPD клиент подключится и будет работать.
 
 
 
