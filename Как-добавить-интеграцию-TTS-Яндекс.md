@@ -25,6 +25,8 @@ data:
 
 ## lumimqttd
 
+> lumimqttd, это альтернативный вариант lumimqtt. Вы можете на свое усмотрению использовать либо lumimqtt, либо lumimqttd.
+
 **Что умеет делать lumimqttd?**
 ```
 В нем есть:
