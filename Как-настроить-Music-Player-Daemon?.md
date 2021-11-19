@@ -3,14 +3,15 @@
 
 # Установка
 
-Установить пакет mpd-full через LuCI. Делаем как на скриншоте.
+**Установить пакет mpd-full через LuCI. Делаем как на скриншоте**
 1. Обновить список пакетов
 1. В поиске ввести mpd-full
 1. Установить найденный пакет mpd-full 
 
 ![MPD](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/blob/main/image/install%20full-mpd.jpg)
 
-Конфигурационный файлик mpd.conf, который находится по пути /etc привести в такой вид.
+**Конфигурационный файлик mpd.conf, который находится по пути /etc привести в такой вид**
+> Важно! По умолчанию в конфиге mpd.conf раскомментированы строки для audio_output. Рекомендую сохранить оригинальный mpd.conf в бэкап и после удалить из него все. Внутри файлика mpd.conf должно быть все пусто, только после этого вставляйте этот код. Почему так рекомендую? Потому что, если не забыть про комментирование самых нижних строк, то при добавлении рабочего параметра в mpd.conf MDP клиент может не заработать.
 
 ```
 state_file			"/etc/mpd.state" # Читаем примечание внизу "Как настроить MPD, чтобы сохранял уровень громкости?"
@@ -129,10 +130,13 @@ data:
   media_content_id: notification_washing_finished_alena.mp3
 ```
 
+### Как можно проверить работу MPD?
+Установите [MPD клиент Auremo для Windows](https://code.google.com/archive/p/auremo/) на Windows. В настройках укажите IP адрес шлюза и если настроено все верно, то MPD клиент подключится и будет работать
+
 
 
 ***
 
 # Источники
-[Music Player Daemon](https://www.home-assistant.io/integrations/mpd/)
-
+* [Music Player Daemon](https://www.home-assistant.io/integrations/mpd/)
+* [Скачать MPD клиент Auremo для Windows](https://code.google.com/archive/p/auremo/)
