@@ -40,6 +40,7 @@
 1. [Как установить недостающий компонент для интеграции Home Assistant?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Как-установить-недостающий-компонент-для-интеграции-Home-Assistant%3F)
 1. [Как установить интеграцию Passive BLE Monitor?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Как-установить-интеграцию-Passive-BLE-Monitor%3F)
 1. [Как установить интеграцию HASS Configurator?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Как-установить-интеграцию-HASS-Configurator%3F)
+1. [Как добавить интеграцию TTS Яндекс](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Как-добавить-интеграцию-TTS-Яндекс)
 </details>
 
 
