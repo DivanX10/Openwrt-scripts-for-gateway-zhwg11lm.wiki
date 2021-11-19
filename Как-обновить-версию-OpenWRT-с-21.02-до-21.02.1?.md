@@ -7,7 +7,17 @@
 ![checkbox](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/blob/main/image/squashfs-sysupgrade-checkbox.jpg)
 
 ***
+## Резервное копирование
 
+Бэкап будет лежать в папке /tmp
+```
+tar cvz -f /tmp/backup_$(date +%d-%m-20%y_%H-%M).tar.gz -C /overlay/upper/ /overlay/upper/
+
+```
+
+***
+
+## Обновляем OpenWRT
 [Скачиваем образ](https://openlumi.github.io/releases/21.02.1/targets/imx6/generic/) `xxxx-squashfs-sysupgrade.bin` для своего шлюза (смотрим на название файла). Делаем обновление через LuCI. 
 
 > **Важно! Смотрите на название файла xxxx-squashfs-sysupgrade.bin. Ниже пояснение для какого шлюза эти файлы**
