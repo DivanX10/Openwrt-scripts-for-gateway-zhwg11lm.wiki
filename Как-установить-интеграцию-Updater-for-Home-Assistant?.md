@@ -48,6 +48,11 @@ homeassistant:
 
 Cоздаем сенсор для каждой интеграции, который, либо прописываем в `configuration.yaml`, либо закидываем в packages. Сенсор будет считывать с файлика `version.txt` версию интеграции, который создает интеграция [Updater for Home Assistant](https://github.com/AlexxIT/Updater) при запуске. Важно указывать полный путь к файлику `version.txt`.
 
+> **Важно! Указывать нужно путь к установленным интеграциям и в папке с интеграции должен быть файлик `version.txt`, создаем его сами и он может быть совершенно пустым. Но если этого не сделать, то при проверке конфигурации в Home Assistant получим такую ошибку**
+
+> Invalid config for [sensor.file]: not a file for dictionary value @ data['file_path']. Got '/etc/homeassistant/custom_components/yandex_smart_home/version.txt'. (See ?, line ?).
+
+
 **Пример сенсора для интеграции [Yandex Station](https://github.com/AlexxIT/YandexStation)**
 ```
 sensor:
@@ -110,3 +115,4 @@ sensor:
 * [Интеграция Yandex Station Intents](https://github.com/dext0r/ha-yandex-station-intents)
 * [Удобная настройка (конфигурация) Home Assistant](https://sprut.ai/client/blog/3180)
 * [Интеграция File](https://www.home-assistant.io/integrations/file/)
+* [Command line Sensor](https://www.home-assistant.io/integrations/sensor.command_line/#usage-of-json-attributes-in-command-output)
