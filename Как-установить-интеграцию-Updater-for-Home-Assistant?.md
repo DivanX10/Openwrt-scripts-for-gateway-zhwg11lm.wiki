@@ -21,9 +21,9 @@ switch:
 Пример файлика updater.txt
 ```
 https://github.com/AlexxIT/YandexStation
-https://github.com/dmitry-k/yandex_smart_home (пока данная интеграция не загружается)
-https://github.com/ollo69/ha-smartthinq-sensors
+https://github.com/dmitry-k/yandex_smart_home
 https://github.com/dext0r/ha-yandex-station-intents
+https://github.com/custom-components/ble_monitor
 ```
 
 4) Перезагружаем Home Assistant
@@ -56,7 +56,7 @@ Cоздаем сенсор для каждой интеграции, котор�
 **Пример сенсора для интеграции [Yandex Station](https://github.com/AlexxIT/YandexStation)**
 ```
 sensor:
-  - name: integration_yandex_station
+  - name: "Интеграция yandex_station" 
     platform: file
     file_path: /etc/homeassistant/custom_components/yandex_station/version.txt
 ```
@@ -64,7 +64,7 @@ sensor:
 **Пример сенсора для интеграции [Yandex Smart Home](https://github.com/dmitry-k/yandex_smart_home)**
 ```
 sensor:
-  - name: integration_yandex_smart_home
+  - name: "Интеграция yandex_smart_home"
     platform: file
     file_path: /etc/homeassistant/custom_components/yandex_smart_home/version.txt
 ```
@@ -72,11 +72,18 @@ sensor:
 **Пример сенсора для интеграции [Yandex Station Intents](https://github.com/dext0r/ha-yandex-station-intents)**
 ```
 sensor:
-  - name: integration_yandex_station_intents
+  - name: "Интеграция yandex_station_intents"
     platform: file
     file_path: /etc/homeassistant/custom_components/yandex_station_intents/version.txt
 ```
 
+**Пример сенсора для интеграции [Passive BLE Monitor](https://github.com/custom-components/ble_monitor)**
+```
+sensor:
+  - name: "Интеграция ble_monitor"
+    platform: file
+    file_path: /etc/homeassistant/custom_components/ble_monitor/version.txt
+```
 
 Я создал один файлик `updating_custom_components.yaml` и добавил в него выключатель и сенсор  
 ```
@@ -93,17 +100,21 @@ switch:
 
 
 sensor:
-  - name: integration_yandex_station
+  - name: "Интеграция yandex_station" 
     platform: file
     file_path: /etc/homeassistant/custom_components/yandex_station/version.txt
 
-  - name: integration_yandex_smart_home
+  - name: "Интеграция yandex_smart_home"
     platform: file
     file_path: /etc/homeassistant/custom_components/yandex_smart_home/version.txt
 
-  - name: integration_yandex_station_intents
+  - name: "Интеграция yandex_station_intents"
     platform: file
     file_path: /etc/homeassistant/custom_components/yandex_station_intents/version.txt
+
+  - name: "Интеграция ble_monitor"
+    platform: file
+    file_path: /etc/homeassistant/custom_components/ble_monitor/version.txt
 
 ```
 
