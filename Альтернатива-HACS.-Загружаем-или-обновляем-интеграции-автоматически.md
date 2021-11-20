@@ -21,7 +21,7 @@ switch:
 2) Файлик updater.txt создать вручную и закинуть в /etc/homeassistant/
 3) В файлик добавляем ссылки на интеграции, которые желаем загрузить в папку `custom_components` или обновить установленные интеграции в папке `custom_components`. Добавляем ссылки с github на нужные нам интеграции, которые будут скачаны и загружены в папку `custom_components` или обновлены до последней версии
 
-Пример файлика updater.txt
+Пример файлика `updater.txt`
 ```
 https://github.com/AlexxIT/YandexStation
 https://github.com/dmitry-k/yandex_smart_home
