@@ -56,7 +56,7 @@ Cоздаем сенсор для каждой интеграции, котор�
 **Пример сенсора для интеграции [Yandex Station](https://github.com/AlexxIT/YandexStation)**
 ```
 sensor:
-  - name: "Интеграция yandex_station" 
+  - name: "Integration Yandex Station" 
     platform: file
     file_path: /etc/homeassistant/custom_components/yandex_station/version.txt
 ```
@@ -64,7 +64,7 @@ sensor:
 **Пример сенсора для интеграции [Yandex Smart Home](https://github.com/dmitry-k/yandex_smart_home)**
 ```
 sensor:
-  - name: "Интеграция yandex_smart_home"
+  - name: "Integration Yandex Smart Home"
     platform: file
     file_path: /etc/homeassistant/custom_components/yandex_smart_home/version.txt
 ```
@@ -72,7 +72,7 @@ sensor:
 **Пример сенсора для интеграции [Yandex Station Intents](https://github.com/dext0r/ha-yandex-station-intents)**
 ```
 sensor:
-  - name: "Интеграция yandex_station_intents"
+  - name: "Integration Yandex Station Intents"
     platform: file
     file_path: /etc/homeassistant/custom_components/yandex_station_intents/version.txt
 ```
@@ -80,12 +80,12 @@ sensor:
 **Пример сенсора для интеграции [Passive BLE Monitor](https://github.com/custom-components/ble_monitor)**
 ```
 sensor:
-  - name: "Интеграция ble_monitor"
+  - name: "Integration Passive BLE Monitor"
     platform: file
     file_path: /etc/homeassistant/custom_components/ble_monitor/version.txt
 ```
 
-Я создал один файлик `updating_custom_components.yaml` и добавил в него выключатель и сенсор  
+Я создал один файлик `updating_custom_components.yaml` и добавил в него выключатель для загрузки\обновления интеграции и сенсоры
 ```
 switch:
   - platform: command_line
@@ -100,19 +100,19 @@ switch:
 
 
 sensor:
-  - name: "Интеграция yandex_station" 
+  - name: "Integration Yandex Station" 
     platform: file
     file_path: /etc/homeassistant/custom_components/yandex_station/version.txt
 
-  - name: "Интеграция yandex_smart_home"
+  - name: "Integration Yandex Smart Home"
     platform: file
     file_path: /etc/homeassistant/custom_components/yandex_smart_home/version.txt
 
-  - name: "Интеграция yandex_station_intents"
+  - name: "Integration Yandex Station Intents"
     platform: file
     file_path: /etc/homeassistant/custom_components/yandex_station_intents/version.txt
 
-  - name: "Интеграция ble_monitor"
+  - name: "Integration Passive BLE Monitor"
     platform: file
     file_path: /etc/homeassistant/custom_components/ble_monitor/version.txt
 
