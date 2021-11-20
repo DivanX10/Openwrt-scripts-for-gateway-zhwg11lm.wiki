@@ -34,13 +34,15 @@
   <summary><b>FAQ Zigbee</b></summary>
 
 
+1. [Какие устройства zigbee я могу добавить в шлюз?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Какие-устройства-zigbee-я-могу-добавить-в-шлюз%3F)
 1. [Где взять прошивки для модуля Zigbee?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Где-взять-прошивки-для-модуля-zigbee%3F)
+1. [ZHA. Какую прошивку ставить?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/ZHA.-Какую-прошивку-ставить%3F)
 1. [Установил zigbee2mqtt. Не работает веб страница zigbee2mqtt](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Установил-zigbee2mqtt.-Не-работает-веб-страница-zigbee2mqtt)
 1. [Ведение журнала отладки Zigbee herdsman. Как получить лог Zigbee herdsman?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Ведение-журнала-отладки-Zigbee-herdsman.-Как-получить-лог-zigbee-herdsman%3F)
 1. [Как шлюз перевести в режим роутера или в режим координатора?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Как-шлюз-перевести-в-режим-роутера-или-в-режим-координатора%3F)
-1. [ZHA. Какую прошивку ставить?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/ZHA.-Какую-прошивку-ставить%3F)
 1. [Устройства Zigbee часто отваливаются](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Устройства-zigbee-часто-отваливаются)
 1. [Чем отличается Erase PDM от Soft reset?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Чем-отличается-Erase-PDM-от-Soft-reset%3F)
+
 
 
 
