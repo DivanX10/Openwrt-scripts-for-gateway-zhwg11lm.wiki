@@ -61,6 +61,11 @@
 
 </details>
 
+<details>
+  <summary><b>Ссылки на различные проекты для OpenWRT</b></summary>
 
 
+* [Openlumi](https://github.com/openlumi)
+* [Lumi custom feed](https://github.com/Alx2000y/lumi-custom-feed)
 
+</details>
