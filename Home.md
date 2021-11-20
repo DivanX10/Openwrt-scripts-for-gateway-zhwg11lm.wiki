@@ -56,7 +56,7 @@
 1. [Как установить интеграцию Passive BLE Monitor?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Как-установить-интеграцию-Passive-BLE-Monitor%3F)
 1. [Как установить интеграцию HASS Configurator?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Как-установить-интеграцию-HASS-Configurator%3F)
 1. [Как добавить интеграцию TTS Яндекс](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Как-добавить-интеграцию-TTS-Яндекс)
-1. [Как установить интеграцию Updater for Home Assistant?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Как-установить-интеграцию-Updater-for-Home-Assistant%3F)
+1. [Альтернатива HACS. Загружаем или обновляем интеграции автоматически](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Как-установить-интеграцию-Updater-for-Home-Assistant%3F)
 
 
 </details>
