@@ -1,4 +1,4 @@
-Это легкая альтернатива HACS и данная интеграция [Updater](https://github.com/AlexxIT/Updater) позволит загрузить необходимую интеграцию или обновлять установленные интеграции, которые указаны в файлике `updater.txt`
+Это легкая альтернатива HACS и данная интеграция [Updater](https://github.com/AlexxIT/Updater) позволит загрузить необходимую интеграцию или обновить установленную интеграцию, которые указаны в файлике `updater.txt`
 
 ![Integration version](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/blob/main/image/integration%20version.JPG)
 
