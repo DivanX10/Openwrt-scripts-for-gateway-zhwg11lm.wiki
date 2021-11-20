@@ -4,8 +4,12 @@
 ### Где скачать прошивку для модуля zigbee, для работы zigbee2mqtt?
 Все прошивки для модуля zigbee находятся [здесь](https://github.com/openlumi/JN-ZigbeeNodeControlBridge-firmware/releases)
 
+***
+
 ### Где скачать прошивку для модуля zigbee, для работы ZHA?
 Для ZHA надо ставить оригинальную прошивку ZiGate и только baudrate 115200. Прошивку можно скачать [здесь](https://github.com/openlumi/ZiGate/releases)
+
+***
 
 
 ### Зачем нужно прошивать модуль zigbee?
