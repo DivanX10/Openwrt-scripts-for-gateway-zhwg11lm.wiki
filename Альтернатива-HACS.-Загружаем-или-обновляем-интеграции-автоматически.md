@@ -10,7 +10,7 @@ switch:
   - platform: command_line
     switches:
       updater:
-        friendly_name: Updater
+        friendly_name: Update integration
         command_on: python /etc/homeassistant/updater.py update
         command_off: python /etc/homeassistant/updater.py
         command_state: |
