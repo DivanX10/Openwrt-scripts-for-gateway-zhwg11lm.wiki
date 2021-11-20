@@ -32,6 +32,81 @@ https://github.com/dext0r/ha-yandex-station-intents
 > * updater.json
 > * updater.py
 
+***
+
+
+## Сенсор
+
+При желании можно вывести сенсор установленной версии пользовательской интеграции. Для этого мы будем использовать интеграцию [File](https://www.home-assistant.io/integrations/file/). Для работы нам необходимо добавить внешний путь /etc/homeassistant/ в исключение
+
+В `configuration.yaml` добавляем строку
+```
+homeassistant:
+  allowlist_external_dirs:
+    - /etc/homeassistant
+```
+
+Cоздаем сенсор для каждой интеграции, который, либо прописываем в `configuration.yaml`, либо закидываем в packages. Сенсор будет считывать с файлика `version.txt` версию интеграции, который создает интеграция [Updater for Home Assistant](https://github.com/AlexxIT/Updater)
+
+**Пример сенсора для интеграции [Yandex Station](https://github.com/AlexxIT/YandexStation)**
+```
+sensor:
+  - name: integration_yandex_station
+    platform: file
+    file_path: /etc/homeassistant/custom_components/yandex_station/version.txt
+```
+
+**Пример сенсора для интеграции [Yandex Smart Home](https://github.com/dmitry-k/yandex_smart_home)**
+```
+sensor:
+  - name: integration_yandex_smart_home
+    platform: file
+    file_path: /etc/homeassistant/custom_components/yandex_smart_home/version.txt
+```
+
+**Пример сенсора для интеграции [Yandex Station Intents](https://github.com/dext0r/ha-yandex-station-intents)**
+```
+sensor:
+  - name: integration_yandex_station_intents
+    platform: file
+    file_path: /etc/homeassistant/custom_components/yandex_station_intents/version.txt
+```
+
+
+Я создал один файлик `updating_custom_components.yaml` и добавил в него выключатель и сенсор  
+```
+switch:
+  - platform: command_line
+    switches:
+      updater:
+        friendly_name: Updater
+        command_on: python /etc/homeassistant/updater.py update  # run updates process
+        command_off: python /etc/homeassistant/updater.py # force reload witout timeout
+        command_state: |
+          python -B -c "exec('''try: import updater\nexcept ModuleNotFoundError: from urllib.request import urlretrieve; urlretrieve('https://raw.github.com/AlexxIT/Updater/master/updater.py', '/etc/homeassistant/updater.py'); import updater'''); updater.run(interval=3600)"
+        command_timeout: 1800  # this is timeout, not update interval!
+
+
+sensor:
+  - name: integration_yandex_station
+    platform: file
+    file_path: /etc/homeassistant/custom_components/yandex_station/version.txt
+
+  - name: integration_yandex_smart_home
+    platform: file
+    file_path: /etc/homeassistant/custom_components/yandex_smart_home/version.txt
+
+  - name: integration_yandex_station_intents
+    platform: file
+    file_path: /etc/homeassistant/custom_components/yandex_station_intents/version.txt
+
+```
+
+
+
 ## Источники
 * [Интеграция Updater](https://github.com/AlexxIT/Updater)
+* [Интеграция Yandex Smart Home](https://github.com/dmitry-k/yandex_smart_home)
+* [Интеграция Yandex Station Intents](https://github.com/dext0r/ha-yandex-station-intents)
 * [Удобная настройка (конфигурация) Home Assistant](https://sprut.ai/client/blog/3180)
+* [Интеграция File](https://www.home-assistant.io/integrations/file/)
