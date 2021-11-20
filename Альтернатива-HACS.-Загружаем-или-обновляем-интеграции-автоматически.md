@@ -31,9 +31,10 @@ https://github.com/custom-components/ble_monitor
 
 4) Перезагружаем Home Assistant
 5) Выводим в lovelace выключатель и включаем его
-6) Если все сделано правильно, то в папке `custom_components` должны появиться интеграции, которые мы указали в файлике `updater.txt` и в `/etc/homeassistant/` появятся два файлика
+6) Если все сделано правильно, то в папке `custom_components` должны появиться интеграции, которые мы указали в файлике `updater.txt` и в `/etc/homeassistant/` появятся два файлика + созданный нами файлик `updater.txt`. В итоге должно быть 3 файлика
 > * updater.json
 > * updater.py
+> * updater.txt
 
 ***
 
