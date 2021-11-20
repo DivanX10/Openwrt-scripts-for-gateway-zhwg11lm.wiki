@@ -1,4 +1,7 @@
-Данная интеграция позволит загрузить отсутствующую интеграцию или обновлять установленные интеграции, что указано в файлике updater.txt
+Это легкая альтернатива HACS и данная интеграция [Updater](https://github.com/AlexxIT/Updater) позволит загрузить необходимую интеграцию или обновлять установленные интеграции, которые указаны в файлике `updater.txt`
+
+![Integration version](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/blob/main/image/integration%20version.JPG)
+
 
 1) Создаем в `configuration.yaml` или, если у вас настроен packages, то просто закидываем в packages. Про удобную конфигурацию читаем [здесь](https://sprut.ai/client/blog/3180)
 
