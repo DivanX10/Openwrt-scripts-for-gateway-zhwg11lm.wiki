@@ -52,12 +52,12 @@
   <summary><b>FAQ HomeAssistant и полезные интеграции</b></summary>
 
 1. Cкрипты для установки и удаления Home Assistant, а также создания бэкапа находятся [здесь](https://github.com/DivanX10/OpenWRT-and-Home-Assistant)
-1. Интеграция [Updater for Home Assistant](https://github.com/AlexxIT/Updater)
-1. Интеграция [Облачный Yandex Smart Home](https://github.com/dmitry-k/yandex_smart_home)
 1. [Как установить недостающий компонент для интеграции Home Assistant?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Как-установить-недостающий-компонент-для-интеграции-Home-Assistant%3F)
 1. [Как установить интеграцию Passive BLE Monitor?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Как-установить-интеграцию-Passive-BLE-Monitor%3F)
 1. [Как установить интеграцию HASS Configurator?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Как-установить-интеграцию-HASS-Configurator%3F)
 1. [Как добавить интеграцию TTS Яндекс](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Как-добавить-интеграцию-TTS-Яндекс)
+1. [Как установить интеграцию Updater for Home Assistant?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Как-установить-интеграцию-Updater-for-Home-Assistant%3F)
+
 
 </details>
 
