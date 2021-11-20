@@ -46,7 +46,7 @@ homeassistant:
     - /etc/homeassistant
 ```
 
-Cоздаем сенсор для каждой интеграции, который, либо прописываем в `configuration.yaml`, либо закидываем в packages. Сенсор будет считывать с файлика `version.txt` версию интеграции, который создает интеграция [Updater for Home Assistant](https://github.com/AlexxIT/Updater)
+Cоздаем сенсор для каждой интеграции, который, либо прописываем в `configuration.yaml`, либо закидываем в packages. Сенсор будет считывать с файлика `version.txt` версию интеграции, который создает интеграция [Updater for Home Assistant](https://github.com/AlexxIT/Updater) при запуске. Важно указывать полный путь к файлику `version.txt`.
 
 **Пример сенсора для интеграции [Yandex Station](https://github.com/AlexxIT/YandexStation)**
 ```
