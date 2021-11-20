@@ -18,7 +18,7 @@ switch:
         command_timeout: 1800
 ```
 
-2) Файлик updater.txt создать вручную и закинуть в /etc/homeassistant/
+2) Файлик `updater.txt` создать вручную и закинуть в `/etc/homeassistant/`
 3) В файлик добавляем ссылки на интеграции, которые желаем загрузить в папку `custom_components` или обновить установленные интеграции в папке `custom_components`. Добавляем ссылки с github на нужные нам интеграции, которые будут скачаны и загружены в папку `custom_components` или обновлены до последней версии
 
 Пример файлика `updater.txt`
@@ -31,7 +31,7 @@ https://github.com/custom-components/ble_monitor
 
 4) Перезагружаем Home Assistant
 5) Выводим в lovelace выключатель и включаем его
-6) Если все сделано правильно, то в папке `custom_components` должны появиться интеграции, которые мы указали в файлике `updater.txt` и в /etc/homeassistant/ появятся два файлика
+6) Если все сделано правильно, то в папке `custom_components` должны появиться интеграции, которые мы указали в файлике `updater.txt` и в `/etc/homeassistant/` появятся два файлика
 > * updater.json
 > * updater.py
 
@@ -40,7 +40,7 @@ https://github.com/custom-components/ble_monitor
 
 ## Сенсор
 
-При желании можно вывести сенсор установленной версии пользовательской интеграции. Для этого мы будем использовать интеграцию [File](https://www.home-assistant.io/integrations/file/). Для работы нам необходимо добавить внешний путь /etc/homeassistant/ в исключение
+При желании можно вывести сенсор установленной версии пользовательской интеграции. Для этого мы будем использовать интеграцию [File](https://www.home-assistant.io/integrations/file/). Для работы нам необходимо добавить внешний путь `/etc/homeassistant/` в исключение
 
 В `configuration.yaml` добавляем строку
 ```
