@@ -116,3 +116,4 @@ sensor:
 * [Удобная настройка (конфигурация) Home Assistant](https://sprut.ai/client/blog/3180)
 * [Интеграция File](https://www.home-assistant.io/integrations/file/)
 * [Command line Sensor](https://www.home-assistant.io/integrations/sensor.command_line/#usage-of-json-attributes-in-command-output)
+* [Allowlist external dirs](https://www.home-assistant.io/docs/configuration/basic/)
