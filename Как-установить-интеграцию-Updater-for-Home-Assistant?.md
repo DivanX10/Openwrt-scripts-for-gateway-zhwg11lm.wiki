@@ -28,7 +28,9 @@ https://github.com/dext0r/ha-yandex-station-intents
 
 4) Перезагружаем Home Assistant
 5) Выводим в lovelace выключатель и включаем его
-6) Если все сделано правильно, то в папке `custom_components` должны появиться интеграции, которые мы указали в файлике `updater.txt`
+6) Если все сделано правильно, то в папке `custom_components` должны появиться интеграции, которые мы указали в файлике `updater.txt` и в /etc/homeassistant/ появятся два файлика
+> * updater.json
+> * updater.py
 
 ## Источники
 * [Интеграция Updater](https://github.com/AlexxIT/Updater)
