@@ -52,7 +52,43 @@ df -h
 ![console webdav](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/blob/main/image/console_webdav.JPG)
 
 
-## Пример скрипта для бэкапа. Создайте файлик и скопируйте данный код. 
+## Резервное копирование
+
+Вы можете делать полную копию шлюза или частичное. На ваше усмотрение
+ 
+**Полный бэкап шлюза**
+
+Создадим папку `backup_gw`
+```
+mkdir -p /mnt/yandex_webdav/backup_gw
+```
+
+Запуск бэкапа 
+```
+tar cvz -f /mnt/yandex_webdav/backup_gw/lumi_backup-rc4-zerotier-webdaw-$(date +%d-%m-20%y_%H-%M).tar.gz -C /overlay/upper/ /overlay/upper/
+```
+
+
+**Выборочный бэкап**
+
+Данный вариант можно использовать для запуска бэкапа с Home Assistant
+
+Создадим папку для скриптов `scripts`
+```
+mkdir /scripts
+```
+
+Создадим файл `backup_gateway.sh`
+```
+touch /scripts/backup_gateway.sh
+```
+
+Откроем файл и вставим код
+```
+nano /scripts/backup_gateway.sh
+```
+
+Вставляем код
 * В строке backup вы указываете нужный путь, где будет храниться бэкап
 * В строке bkpfolder указываем какие папки нужно бэкапить
 * В строке bkpfile указываем какие файлы нужно бэкапить
@@ -79,3 +115,12 @@ tar -cvf $backup $OF $bkpfolder $of $bkpfile&&
 echo "The backup was completed successfully"
 ```
 
+Присвоим права на запуск скрипта
+```
+chmod +x /scripts/backup_gateway.sh
+```
+
+Запуск скрипта
+```
+sh /scripts/backup_gateway.sh
+```
