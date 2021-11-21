@@ -22,6 +22,7 @@
   <summary><b>FAQ MQTT</b></summary>
 
 
+1. [Как я могу пробросить устройства на внешний умный дом?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Как-я-могу-пробросить-устройства-на-внешний-умный-дом%3F)
 1. [Как установить и настроить mosquitto? Зачем это нужно?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Как-установить-и-настроить-mosquitto%3F-Зачем-это-нужно%3F)
 1. [Установил mosquitto, а подключиться через MQTT Explorer к mqtt не могу](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Установил-mosquitto,-а-подключиться-через-MQTT-Explorer-к-mqtt-не-могу)
 1. [Как настроить mqtt мост?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/MQTT-мост)
