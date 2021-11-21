@@ -2,7 +2,7 @@
 
 Выражаю благодарность @CEBEPYC! и @Clear_Highway за инструкцию и сам замечательный пакет davfs2
 
-> **Важно! На данный момент пакет davfs2 надёжно работает только в OpenWRT 21.02.0 и 21.02.1**
+> **Важно! Создание полного Backup на Webdav занимает довольно продолжительное время и сопровождается тормозами на самом шлюзе. Если использовать выборочный бэкап, то время создания бэкапа будет быстрее.**
 
 ## Установка WebDav
 
@@ -66,6 +66,17 @@ mkdir -p /mnt/yandex_webdav/backup_gw
 Запуск бэкапа 
 ```
 tar cvz -f /mnt/yandex_webdav/backup_gw/backup_gw-$(date +%d-%m-20%y_%H-%M).tar.gz -C /overlay/upper/ /overlay/upper/
+```
+
+***
+
+При желании можно добавить создание бэкапа в планировщик задач (Cron). System => Scheduled Tasks. Для удобства можете воспользоваться [CRON генератором](https://crontab.guru)
+
+На примере запуск бэкапа в 03:00 часа, ежедневно
+
+```
+0 3 * * * tar cvz -f /mnt/yandex_webdav/backup_gw/backup_gw-$(date +%d-%m-20%y_%H-%M).tar.gz -C /overlay/upper/ /overlay/upper/ 
+
 ```
 
 
