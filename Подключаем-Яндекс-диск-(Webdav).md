@@ -153,15 +153,15 @@ START=99
 STOP=65
 
 start_service(){
-        mount.davfs https://webdav.yandex.ru /mnt/yandex_webdav
+mount.davfs https://webdav.yandex.ru /mnt/yandex_webdav
 }
 
 start() {
-        mount.davfs https://webdav.yandex.ru /mnt/yandex_webdav
+mount.davfs https://webdav.yandex.ru /mnt/yandex_webdav
 }
 
 stop() {
-        umount /mnt/yandex_webdav
+umount /mnt/yandex_webdav
 }
 
 EOF
