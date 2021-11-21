@@ -138,8 +138,69 @@ chmod +x /scripts/backup_gateway.sh
 sh /scripts/backup_gateway.sh
 ```
 
+## Авто монтирование диска
+
+1) **Создадим файл `webdav_yadisk` который будет в службах**
+
+> **Важно! Диск указывайте тот, который вы монтируете, в моем случае, это /mnt/yandex_webdav**
+
+```
+cat << "EOF" > /etc/init.d/webdav_yadisk
+#!/bin/sh /etc/rc.common
+
+USE_PROCD=1
+START=99
+STOP=65
+
+start_service(){
+        mount.davfs https://webdav.yandex.ru /mnt/yandex_webdav
+}
+
+
+start() {
+        mount.davfs https://webdav.yandex.ru /mnt/yandex_webdav
+}
+
+stop() {
+        umount /mnt/yandex_webdav
+}
+
+EOF
+```
+
+2) **Назначим права для управления службой `webdav_yadisk`**
+```
+chmod +x /etc/init.d/webdav_yadisk
+````
+
+3) Активируем службу `webdav_yadisk`
+```
+/etc/init.d/webdav_yadisk enable
+```
+
+4) Запустим службу `webdav_yadisk`
+```
+/etc/init.d/webdav_yadisk start
+```
+
+5) Проверяем, примонтировался ли диск `yandex_webdav`.
+> **Важно! Диск указывайте тот, который вы монтируете, в моем случае, это /mnt/yandex_webdav. Если у вас диск имеет другое название, например ya_disk, то указываем /mnt/ya_disk**
+
+```
+df -h /mnt/yandex_webdav
+```
+Если успех, то увидите примонтированный диск `yandex_webdav`
+
+![console webdav](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/blob/main/image/console_webdav.JPG)
+
+***
 
 ## Справочная информация
 
 **Как сменить пароль для WebDav?**
 > Открываем файлик `secrets`, расположенный по адресу /etc/davfs2/secrets и редактируем пароль
+
+
+
+
+
