@@ -31,6 +31,8 @@ allow_anonymous true
 
 ## Как включить авторизацию?
 Чтобы включить авторизацию в mosquitto, необходимо добавить следующие строки в конфигурационный файлик mosquitto.conf
+> **Важно! Если вы будете использовать MQTT мост и подключитесь к внешнему MQTT брокеру, например к аддону MQTT на Home Assistant, то при включении авторизации Home Assistant не сможет связаться с MQTT на шлюзе и в логах Home Assistant будут цикличные логи connect и disconnect. Пока мне не удалось победить проблему и используйте  `allow_anonymous true`, тогда проблем с работой MQTT моста с Home Assistant не будет**
+
 ```
 acl_file /etc/mosquitto/mosquitto.acl
 password_file /etc/mosquitto/passwordfile
