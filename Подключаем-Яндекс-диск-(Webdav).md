@@ -73,7 +73,7 @@ tar cvz -f /mnt/yandex_webdav/backup_gw/backup_gw-$(date +%d-%m-20%y_%H-%M).tar.
 
 **Выборочный бэкап**
 
-Данный вариант можно использовать для запуска бэкапа с Home Assistant
+Данный вариант можно использовать для запуска бэкапа с Home Assistant. Читаем инструкцию [мониторинг папок для бэкапа и не только](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Мониторинг-папок-для-бэкапа-и-не-только)
 
 Создадим папку для скриптов `scripts`
 ```
