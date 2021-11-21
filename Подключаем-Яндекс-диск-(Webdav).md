@@ -126,3 +126,9 @@ chmod +x /scripts/backup_gateway.sh
 ```
 sh /scripts/backup_gateway.sh
 ```
+
+
+## Справочная информация
+
+**Как сменить пароль для WebDav?**
+> Открываем файлик `secrets`, расположенный по адресу /etc/davfs2/secrets и редактируем пароль
