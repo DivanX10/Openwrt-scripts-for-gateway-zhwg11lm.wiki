@@ -43,7 +43,8 @@ password_file /etc/mosquitto/passwordfile
 touch /etc/mosquitto/mosquitto.acl /etc/mosquitto/passwordfile
 ```
 
-В файлик mosquitto.acl добавить логин подключаемого MQTT клиента и указываем принимать все топики
+В файлик mosquitto.acl добавить логин подключаемого MQTT клиента и указываем принимать все топики. 
+> Важно! Логин клиента, этот тот логин, который указан вами на стороне MQTT брокера. Например аддон MQTT Home Assistant обращается к MQTT на шлюзе, соответственно он  является клиентом и поэтому нужно указывать тот логин, который указан в настройках аддона MQTT Home Assistant
 ```
 user mqtt
 topic #
