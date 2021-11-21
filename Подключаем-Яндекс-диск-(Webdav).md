@@ -50,3 +50,32 @@ mount.davfs https://webdav.yandex.ru /mnt/yandex_webdav
 df -h
 ```
 ![console webdav](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/blob/main/image/console_webdav.JPG)
+
+
+## Пример скрипта для бэкапа. Создайте файлик и скопируйте данный код. 
+* В строке backup вы указываете нужный путь, где будет храниться бэкап
+* В строке bkpfolder указываем какие папки нужно бэкапить
+* В строке bkpfile указываем какие файлы нужно бэкапить
+```
+#!/bin/bash
+backup="/mnt/yandex_webdav/GatewayXiaomi/backup_gate_Xiaomi-$(date +%Y-%m-%d_%H:%M).tar"
+
+bkpfolder="
+/etc/homeassistant
+/etc/zigbee2mqtt
+/etc/mosquitto
+/root/.ssh
+/mpd
+"
+
+bkpfile="
+/etc/mpd.conf
+#/etc/lumimqtt.json
+/etc/mpd.state
+"
+
+echo "Starting a backup"
+tar -cvf $backup $OF $bkpfolder $of $bkpfile&&
+echo "The backup was completed successfully"
+```
+
