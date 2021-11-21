@@ -55,7 +55,7 @@ df -h
 ## Резервное копирование
 
 Вы можете делать полную копию шлюза или частичное. На ваше усмотрение
- 
+
 **Полный бэкап шлюза**
 
 Создадим папку `backup_gw`
@@ -65,9 +65,11 @@ mkdir -p /mnt/yandex_webdav/backup_gw
 
 Запуск бэкапа 
 ```
-tar cvz -f /mnt/yandex_webdav/backup_gw/lumi_backup-rc4-zerotier-webdaw-$(date +%d-%m-20%y_%H-%M).tar.gz -C /overlay/upper/ /overlay/upper/
+tar cvz -f /mnt/yandex_webdav/backup_gw/backup_gw-$(date +%d-%m-20%y_%H-%M).tar.gz -C /overlay/upper/ /overlay/upper/
 ```
 
+
+***
 
 **Выборочный бэкап**
 
@@ -94,7 +96,7 @@ nano /scripts/backup_gateway.sh
 * В строке bkpfile указываем какие файлы нужно бэкапить
 ```
 #!/bin/bash
-backup="/mnt/yandex_webdav/GatewayXiaomi/backup_gate_Xiaomi-$(date +%Y-%m-%d_%H:%M).tar"
+backup="/mnt/yandex_webdav/Gateway/backup_gw-$(date +%Y-%m-%d_%H:%M).tar"
 
 bkpfolder="
 /etc/homeassistant
