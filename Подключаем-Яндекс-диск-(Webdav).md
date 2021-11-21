@@ -1,3 +1,52 @@
 Яндекс Диск WebDav – это протокол, позволяющий работать без установки специальной программы. Идеальное решение для тех, кто хочет управлять файлами, не сохраняя копию на компьютер.
 
 Выражаю благодарность @CEBEPYC! и @Clear_Highway за инструкцию и сам замечательный пакет davfs2
+
+> **Важно! На данный момент пакет davfs2 надёжно работает только в OpenWRT 21.02.0 и 21.02.1**
+
+## Установка WebDav
+
+1) **Ставим пакет davfs2 через LuCI. System => Software**
+
+![OpenWRT WebDav](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/blob/main/image/webdav_install.JPG)
+
+
+***
+
+2) **Заходим в [Яндекс Паспорт](https://passport.yandex.ru/profile) с тем логином, к диску которого хотим подключить шлюз**
+
+
+"Пароли и авторизация" > "Пароли приложений" > "Создать новый пароль" > "Создать пароль приложения" > "Файлы WebDAW". Пишем толковое и понятное название нового пароля. 
+> **Важно! Один пароль для одного соединения. Обозвали, "Создать". Вводите пароль от почтового ящика и обязательно копируете выданный пароль куда-то. Он будет работать, но вы его больше не увидите.**
+![passport yandex](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/blob/main/image/passport_yandex.jpg)
+
+***
+**3) Теперь копируете следующие команды и меняете в них `login` на логин диска и `password` на выданный выше пароль приложения.**
+
+> Создаем папку yandex_webdav
+```
+mkdir -p /mnt/yandex_webdav
+```
+
+> Создаем файлик secrets, где будут храниться логин и пароль. Впишите вместо `login` и `password` свой логин от яндекс и пароль, который мы получили для приложения
+```
+cat << "EOF" > /etc/davfs2/secrets
+https://webdav.yandex.ru login password
+EOF
+```
+
+> Присвоим права для файлика secrets
+```
+chmod 600 /etc/davfs2/secrets
+```
+
+> Примонтируем диск yandex_webdav
+```
+mount.davfs https://webdav.yandex.ru /mnt/yandex_webdav
+```
+
+> Проверяем подключение. Если все сделано верно, то мы увидим подключенный диск yandex_webdav
+```
+df -h
+```
+![console webdav](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/blob/main/image/console_webdav.JPG)
