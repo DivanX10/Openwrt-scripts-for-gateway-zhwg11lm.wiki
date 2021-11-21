@@ -156,7 +156,6 @@ start_service(){
         mount.davfs https://webdav.yandex.ru /mnt/yandex_webdav
 }
 
-
 start() {
         mount.davfs https://webdav.yandex.ru /mnt/yandex_webdav
 }
