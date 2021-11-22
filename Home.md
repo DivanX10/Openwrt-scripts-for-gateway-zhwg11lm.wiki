@@ -13,7 +13,7 @@
 1. [У меня не ставятся пакеты или установились не все пакеты](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/У-меня-не-ставятся-пакеты-или-установились-не-все-пакеты)
 1. [Как настроить Music Player Daemon?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Как-настроить-Music-Player-Daemon%3F)
 1. [Как настроить lumimqtt?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Как-настроить-lumimqtt%3F)
-1. [Как обновить версию OpenWRT с 21.02 до 21.02.1?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Как-обновить-версию-OpenWRT-с-21.02-до-21.02.1%3F)
+1. [Как обновить версию OpenWRT с 21.02 до .... ?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Как-обновить-версию-OpenWRT-с-21.02-до-....-%3F)
 1. [Подключаем Яндекс диск (Webdav)](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Подключаем-Яндекс-диск-(Webdav))
 1. [Как обновить шлюз прошивкой squashfs sysupgrade.bin?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Как-обновить-шлюз-прошивкой-squashfs-sysupgrade.bin%3F)
 
