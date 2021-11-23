@@ -15,4 +15,34 @@ ZIGBEE2MQTT_DATA=/etc/zigbee2mqtt/ DEBUG=zigbee-herdsman* node /opt/zigbee2mqtt/
 5) Смотрим в лог z2m.log, который находится по пути /tmp/log/z2m.log
 
 
+## Команды для управления службой zigbee2mqtt
+
+Запустить zigbee2mqtt
+```
+/etc/init.d/zigbee2mqtt start
+```
+
+Остановить zigbee2mqtt
+```
+/etc/init.d/zigbee2mqtt stop
+```
+
+Перезагрузить zigbee2mqtt
+```
+/etc/init.d/zigbee2mqtt restart
+```
+
+
+Посмотреть статус работы zigbee2mqtt
+```
+/etc/init.d/zigbee2mqtt status
+```
+
+Просмотреть весь список команд zigbee2mqtt
+```
+/etc/init.d/zigbee2mqtt
+```
+
+
+## Источник
 Дополнительная информация про [Zigbee-herdsman debug logging](https://www.zigbee2mqtt.io/guide/usage/debug.html#enabling-logging)
