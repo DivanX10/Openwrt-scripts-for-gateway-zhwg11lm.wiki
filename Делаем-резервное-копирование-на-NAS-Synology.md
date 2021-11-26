@@ -19,6 +19,11 @@ mkdir -p /mnt/nas/backup
 mount -t cifs -o username=логин,password=пароль,iocharset=utf8,file_mode=0777,dir_mode=0777 //192.168.1.50/BackUP/Gateway /mnt/nas/backup
 ```
 
+4) Проверяем подключение. Если все сделано верно, то мы увидим подключенный диск //192.168.1.50/BackUP/Gateway
+```
+df -h
+```
+
 ***
 
 ## Резервное копирование
@@ -102,6 +107,15 @@ chmod +x /scripts/backup_gateway.sh
 sh /scripts/backup_gateway.sh
 ```
 
+При желании можно добавить создание бэкапа в планировщик задач (Cron). System => Scheduled Tasks. Для удобства можете воспользоваться [CRON генератором](https://crontab.guru)
+
+На примере запуск бэкапа в 03:00 часа, ежедневно
+
+```
+0 3 * * * sh /scripts/backup_gateway.sh 
+
+```
 
 ***
+
 
