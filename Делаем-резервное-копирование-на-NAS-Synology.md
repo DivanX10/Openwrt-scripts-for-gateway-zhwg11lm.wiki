@@ -4,17 +4,17 @@
 
 [Стартовая страница WiKi](https://github.com/DivanX10/wiki#readme)
 
-1) Ставим пакет cifsmount через LuCI
+1) Ставим пакет `cifsmount` через LuCI
 
 ![cifsmount](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/blob/main/image/install%20cifs.JPG)
 
 
-2) Создадим папку backup куда мы примонтируем сетевую папку NAS
+2) Создадим папку `backup` куда мы примонтируем сетевую папку NAS
 ```
 mkdir -p /mnt/nas/backup
 ```
 
-3) Монтируем сетевую папку, где нужно указать вместо логин и пароль свои учетные данные от NAS. Указываем IP адрес NAS и путь к сетевой папке, а также указываем к какой папке мы будем монтировать сетевую папку
+3) Монтируем сетевую папку, где нужно указать вместо `логин` и `пароль` свои учетные данные от NAS. Указываем IP адрес NAS и путь к сетевой папке, а также указываем к какой папке мы будем монтировать сетевую папку
 ```
 mount -t cifs -o username=логин,password=пароль,iocharset=utf8,file_mode=0777,dir_mode=0777 //192.168.1.50/BackUP/Gateway /mnt/nas/backup
 ```
@@ -73,9 +73,9 @@ nano /scripts/backup_gateway.sh
 ```
 
 Вставляем код
-* В строке backup вы указываете нужный путь, где будет храниться бэкап
-* В строке bkpfolder указываем какие папки нужно бэкапить
-* В строке bkpfile указываем какие файлы нужно бэкапить
+* В строке `backup` вы указываете нужный путь, где будет храниться бэкап
+* В строке `bkpfolder` указываем какие папки нужно бэкапить
+* В строке `bkpfile` указываем какие файлы нужно бэкапить
 ```
 #!/bin/bash
 backup="/mnt/nas/backup/backup-$(date +%d-%m-%Y_%H-%M).tar"
@@ -92,6 +92,7 @@ bkpfile="
 /etc/mpd.conf
 #/etc/lumimqtt.json
 /etc/mpd.state
+/etc/init.d/nas_backup
 "
 
 echo "Starting a backup"
@@ -169,3 +170,4 @@ chmod +x /etc/init.d/nas_backup
 df -h
 ```
 
+[Стартовая страница WiKi](https://github.com/DivanX10/wiki#readme)
