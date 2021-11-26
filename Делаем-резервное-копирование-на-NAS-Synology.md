@@ -4,30 +4,28 @@
 
 [Стартовая страница WiKi](https://github.com/DivanX10/wiki#readme)
 
-Ставим пакет cifsmount через LuCI
-Скриншот
+1) Ставим пакет cifsmount через LuCI
+
+![cifsmount](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/blob/main/image/install%20cifs.JPG)
 
 
-> Создаем папку backup куда мы примонтируем сетевую папку NAS
+2) Создадим папку backup куда мы примонтируем сетевую папку NAS
 ```
 mkdir -p /mnt/nas/backup
 ```
 
-Монтируем сетевую папку, где нужно указать вместо логин и пароль свои учетные данные от NAS. Указываем IP адрес NAS и путь к сетевой папке, а также указываем к какой папке мы будем монтировать сетевую папку
+3) Монтируем сетевую папку, где нужно указать вместо логин и пароль свои учетные данные от NAS. Указываем IP адрес NAS и путь к сетевой папке, а также указываем к какой папке мы будем монтировать сетевую папку
 ```
 mount -t cifs -o username=логин,password=пароль,iocharset=utf8,file_mode=0777,dir_mode=0777 //192.168.1.50/BackUP/Gateway /mnt/nas/backup
 ```
+
+***
 
 ## Резервное копирование
 
 Вы можете делать полную копию шлюза или частичное. На ваше усмотрение
 
 **Полный бэкап шлюза**
-
-Создадим папку `backup`
-```
-mkdir -p /mnt/nas/backup
-```
 
 Запуск бэкапа 
 ```
@@ -103,3 +101,7 @@ chmod +x /scripts/backup_gateway.sh
 ```
 sh /scripts/backup_gateway.sh
 ```
+
+
+***
+
