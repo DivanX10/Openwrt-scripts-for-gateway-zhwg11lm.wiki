@@ -120,4 +120,52 @@ sh /scripts/backup_gateway.sh
 
 ***
 
+## Авто монтирование диска
+
+1) **Создадим файл `nas_backup` который будет в службах**
+
+> **Важно! Диск указывайте тот, который вы монтируете, в моем случае, это `/mnt/nas/backup`. Вместо логин и пароль указываем свои учетные данные от NAS. Указываем IP адрес NAS и путь к сетевой папке, а также указываем к какой папке мы будем монтировать сетевую папку**
+
+```
+cat << "EOF" > /etc/init.d/nas_backup
+#!/bin/sh /etc/rc.common
+
+USE_PROCD=1
+START=99
+STOP=65
+
+start_service(){
+mount -t cifs -o username=логин,password=пароль,iocharset=utf8,file_mode=0777,dir_mode=0777 //192.168.1.50/BackUP/Gateway /mnt/nas/backup
+}
+
+start() {
+mount -t cifs -o username=логин,password=пароль,iocharset=utf8,file_mode=0777,dir_mode=0777 //192.168.1.50/BackUP/Gateway /mnt/nas/backup
+}
+
+stop() {
+umount -a -t cifs -l
+}
+
+EOF
+```
+
+2) **Назначим права для управления службой `nas_backup`**
+```
+chmod +x /etc/init.d/nas_backup
+````
+
+3) Активируем службу `nas_backup`
+```
+/etc/init.d/nas_backup enable
+```
+
+4) Запустим службу `nas_backup`
+```
+/etc/init.d/nas_backup start
+```
+
+4) Проверяем подключение. Если все сделано верно, то мы увидим подключенный диск //192.168.1.50/BackUP/Gateway
+```
+df -h
+```
 
