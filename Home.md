@@ -16,6 +16,7 @@
 1. [Как обновить версию OpenWRT с 21.02 до .... ?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Как-обновить-версию-OpenWRT-с-21.02-до-....-%3F)
 1. [Подключаем Яндекс диск (Webdav)](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Подключаем-Яндекс-диск-(Webdav))
 1. [Как обновить шлюз прошивкой squashfs sysupgrade.bin?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Как-обновить-шлюз-прошивкой-squashfs-sysupgrade.bin%3F)
+1. [Делаем резервное копирование на NAS Synology](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Делаем-резервное-копирование-на-NAS-Synology)
 
 </details>
 
