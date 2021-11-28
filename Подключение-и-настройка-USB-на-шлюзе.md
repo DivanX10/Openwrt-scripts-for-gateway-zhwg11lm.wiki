@@ -11,16 +11,20 @@
 ![Фото 1](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/blob/main/image/usb%20connection%20and%20configuration%201-2.jpg)
 
 
-OpenWRT версии 21.02.1 уже содержат нужные kmod.
+Ставим необходимые пакеты
+```
+opkg update
+opkg install block-mount kmod-usb-core kmod-usb2 kmod-usb-ohci kmod-usb-storage kmod-fs-ext4 vsftpd
+```
 
-В терминале
+Настройки fstab в OpenWRT хранятся в файле `/etc/config/fstab`. Для создания файла воспользуемся командой:
 ```
 block detect > /etc/config/fstab
 ```
 
-Заходим в `/etc/config/fstab` и открываем fstab можно с помощью nano можно winsp...
+Открываем fstab, который находится по пути `/etc/config/fstab` и редактируем строку `option target`
 
-образец
+Конфигурация до правки
 ```
 config 'global'
 	option	anon_swap	'0'
@@ -36,7 +40,7 @@ config 'mount'
 	option	enabled	'o'
 ```
 
-Для удобства меняем точку монтирования на USB и разрешаем:
+Конфигурация после правки, где добавили в строку `option target` USB
 ```
 config 'global'
 	option	anon_swap	'0'
@@ -60,7 +64,7 @@ reboot
 
 ## Подключаем USB хранилище
 
-Для монтирования USB хранилища необходимо установить пакет `block-mount`. Ставим через LuCI
+Для монтирования USB хранилища необходимо установить пакет `block-mount`. Ставим через LuCI. Если пакет `block-mount` установлен, то пропускаем шаг
 
 ![block-mount](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/blob/main/image/install%20block-mount.JPG)
 
