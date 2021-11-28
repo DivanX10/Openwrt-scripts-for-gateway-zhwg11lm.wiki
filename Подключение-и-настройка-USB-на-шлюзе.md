@@ -7,12 +7,12 @@
 
 OpenWRT версии 21.02.1 уже содержат нужные kmod.
 
-в терминале
+В терминале
 ```
 block detect > /etc/config/fstab
 ```
 
-заходим в `/etc/config/fstab` и открываем fstab можно с помощью nano можно winsp...
+Заходим в `/etc/config/fstab` и открываем fstab можно с помощью nano можно winsp...
 
 образец
 ```
@@ -30,7 +30,7 @@ config 'mount'
 	option	enabled	'o'
 ```
 
-для удобства меняем точку монтирования на USB и разрешаем:
+Для удобства меняем точку монтирования на USB и разрешаем:
 ```
 config 'global'
 	option	anon_swap	'0'
@@ -45,7 +45,7 @@ config 'mount'
 	option	uuid	'f2ffe0c6-d2a3-d701-30a6-e0c6d2a3d701'
 	option	enabled	'1'
 ```
-перегружаем шлюз
+Перегружаем шлюз
 ```
 reboot
 ```
@@ -58,17 +58,17 @@ reboot
 echo dest usb /usb >> /etc/opkg.conf
 ```
 
-для запуска программ на usb записываем на usb утилиту opkg-link и делаем доступ:
+Для запуска программ на usb записываем на usb утилиту `opkg-link` и делаем доступ:
 ```
 chmod a+x /usb/opkg-link
 ```
 
-делаем автозагрузку
+Делаем автозагрузку
 ```
 /etc/board.d/   
 ```
 
-создаем файл 50-autostart
+Создаем файл 50-autostart
 ```
 #!/bin/sh
 # Copyright (C) 2011 OpenWrt.org
@@ -94,19 +94,22 @@ then
 fi
 ```
 
-перегружаем шлюз
+Перегружаем шлюз
 ```
 reboot
 ```
 
-### Команды
-установка пакета: пример
+## Установка пакета и запуск программы
+**Как установить пакет в хранилище USB?**
 
+Установка пакета в хранилище USB
 ```
 opkg -d usb install nano
 ```
 
-запуск: пример
+**Как запустить программу, которая установлена в хранилище USB?**
+
+Запуск программы с использованием скрипта `opkg-link`
 ```
 cd/usb
 ./opkg-link add nano
@@ -114,23 +117,96 @@ cd/usb
 
 выходим в корневой каталог `cd` и запускаем `nano`
 
-вынос логов:
+***
+
+## Настраиваем  запись логов в USB хранилище
+
+**Настройка записи логов для Home Assistant**
+
+Открываем файл `homeassistant` расположенный по пути `/etc/init.d/homeassistant`
+
+Базовая настройка до правки
 ```
-/etc/init.d/homeassistant----
+#!/bin/sh /etc/rc.common
+
+START=99
+USE_PROCD=1
+
+start_service()
+{
+    procd_open_instance
+    procd_set_param command hass --config /etc/homeassistant --log-file /var/log/home-assistant.log --log-rotate-days 3
+    procd_set_param stdout 1
+    procd_set_param stderr 1
+    procd_close_instance
+}
 ```
 
-строку procd_set_param command hass....приводим к виду
+Правим строку `procd_set_param command`
+
 ```
-procd_set_param command hass --config /etc/homeassistant --log-file /usb/log/home-assistant.log --log-rotate-days 3
-/etc/zigbeemqtt/configuration/---
+#!/bin/sh /etc/rc.common
+
+START=99
+USE_PROCD=1
+
+start_service()
+{
+    procd_open_instance
+    procd_set_param command hass --config /etc/homeassistant --log-file /usb/log/home-assistant.log --log-rotate-days 3
+    procd_set_param stdout 1
+    procd_set_param stderr 1
+    procd_close_instance
+}
 ```
-строку log_directory:....приводим к виду
+
+**Настройка записи логов для Zigbee2MQTT**
+
+Открываем файл `zigbee2mqtt` расположенный по пути `/etc/init.d/zigbee2mqtt`
+
+Базовая настройка до правки
 ```
-log_directory: /usb/log/zigbee2mqtt/%TIMESTAMP%
+#!/bin/sh /etc/rc.common
+
+START=99
+USE_PROCD=1
+
+start_service()
+{
+	procd_open_instance
+
+	procd_set_param env ZIGBEE2MQTT_DATA=/etc/zigbee2mqtt/
+	procd_set_param command node /opt/zigbee2mqtt/index.js
+	procd_set_param respawn
+	procd_set_param stdout 1
+	procd_set_param stderr 1
+	procd_close_instance
+}
 ```
+
+Правим строку `procd_set_param command`
+```
+#!/bin/sh /etc/rc.common
+
+START=99
+USE_PROCD=1
+
+start_service()
+{
+	procd_open_instance
+
+	procd_set_param env ZIGBEE2MQTT_DATA=/etc/zigbee2mqtt/
+	procd_set_param command node /opt/zigbee2mqtt/index.js  --config /etc/zigbeemqtt/configuration/ --log-file /usb/log/zigbee2mqtt/%TIMESTAMP%
+	procd_set_param respawn
+	procd_set_param stdout 1
+	procd_set_param stderr 1
+	procd_close_instance
+}
+```
+
 
 Если в качестве внешнего носителя использовать HDD или SSD то можно разбить его на 3 раздела overlay,data,swap примерно: (1,5Gb,мксимум,0,5Gb, форматы: Ext4,Ext4,linux swap) смонтировать эти разделы
-оразец:
+образец:
 ```
 config 'global'
 	option	anon_swap	'0'
@@ -169,6 +245,11 @@ reboot
 ```
 
 Однако потребуется внешний источник питания...
+
+
+
+
+
 
 
 
