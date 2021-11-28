@@ -14,9 +14,9 @@
 
 
 ***
-Добавим в `configuration.yaml` /etc/homeassistant/configuration.yaml строки. Ниже мой рабочий пример и мне этого достаточно, но вы можете указать свои сенсоры согласно документации интеграции [System Monitor](https://www.home-assistant.io/integrations/systemmonitor/)
+Добавим строки в `configuration.yaml` расположенный по пути `/etc/homeassistant/configuration.yaml`. Ниже мой рабочий пример и мне этого достаточно, но вы можете указать свои сенсоры согласно документации интеграции [System Monitor](https://www.home-assistant.io/integrations/systemmonitor/)
 
-> Важно! Сенсор температуры я взял с пакета lumimqttd (читаем ниже).
+> Важно! Сенсор температуры я взял с пакета `lumimqttd` (читаем ниже).
 
 ```
 # Отображение системных данных: загрузка процессора, занято место на диске, свободно ОЗУ, последняя загрузка.
