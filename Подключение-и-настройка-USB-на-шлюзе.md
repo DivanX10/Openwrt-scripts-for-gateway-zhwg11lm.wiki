@@ -246,47 +246,11 @@ start_service()
 
 **Настройка записи логов для Zigbee2MQTT**
 
-Открываем файл `zigbee2mqtt` расположенный по пути `/etc/init.d/zigbee2mqtt`
+Открываем файл `configuration.yaml` расположенный по пути `/etc/zigbee2mqtt/configuration.yaml` находим строку `log_directory: /tmp/log/zigbee2mqtt/%TIMESTAMP%` и заменяем на `log_directory: /usb/log/zigbee2mqtt/%TIMESTAMP%`
 
-Базовая настройка до правки
-```
-#!/bin/sh /etc/rc.common
 
-START=99
-USE_PROCD=1
 
-start_service()
-{
-	procd_open_instance
 
-	procd_set_param env ZIGBEE2MQTT_DATA=/etc/zigbee2mqtt/
-	procd_set_param command node /opt/zigbee2mqtt/index.js
-	procd_set_param respawn
-	procd_set_param stdout 1
-	procd_set_param stderr 1
-	procd_close_instance
-}
-```
-
-Правим строку `procd_set_param command`
-```
-#!/bin/sh /etc/rc.common
-
-START=99
-USE_PROCD=1
-
-start_service()
-{
-	procd_open_instance
-
-	procd_set_param env ZIGBEE2MQTT_DATA=/etc/zigbee2mqtt/
-	procd_set_param command node /opt/zigbee2mqtt/index.js  --config /etc/zigbeemqtt/configuration/ --log-file /usb/log/zigbee2mqtt/%TIMESTAMP%
-	procd_set_param respawn
-	procd_set_param stdout 1
-	procd_set_param stderr 1
-	procd_close_instance
-}
-```
 
 
 
