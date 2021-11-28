@@ -246,11 +246,55 @@ start_service()
 
 **Настройка записи логов для Zigbee2MQTT**
 
-Открываем файл `configuration.yaml` расположенный по пути `/etc/zigbee2mqtt/configuration.yaml` находим строку `log_directory: /tmp/log/zigbee2mqtt/%TIMESTAMP%` и заменяем на `log_directory: /usb/log/zigbee2mqtt/%TIMESTAMP%`
+Открываем файл `configuration.yaml` расположенный по пути `/etc/zigbee2mqtt/configuration.yaml`, находим строку `log_directory: /tmp/log/zigbee2mqtt/%TIMESTAMP%` и заменяем на `log_directory: /usb/log/zigbee2mqtt/%TIMESTAMP%`
 
 
+Для примера выкладываю конфиг zigbee2mqtt `/etc/zigbee2mqtt/configuration.yaml`. Он может отличаться от вашего, но этот пример нужен для понимания, куда надо добавить строку `log_directory: /usb/log/zigbee2mqtt/%TIMESTAMP%` . Если по какой-то причине у вас нет строки `log_directory: /tmp/log/zigbee2mqtt/%TIMESTAMP%`, то найдите строку `log_level: info` и под этой строки добавьте `log_directory: /usb/log/zigbee2mqtt/%TIMESTAMP%`
 
 
+```
+# Home Assistant integration (MQTT discovery)
+homeassistant: true
+
+# allow new devices to join
+permit_join: false
+
+# MQTT settings
+mqtt:
+  # MQTT base topic for zigbee2mqtt MQTT messages
+  base_topic: zigbee2mqtt
+  # MQTT server URL
+  server: 'mqtt://localhost'
+  # MQTT server authentication, uncomment if required:
+  # user: my_user
+  # password: my_password
+
+# Serial settings
+serial:
+  port: /dev/ttymxc1
+  adapter: zigate
+advanced:
+  baudrate: 1000000
+  log_level: info
+  log_directory: /usb/log/zigbee2mqtt/%TIMESTAMP%
+  # Optional: Log file name, can also contain timestamp, e.g.: zigbee2mqtt_%TIMESTAMP%.log (default: shown below)
+  log_file: log.txt
+  # Optional: Log rotation (default: shown below)
+  log_rotation: true
+  # Optional: Output location of the log (default: shown below), leave empty to supress logging (log_output: [])
+  # possible options: 'console', 'file', 'syslog'
+  log_output:
+   # - console
+    - file
+
+devices: devices.yaml
+groups: groups.yaml
+
+frontend:
+  port: 8090
+experimental:
+  new_api: true
+```
 
 
 
