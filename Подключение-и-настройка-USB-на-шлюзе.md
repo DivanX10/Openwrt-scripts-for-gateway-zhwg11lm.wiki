@@ -10,12 +10,14 @@
 
 ![Фото 1](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/blob/main/image/usb%20connection%20and%20configuration%201-2.jpg)
 
+## Устанавливаем необходимые пакеты
 
-Ставим необходимые пакеты
 ```
 opkg update
 opkg install block-mount kmod-usb-core kmod-usb2 kmod-usb-ohci kmod-usb-storage kmod-fs-ext4 vsftpd
 ```
+
+## Подключаем USB хранилище
 
 Настройки fstab в OpenWRT хранятся в файле `/etc/config/fstab`. Для создания файла воспользуемся командой
 ```
@@ -61,18 +63,18 @@ reboot
 ```
 
 
+***
 
-## Подключаем USB хранилище
-
-Для монтирования USB хранилища необходимо установить пакет `block-mount`. Ставим через LuCI. 
-
-> **Важно! Если пакет `block-mount` установлен, то пропускаем шаг**
+Для монтирования USB хранилища необходимо установить пакет `block-mount`. Ставим через LuCI. Если пакет `block-mount` установлен, то пропускаем шаг
 
 ![block-mount](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/blob/main/image/install%20block-mount.JPG)
 
 Заходим в раздел монтирования `System = > Mount Points` и монтируем USB хранилище
 
 ![usb mount point](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/blob/main/image/usb%20mount%20point.jpg)
+
+
+***
 
 Прописываем в `opkg.conf`
 ```
