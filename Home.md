@@ -62,7 +62,7 @@
 1. [Как добавить интеграцию TTS Яндекс](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Как-добавить-интеграцию-TTS-Яндекс)
 1. [Альтернатива HACS. Загружаем или обновляем интеграции автоматически](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Альтернатива-HACS.-Загружаем-или-обновляем-интеграции-автоматически)
 1. [Мониторинг папок для бэкапа и не только](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Мониторинг-папок-для-бэкапа-и-не-только)
-1. [System Monitor мониторим шлюз](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/System-Monitor---мониторим-шлюз)
+1. [System Monitor - мониторим шлюз](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/System-Monitor---мониторим-шлюз)
 
 
 </details>
