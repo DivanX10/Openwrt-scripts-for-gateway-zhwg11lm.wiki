@@ -248,7 +248,8 @@ reboot
 
 
 
-
+## Источник
+[USB Хранилище](https://openwrt.org/ru/doc/howto/usb.storage)
 
 
 
