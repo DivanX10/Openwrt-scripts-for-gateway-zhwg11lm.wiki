@@ -142,7 +142,7 @@ config 'global'
 	option	check_fs	'0'
 
 config 'mount'
-	option	target	'/mnt/sda1'      /overlay   если на usb....
+	option	target	'/overlay'
 	option	uuid	'f2ffe0c6-d2a3-d701-30a6-e0c6d2a3d701'
 	option	enabled	'1'
 
