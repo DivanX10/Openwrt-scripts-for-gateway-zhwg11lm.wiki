@@ -132,7 +132,8 @@ cd/usb
 
 выходим в корневой каталог `cd` и запускаем `nano`
 
-***
+
+
 
 ## Настраиваем  запись логов в USB хранилище
 
@@ -264,7 +265,7 @@ reboot
 
 
 ## Источник
-[USB Хранилище](https://openwrt.org/ru/doc/howto/usb.storage)
+* [USB Хранилище](https://openwrt.org/ru/doc/howto/usb.storage)
 
 
 
