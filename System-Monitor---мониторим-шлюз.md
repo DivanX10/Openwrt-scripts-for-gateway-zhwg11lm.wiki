@@ -8,7 +8,7 @@
 
 ***
 
-[Скачайте архивный файл](https://github.com/home-assistant/core/tags) соответствующий вашей версии Home Assistant и распакуйте из архива папку `components`. Полный путь к папке `core-год.месяц.число.zip\core-год.месяц.число\homeassistant\components\` и находим в папке components интеграцию `systemmonitor` и копируем в /usr/lib/python3.9/site-packages/homeassistant-XXXX.XX.XX-py3.9.egg/homeassistant/components, где homeassistant-XXXX.XX.XX-py3.9.egg это версия вашего Home Assistant
+[Скачайте архивный файл](https://github.com/home-assistant/core/tags) соответствующий вашей версии Home Assistant и распакуйте из архива папку `systemmonitor`. Полный путь к папке `core-год.месяц.число.zip\core-год.месяц.число\homeassistant\components\systemmonitor` и копируем папку `systemmonitor` в /usr/lib/python3.9/site-packages/homeassistant-XXXX.XX.XX-py3.9.egg/homeassistant/components, где homeassistant-XXXX.XX.XX-py3.9.egg это версия вашего Home Assistant
 
 Более подробнее читаем статью [Как установить недостающий компонент для интеграции Home Assistant?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Как-установить-недостающий-компонент-для-интеграции-Home-Assistant%3F)
 
