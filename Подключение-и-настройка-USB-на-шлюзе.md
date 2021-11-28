@@ -11,6 +11,7 @@
 ![Фото 1](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/blob/main/image/usb%20connection%20and%20configuration%201-2.jpg)
 
 ## Устанавливаем необходимые пакеты
+> **Важно! Данные пакеты и kmodы уже установлены в последней версии `openlumi-21.02.1-imx6-xiaomi_XXXXX-squashfs-sysupgrade.bin`, но если они не стоят, то ниже список необходимых пакетов**
 
 ```
 opkg update
