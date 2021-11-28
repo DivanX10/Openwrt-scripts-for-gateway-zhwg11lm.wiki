@@ -76,11 +76,41 @@ reboot
 
 ***
 
-Прописываем в `opkg.conf`
+## Установка программ на USB-накопитель
+
+**Настройка opkg**
+Добавим в `opkg.conf` строчку `dest usb /usb` для установки программ на USB хранилище.
+
+В `opkg.conf` прописываем
 ```
 echo dest usb /usb >> /etc/opkg.conf
 ```
+Конфигурация файла `opkg.conf` до правки
+```
+dest root /
+dest ram /tmp
+lists_dir ext /var/opkg-lists
+option overlay_root /overlay
+option check_signature
+```
 
+Конфигурация файлв `opkg.conf` после правки, где в самом низу появилась строка `dest usb /usb`
+```
+dest root /
+dest ram /tmp
+lists_dir ext /var/opkg-lists
+option overlay_root /overlay
+option check_signature
+dest usb /usb
+```
+
+Установка пакета в хранилище USB
+```
+opkg -d usb install nano
+```
+
+
+**Линковка файлов**
 Для запуска программ на usb записываем на usb утилиту `opkg-link` и делаем доступ:
 ```
 chmod a+x /usb/opkg-link
@@ -272,8 +302,9 @@ reboot
 
 
 
-## Источник
+## Источники
 * [USB Хранилище](https://openwrt.org/ru/doc/howto/usb.storage)
+* [OpenWrt: установка программ на USB-накопитель ](https://eximido.livejournal.com/40883.html)
 
 
 
