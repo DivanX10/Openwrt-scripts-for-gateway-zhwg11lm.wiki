@@ -17,14 +17,14 @@ opkg update
 opkg install block-mount kmod-usb-core kmod-usb2 kmod-usb-ohci kmod-usb-storage kmod-fs-ext4 vsftpd
 ```
 
-Настройки fstab в OpenWRT хранятся в файле `/etc/config/fstab`. Для создания файла воспользуемся командой:
+Настройки fstab в OpenWRT хранятся в файле `/etc/config/fstab`. Для создания файла воспользуемся командой
 ```
 block detect > /etc/config/fstab
 ```
 
 Открываем fstab, который находится по пути `/etc/config/fstab` и редактируем строку `option target`
 
-Конфигурация до правки
+Конфигурация до правки. Это базовые настройки
 ```
 config 'global'
 	option	anon_swap	'0'
