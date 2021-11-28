@@ -49,7 +49,16 @@ config 'mount'
 ```
 reboot
 ```
-**Точку монтирования можно сделать через  LuCI**
+
+
+
+## Подключаем USB хранилище
+
+Для монтирования USB хранилища необходимо установить пакет `block-mount`. Ставим через LuCI
+
+![block-mount](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/blob/main/image/install%20block-mount.JPG)
+
+Заходим в раздел монтирования `System = > Mount Points` и монтируем USB хранилище
 
 ![usb mount point](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/blob/main/image/usb%20mount%20point.jpg)
 
