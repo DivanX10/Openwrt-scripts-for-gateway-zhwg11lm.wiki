@@ -76,6 +76,52 @@ reboot
 
 ***
 
+Если в качестве внешнего носителя использовать HDD или SSD то можно разбить его на 3 раздела overlay,data,swap примерно: (1,5Gb,мксимум,0,5Gb, форматы: Ext4,Ext4,linux swap) смонтировать эти разделы
+образец:
+```
+config 'global'
+	option	anon_swap	'0'
+	option	anon_mount	'0'
+	option	auto_swap	'1'
+	option	auto_mount	'1'
+	option	delay_root	'5'
+	option	check_fs	'0'
+
+config 'mount'
+	option	target	'/overlay'
+	option	uuid	'f2ffe0c6-d2a3-d701-30a6-e0c6d2a3d701'
+	option	enabled	'1'
+
+config 'mount'
+	option	target	'/usb'
+	option	uuid	'fa6eddd2-d2a3-d701-b046-dcd2d2a3d701'
+	option	enabled	'1'
+
+config 'swap'
+	option	device	'/dev/sda6'
+	option	enabled	'1'
+```
+и перенести `overlay`
+```
+mount /dev/sda1 /mnt
+```
+```
+tar -C /overlay -cvf - . | tar -C /mnt -xf -
+```
+```
+umount /mnt
+```
+```
+reboot
+```
+
+Однако потребуется внешний источник питания...
+
+
+
+
+***
+
 ## Установка программ на USB-накопитель
 
 **Настройка opkg**
@@ -241,48 +287,6 @@ start_service()
 	procd_close_instance
 }
 ```
-
-
-Если в качестве внешнего носителя использовать HDD или SSD то можно разбить его на 3 раздела overlay,data,swap примерно: (1,5Gb,мксимум,0,5Gb, форматы: Ext4,Ext4,linux swap) смонтировать эти разделы
-образец:
-```
-config 'global'
-	option	anon_swap	'0'
-	option	anon_mount	'0'
-	option	auto_swap	'1'
-	option	auto_mount	'1'
-	option	delay_root	'5'
-	option	check_fs	'0'
-
-config 'mount'
-	option	target	'/overlay'
-	option	uuid	'f2ffe0c6-d2a3-d701-30a6-e0c6d2a3d701'
-	option	enabled	'1'
-
-config 'mount'
-	option	target	'/usb'
-	option	uuid	'fa6eddd2-d2a3-d701-b046-dcd2d2a3d701'
-	option	enabled	'1'
-
-config 'swap'
-	option	device	'/dev/sda6'
-	option	enabled	'1'
-```
-и перенести `overlay`
-```
-mount /dev/sda1 /mnt
-```
-```
-tar -C /overlay -cvf - . | tar -C /mnt -xf -
-```
-```
-umount /mnt
-```
-```
-reboot
-```
-
-Однако потребуется внешний источник питания...
 
 
 
