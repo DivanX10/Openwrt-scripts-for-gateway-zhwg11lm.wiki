@@ -15,7 +15,7 @@ switch:
         command_off: python /etc/homeassistant/updater.py
         command_state: |
           python -B -c "exec('''try: import updater\nexcept ModuleNotFoundError: from urllib.request import urlretrieve; urlretrieve('https://raw.github.com/AlexxIT/Updater/master/updater.py', '/etc/homeassistant/updater.py'); import updater'''); updater.run(interval=3600)"
-        command_timeout: 1800
+        command_timeout: 60
 ```
 
 2) Файлик `updater.txt` создать вручную и закинуть в `/etc/homeassistant/`
