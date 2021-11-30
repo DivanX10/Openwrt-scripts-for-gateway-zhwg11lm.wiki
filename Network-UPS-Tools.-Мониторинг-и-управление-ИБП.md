@@ -58,11 +58,6 @@ upsd -c reload
 
 ***
 
-Вводим команду для подключения к NAS Synology `upsc ups@ip`. Если доступ есть, то вы получите информацию с ИБП
-![image](https://user-images.githubusercontent.com/64090632/143944340-08b5fadc-af45-4820-86b7-48f88c196137.png)
-
-
-
 ## Команды для управления ИБП
 > Важно! На вашем ИБП список команд может отличаться от предоставленного списка
 > * [Cписок команд](https://networkupstools.org/docs/developer-guide.chunked/apas02.html)
@@ -100,6 +95,11 @@ upsd -c reload
 **Примеры для управления ИБП**
 
 ![image](https://user-images.githubusercontent.com/64090632/143947002-dcc24a04-67e1-42f8-99d1-cd949f05490e.png)
+
+Вывести список сенсоров ИБП
+```
+upsc ups@192.168.1.200
+```
 
 Вывести список поддерживаемых команд ИБП
 ```
