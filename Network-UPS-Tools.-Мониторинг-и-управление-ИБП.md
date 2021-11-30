@@ -25,12 +25,13 @@
 
 ```
 [hassmon]
-  password = 12345678
-  actions = set
-  actions = fsd
-  instcmds = all
-  upsmon slave
+  password = 12345678        # Указываем любой пароль
+  actions = set              # Разрешаем менять параметры ИБП
+  actions = fsd              # Разрешаем включать Forced Shotdown
+  instcmds = all             # Разрешаем отправлять команды для управления ИБП
+  upsmon slave               # Включаем дополнительное подключение
 ```
+
 
 ***
 
