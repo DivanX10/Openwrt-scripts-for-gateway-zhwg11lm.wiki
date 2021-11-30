@@ -91,6 +91,8 @@
 
 **Примеры для управления ИБП**
 
+![image](https://user-images.githubusercontent.com/64090632/143947002-dcc24a04-67e1-42f8-99d1-cd949f05490e.png)
+
 Включить звуковое оповещение. Если успех, то получим статус `OK`
 ```
 upscmd -u hassmon -p 12345678 ups@192.168.1.200:3493 beeper.enable
@@ -104,7 +106,6 @@ upscmd -u hassmon -p 12345678 ups@192.168.1.200:3493 beeper.disable
 ```
 upsc ups@192.168.1.200 ups.beeper.status
 ```
-![image](https://user-images.githubusercontent.com/64090632/143947002-dcc24a04-67e1-42f8-99d1-cd949f05490e.png)
 
 Выключить ИБП
 ```
