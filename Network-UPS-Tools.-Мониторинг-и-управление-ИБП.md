@@ -441,6 +441,25 @@ mode: single
 ![image](https://user-images.githubusercontent.com/64090632/144157811-add59d60-dfa9-4396-8989-5ffa0d3c9d51.png)
 
 
+Примеры как использовать данные службы для включения или выключения звука
+
+Включаем звук
+```
+service: hassio.addon_stdin
+data:
+  addon: a0d7b954_ssh
+  input: upscmd -u hassmon -p 12345678 ups@192.168.1.200:3493 beeper.enable
+```
+
+Выключаем звук
+```
+service: hassio.addon_stdin
+data:
+  addon: a0d7b954_ssh
+  input: upscmd -u hassmon -p 12345678 ups@192.168.1.200:3493 beeper.disable
+```
+
+
 ## Источники
 * [Network UPS Tools](https://networkupstools.org)
 * [Network UPS Tools Developer Guide](https://networkupstools.org/docs/developer-guide.chunked/index.html)
