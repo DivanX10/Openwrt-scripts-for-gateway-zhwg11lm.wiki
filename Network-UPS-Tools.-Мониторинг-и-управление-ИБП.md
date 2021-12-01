@@ -477,6 +477,12 @@ switch:
           data:
             addon: a0d7b954_ssh
             input: upscmd -u hassmon -p 12345678 ups@192.168.1.200:3493 beeper.disable
+        icon_template: >-
+          {% if is_state("sensor.ups_beeper_status","enabled") %}
+            mdi:volume-high
+          {% else %}
+            mdi:volume-off
+          {% endif %}
 ```
 
 
