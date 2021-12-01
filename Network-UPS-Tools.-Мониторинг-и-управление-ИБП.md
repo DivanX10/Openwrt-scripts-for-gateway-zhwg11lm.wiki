@@ -436,6 +436,9 @@ mode: single
 
 ```
 
+Перед созданием скрипта, можно проверить запуск скрипта `install_nut.sh` через службу, используя аддон **SSH & Web Terminal**
+
+![image](https://user-images.githubusercontent.com/64090632/144157811-add59d60-dfa9-4396-8989-5ffa0d3c9d51.png)
 
 
 ## Источники
