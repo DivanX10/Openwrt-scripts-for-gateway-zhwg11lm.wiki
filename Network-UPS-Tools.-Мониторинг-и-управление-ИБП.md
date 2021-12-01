@@ -388,11 +388,11 @@ http://nl.alpinelinux.org/alpine/edge/testing
 ![image](https://user-images.githubusercontent.com/64090632/143956787-ab6ea78c-4088-45d8-9792-2613b9922b3c.png)
 
 
-> Важно! Если вы перезагрузите машину полностью, то OS Home Assistant затрет все настройки и пакеты, и придется по новой выполнять процедуру. Проблему можно решить запуском скрипта, но на данный момент есть проблема с запуском скрипта из Home Assistant с помощью shell command. Запущенный скрипт из Home Assistant не отрабатывает команду. Скрипт можно запустить с SSH. Будет здорово, если вы знаете как правильно запускать скрипт с Home Assistant и напишите мне в телегу [SmartHomeDivan](https://t.me/smart_home_divan)
+> Важно! После того, как вы добавите ссылки в `/etc/apk/repositories` и установите пакет `nut`, то это будет работать до тех пор, пока вы полностью не перезагрузите OS Home Assistant. Для понимания: когда мы полностью перезагружаем OS Home Assistant, то OS Home Assistant восстанавливает все к исходному и все наши настройки и пакеты будут стерты и удалены, и придется по новой выполнять процедуру. Проблему можно решить запуском скрипта, но, скрипт будем запускать не с помощью **shell_command**, а с помощью самого аддона **SSH & Web Terminal**. Почему **SSH & Web Terminal**, а не **shell_command**? Потому что, запущенный скрипт с помощью **shell_command** не отработает команду в системе Linux, где крутится OS Home Assistant, а чтобы скрипт отработал за пределами OS Home Assistant, нужно запускать скрипт через аддон **SSH & Web Terminal**
 
 Создадим скрипт который будет добавлять ссылки и устанавливать пакет `nut` и пусть скрипт лежит в папке `/config/scripts`
 
-**1)** Созадим папку `scripts` в папке `config`
+**1)** Создадим папку `scripts` в папке `config`
 ```
 mkdir /config/scripts
 ```
@@ -418,17 +418,25 @@ http://nl.alpinelinux.org/alpine/edge/community
 http://nl.alpinelinux.org/alpine/edge/testing
 _EOF_
 
-sleep 2
+
 apk add nut
-echo "Done"
-sleep 2
-exit
+
 ```
 
-**5)** Запуск скрипта 
+**5)** Создадим скрипт на запуск скрипта используя аддон **SSH & Web Terminal**
+
 ```
-sh /config/scripts/install_nut.sh
+alias: Установка NUT
+sequence:
+  - service: hassio.addon_stdin
+    data:
+      addon: a0d7b954_ssh
+      input: /config/scripts/install_nut.sh
+mode: single
+
 ```
+
+![image](https://user-images.githubusercontent.com/64090632/144155072-882cbe9e-7d2a-428d-a863-a3c995744460.png)
 
 Для запуска скрипта из Home Assistant нужно использовать shell command. Ниже пример конфига для запуска скрипта из Home Assistant
 
