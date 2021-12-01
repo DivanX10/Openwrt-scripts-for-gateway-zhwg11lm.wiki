@@ -423,7 +423,7 @@ apk add nut
 
 ```
 
-**5)** Создадим скрипт на запуск скрипта используя аддон **SSH & Web Terminal**
+**5)** Создадим скрипт на запуск скрипта `install_nut.sh` используя аддон **SSH & Web Terminal**
 
 ```
 alias: Установка NUT
@@ -435,16 +435,6 @@ sequence:
 mode: single
 
 ```
-
-![image](https://user-images.githubusercontent.com/64090632/144155072-882cbe9e-7d2a-428d-a863-a3c995744460.png)
-
-Для запуска скрипта из Home Assistant нужно использовать shell command. Ниже пример конфига для запуска скрипта из Home Assistant
-
-```
-shell_command:
-  install_nut: sh /config/scripts/install_nut.sh
-```
-
 
 
 
