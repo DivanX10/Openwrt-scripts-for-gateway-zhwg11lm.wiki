@@ -459,6 +459,27 @@ data:
   input: upscmd -u hassmon -p 12345678 ups@192.168.1.200:3493 beeper.disable
 ```
 
+Пример выключателя с помощью интеграции [Template Switch](https://www.home-assistant.io/integrations/switch.template/)
+```
+switch: 
+  - platform: template
+    switches:
+      ups_beeper:
+        friendly_name: 'Звуковое оповещение'
+        value_template: '{{ is_state("sensor.ups_beeper_status","enabled") }}'
+        turn_on:
+          service: hassio.addon_stdin
+          data:
+            addon: a0d7b954_ssh
+            input: upscmd -u hassmon -p 12345678 ups@192.168.1.200:3493 beeper.enable
+        turn_off:
+          service: hassio.addon_stdin
+          data:
+            addon: a0d7b954_ssh
+            input: upscmd -u hassmon -p 12345678 ups@192.168.1.200:3493 beeper.disable
+```
+
+
 
 ## Источники
 * [Network UPS Tools](https://networkupstools.org)
@@ -468,3 +489,4 @@ data:
 * [Home Assistant. Multiple Entity Row](https://github.com/benct/lovelace-multiple-entity-row)
 * [Home Assistant. Fold Entity Row](https://github.com/thomasloven/lovelace-fold-entity-row)
 * [Home Assistant. Group](https://www.home-assistant.io/integrations/group/)
+* [Home Assistant. Template Switch](https://www.home-assistant.io/integrations/switch.template/)
