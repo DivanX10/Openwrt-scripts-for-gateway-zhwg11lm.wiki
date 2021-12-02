@@ -412,9 +412,9 @@ nano /config/scripts/install_nut.sh
 #!/bin/bash
 
 FILENAME=/etc/apk/repositories
-for url in $(wc -l < $FILENAME)
-do
-  if [ "$url" = "2" ]; then
+if [ `grep -l "nl.alpinelinux.org" $FILENAME` ]; then
+  echo "Все отлично. Cтавить NUT не требуется"
+else
   echo "Упс. Home Assistant все удалил. Сейчас установим NUT"
   sleep 2
 cat <<_EOF_ >> /etc/apk/repositories
@@ -425,10 +425,8 @@ _EOF_
 
 apk add nut mc
   echo "Готово"
-  else
-  echo "Все отлично. Cтавить NUT не требуется"
-  fi
-done
+fi
+
 ```
 
 **5)** Создадим скрипт на запуск скрипта `install_nut.sh` используя аддон **SSH & Web Terminal**
