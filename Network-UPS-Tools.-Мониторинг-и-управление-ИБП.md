@@ -40,10 +40,6 @@
 * **Вариант 1**: Запускаем команду через консоль для перезапуска службы Network UPS Tools
 
 ```
-upsd -c reload
-
-или
-
 synoservice --restart ups-usb
 ```
 
