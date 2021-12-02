@@ -390,7 +390,7 @@ http://nl.alpinelinux.org/alpine/edge/testing
 
 > Важно! После того, как вы добавите ссылки в `/etc/apk/repositories` и установите пакет `nut`, то это будет работать до тех пор, пока вы полностью не перезагрузите OS Home Assistant. Для понимания: когда мы полностью перезагружаем OS Home Assistant, то OS Home Assistant восстанавливает все к исходному и все наши настройки и пакеты будут стерты и удалены, и придется по новой выполнять процедуру. Проблему можно решить запуском скрипта, но, скрипт будем запускать не с помощью **shell_command**, а с помощью самого аддона **SSH & Web Terminal**.
 
-Создадим скрипт который будет добавлять ссылки и устанавливать пакет `nut` и пусть скрипт лежит в папке `/config/scripts`
+Создадим скрипт который будет проверять файлик `repositories` по пути `/etc/apk/repositories` и если там будет 2 ссылки, то добавит 3 ссылки на крайние и тестовые версии, для скачивания и установки пакета `nut`. Этот скрипт нужно поместить в автоматизацию при загрузке Home Assistant. Он будет каждый раз сверять и если Home Assistant все затрет, то скрипт все установит.
 
 **1)** Создадим папку `scripts` в папке `config`
 ```
@@ -410,17 +410,25 @@ nano /config/scripts/install_nut.sh
 
 ```
 #!/bin/bash
+
+FILENAME=/etc/apk/repositories
+for url in $(wc -l < $FILENAME)
+do
+  if [ "$url" = "2" ]; then
+  echo "Упс. Home Assistant все удалил. Сейчас установим NUT"
+  sleep 2
 cat <<_EOF_ >> /etc/apk/repositories
-https://dl-cdn.alpinelinux.org/alpine/v3.14/main
-https://dl-cdn.alpinelinux.org/alpine/v3.14/community
 http://nl.alpinelinux.org/alpine/edge/main
 http://nl.alpinelinux.org/alpine/edge/community
 http://nl.alpinelinux.org/alpine/edge/testing
 _EOF_
 
-
-apk add nut
-
+apk add nut mc
+  echo "Готово"
+  else
+  echo "Добавлять ссылки и ставить пакет NUT не требуется"
+  fi
+done
 ```
 
 **5)** Создадим скрипт на запуск скрипта `install_nut.sh` используя аддон **SSH & Web Terminal**
