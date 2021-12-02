@@ -508,3 +508,4 @@ switch:
 * [Home Assistant. Fold Entity Row](https://github.com/thomasloven/lovelace-fold-entity-row)
 * [Home Assistant. Group](https://www.home-assistant.io/integrations/group/)
 * [Home Assistant. Template Switch](https://www.home-assistant.io/integrations/switch.template/)
+* [Disable UPS beeper (USB) in Synology NAS](https://github.com/renatopanda/synology-nas-beeper)
