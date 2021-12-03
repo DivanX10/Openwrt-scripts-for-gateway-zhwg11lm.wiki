@@ -362,7 +362,20 @@ entities:
 
 ## Как запустить в OS Home Assistant клиент NUT
 
-> Зачем это нужно! На Synology не работает команда upscmd, нельзя посылать команды для управления ИБП. Читаем [здесь](https://github.com/renatopanda/synology-nas-beeper) и [здесь]() 
+### Зачем это нужно?
+
+На Synology upsc и upscmd взаимодействуют с upsd, используя модель клиент/сервер. К сожалению, upsmcd недоступен в операционной системе Synology DiskStation Manager (DSM). Читаем [Synology NAS beeper](https://github.com/renatopanda/synology-nas-beeper) или [Problems with UPS Server after DSM 6.2.4-25556 update](https://community.synology.com/enu/forum/1/post/141910?page=1&sort=oldest). 
+
+Использовать такую команду, подключившись с OS Home Assistant к NAS Synology, у нас не получится вызвать команду. Нам сообщат об ошибке.
+```
+ssh user@192.168.1.200 -p 330 upscmd -u hassmon -p 12345678 ups@localhost:3493 beeper.enable
+```
+
+Можно получить только статус сенсора
+```
+ssh localshare@192.168.1.200 -p 330 upsc ups@localhost
+```
+
 
 Если попытаетесь в **OS Home Assistant**, через **SSH** запустить `upsc ups@192.168.1.200`, то получите подобное сообщение, что такой команды нет
 
