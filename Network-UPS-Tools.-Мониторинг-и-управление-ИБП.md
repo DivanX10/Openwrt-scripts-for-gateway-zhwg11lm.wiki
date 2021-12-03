@@ -362,7 +362,7 @@ entities:
 
 ## Как запустить в OS Home Assistant клиент NUT
 
-### Зачем это нужно?
+### Суть проблемы и зачем это нужно?
 
 На Synology upsc и upscmd взаимодействуют с upsd, используя модель клиент/сервер. К сожалению, upsmcd недоступен в операционной системе Synology DiskStation Manager (DSM). Читаем [Synology NAS beeper](https://github.com/renatopanda/synology-nas-beeper) или [Problems with UPS Server after DSM 6.2.4-25556 update](https://community.synology.com/enu/forum/1/post/141910?page=1&sort=oldest). 
 
@@ -385,6 +385,9 @@ ssh localshare@192.168.1.200 -p 330 upsc ups@localhost
 
 ![image](https://user-images.githubusercontent.com/64090632/143955987-4ec08401-2079-46c4-8282-6fa1fac99288.png)
 
+***
+
+### Вариант решения проблемы
 
 Для того, чтобы установить клиента nut, необходимо открыть `repositories` по пути `/etc/apk/repositories` и добавить ссылки на тестовые и крайние репозитории
 
@@ -447,7 +450,8 @@ if [ `grep -w "nut" $FILENAME` ]; then
   echo "Все отлично. Cтавить пакет NUT не требуется"
 else
   echo "Упс. Home Assistant все удалил. Сейчас установим пакет NUT"
-  apk add nut mc
+  apk add nut
+  echo "Готово"
 fi
 
 ```
