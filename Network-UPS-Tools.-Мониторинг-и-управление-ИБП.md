@@ -362,6 +362,8 @@ entities:
 
 ## Как запустить в OS Home Assistant клиент NUT
 
+> Зачем это нужно! На Synology не работает команда upscmd, нельзя посылать команды для управления ИБП. Читаем [здесь](https://github.com/renatopanda/synology-nas-beeper) и [здесь]() 
+
 Если попытаетесь в **OS Home Assistant**, через **SSH** запустить `upsc ups@192.168.1.200`, то получите подобное сообщение, что такой команды нет
 
 ![image](https://user-images.githubusercontent.com/64090632/143955324-e4043897-5ee1-47ac-80e4-7dee64431a58.png)
@@ -388,9 +390,9 @@ http://nl.alpinelinux.org/alpine/edge/testing
 ![image](https://user-images.githubusercontent.com/64090632/143956787-ab6ea78c-4088-45d8-9792-2613b9922b3c.png)
 
 
-> Важно! После того, как вы добавите ссылки в `/etc/apk/repositories` и установите пакет `nut`, то это будет работать до тех пор, пока вы полностью не перезагрузите OS Home Assistant. Для понимания: когда мы полностью перезагружаем OS Home Assistant, то OS Home Assistant восстанавливает все к исходному и все наши настройки и пакеты будут стерты и удалены, и придется по новой выполнять процедуру. Проблему можно решить запуском скрипта, но, скрипт будем запускать не с помощью **shell_command**, а с помощью самого аддона **SSH & Web Terminal**.
+> Важно! После того, как вы добавите ссылки в `/etc/apk/repositories` и установите пакет `nut`, то это будет работать до тех пор, пока вы полностью не перезагрузите OS Home Assistant. Для понимания: когда мы полностью перезагружаем OS Home Assistant, то OS Home Assistant восстанавливает все к исходному и все наши настройки и пакеты будут стерты и удалены, и придется по новой выполнять процедуру. Проблему можно решить запуском скрипта, но, скрипт будем запускать не с помощью **shell_command**, а с помощью самого аддона **SSH & Web Terminal**. 
 
-Создадим скрипт который будет проверять файлик `repositories` по пути `/etc/apk/repositories` и если там будет 2 ссылки, то добавит 3 ссылки на крайние и тестовые версии, для скачивания и установки пакета `nut`. Этот скрипт нужно поместить в автоматизацию при загрузке Home Assistant. Он будет каждый раз сверять и если Home Assistant все затрет, то скрипт все установит.
+Создадим скрипт который будет проверять файлик `repositories` по пути `/etc/apk/repositories` и если там не будут ссылки с крайней версии, то добавит добавит 3 ссылки на крайние и тестовые версии для скачивания и установки пакета `nut`, а также проверит установлен ли пакет `nut`, если пакет `nut` установлен, то скрипт пропустит этот шаг и не будет ставить пакет `nut`. Этот скрипт нужно поместить в автоматизацию при загрузке Home Assistant. Он будет каждый раз сверять и если Home Assistant все затрет, то скрипт все установит.
 
 **1)** Создадим папку `scripts` в папке `config`
 ```
@@ -413,18 +415,26 @@ nano /config/scripts/install_nut.sh
 
 FILENAME=/etc/apk/repositories
 if [ `grep -l "nl.alpinelinux.org" $FILENAME` ]; then
-  echo "Все отлично. Cтавить NUT не требуется"
+  echo "Все отлично. Ссылки в репозитории добавлять не нужно"
 else
-  echo "Упс. Home Assistant все удалил. Сейчас установим NUT"
+  echo "Упс. Home Assistant все удалил. Сейчас добавим ссылки в репозитории"
   sleep 2
 cat <<_EOF_ >> /etc/apk/repositories
 http://nl.alpinelinux.org/alpine/edge/main
 http://nl.alpinelinux.org/alpine/edge/community
 http://nl.alpinelinux.org/alpine/edge/testing
 _EOF_
-
-apk add nut mc
   echo "Готово"
+fi
+
+
+apk -e info nut > /etc/apk/packages.txt
+FILENAME=/etc/apk/packages.txt
+if [ `grep -w "nut" $FILENAME` ]; then
+  echo "Все отлично. Cтавить пакет NUT не требуется"
+else
+  echo "Упс. Home Assistant все удалил. Сейчас установим пакет NUT"
+  apk add nut mc
 fi
 
 ```
