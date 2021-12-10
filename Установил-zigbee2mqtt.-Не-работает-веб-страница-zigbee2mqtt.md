@@ -4,7 +4,28 @@
 
 * Прошивка с baudrate 115200, а в конфигурации zigbee2mqtt указан baudrate 1000000, необходимо в конфигурации zigbee2mqtt указать верный baudrate и перезапустить службу zigbee2mqtt
 
-Просмотреть полный список команд /etc/init.d/zigbee2mqtt
+***
+### Примеры команд
+**Просмотреть полный список команд**
+```
+/etc/init.d/zigbee2mqtt
+```
+**Остановить службу zigbee2mqtt**
+```
+/etc/init.d/zigbee2mqtt stop
+```
+**Запустить службу zigbee2mqtt**
+```
+/etc/init.d/zigbee2mqtt start
+```
+
+**Перезагрузить службу zigbee2mqtt**
+```
+/etc/init.d/zigbee2mqtt restart
+```
+
+
+***
 
 Стандартный конфиг для zigbee2mqtt, только смотрим на строку `baudrate:`. Если вы прошивали свой модуль zigbee прошивкой с baudrate 115200, то указываем `baudrate:115200`, а если прошивали прошивкой baudrate 1000000, то указываем `baudrate:1000000 `
 ```
