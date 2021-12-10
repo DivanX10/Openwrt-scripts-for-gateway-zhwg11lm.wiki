@@ -33,3 +33,24 @@
 
 
 ![image](https://user-images.githubusercontent.com/64090632/145588430-f65c3ff8-66db-4090-81e6-6b8efbb4330e.png)
+
+
+***
+### Примеры команд
+**Просмотреть полный список команд**
+```
+/etc/init.d/zigbee2mqtt
+```
+**Остановить службу zigbee2mqtt**
+```
+/etc/init.d/zigbee2mqtt stop
+```
+**Запустить службу zigbee2mqtt**
+```
+/etc/init.d/zigbee2mqtt start
+```
+
+**Перезагрузить службу zigbee2mqtt**
+```
+/etc/init.d/zigbee2mqtt restart
+```
