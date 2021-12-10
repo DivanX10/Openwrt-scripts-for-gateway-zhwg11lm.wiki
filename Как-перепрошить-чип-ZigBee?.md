@@ -20,3 +20,16 @@
 **Например разберем прошивку ZigbeeNodeControlBridge_f0dd_JN5169_COORDINATOR_1000000_DEBUG_LOG.bin**
 Прошивка версии f0dd для чипа с версией JN5169. Шлюз будет работать в режиме координатора. Скорость передачи 1000000. Ведет журналирование отладочной информации
 
+
+***
+
+**2)** Открываем в LuCI страницу Zigbee Tools. System => Zigbee Tools
+
+Порядок действии перед прошивкой чипа Zigbee:
+* Остановить службу zigbee2mqtt (если служба zigbee2mqtt запущена, то запущенная служба zigbee2mqtt не даст перепрошить чип zigbee )
+* Стереть данные чипа Zigbee, нажимаем на ErasePDM
+* Выбрать нужный baudrate для прошивки
+* Загрузить прошивку
+
+
+![image](https://user-images.githubusercontent.com/64090632/145588430-f65c3ff8-66db-4090-81e6-6b8efbb4330e.png)
