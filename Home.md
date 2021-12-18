@@ -5,6 +5,7 @@
 <details>
   <summary><b>FAQ Общее</b></summary>
 
+1. [Как установить OpenWRT на шлюз?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Как-установить-OpenWRT-на-шлюз%3F)
 1. [В чем разница между Aqara ZHWG11LM и Xiaomi DGNWG05LM?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/В-чем-разница-между-Aqara-ZHWG11LM-и-Xiaomi-DGNWG05LM%3F)
 1. [Какой шлюз я могу взять, чтобы залить OpenWRT?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Какой-шлюз-я-могу-взять,-чтобы-залить-OpenWRT%3F)
 1. [Как сделать сброс шлюза до заводского состояния?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Как-сделать-сброс-шлюза-до-заводского-состояния%3F)
