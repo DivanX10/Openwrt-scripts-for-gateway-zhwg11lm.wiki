@@ -65,3 +65,8 @@ scp root@указываем IP адрес вашего шлюза:/tmp/lumi_stoc
 ```
 </details>
 
+
+
+## Источники
+
+https://openlumi.github.io
