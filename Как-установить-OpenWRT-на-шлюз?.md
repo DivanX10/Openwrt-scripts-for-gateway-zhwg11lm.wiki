@@ -2,6 +2,19 @@
 
 ## Справочная информация
 
+**** 
+
+<details>
+  <summary><b>Как получить root?</b></summary>
+  
+
+Читаем [здесь](https://openlumi.github.io/gain_root.html)
+  
+</details>
+
+
+
+
 <details>
   <summary><b>Что делать, если шлюз зависает на umount: /mnt/.psplash: not mounted?</b></summary>
   
