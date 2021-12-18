@@ -1,8 +1,7 @@
 Смотрим [видеоинструкцию](https://youtu.be/QhVWqDHjWu8)
+***
 
 ## Справочная информация
-
-**** 
 
 <details>
   <summary><b>Как получить root?</b></summary>
@@ -49,6 +48,8 @@ sed -i "s/#mxc0/mxc0/" /etc/inittab
 <details>
   <summary><b>Как создать бэкап родной прошивки перед заливкой OpenWRT?</b></summary>
 
+
+Взято [отсюда](https://openlumi.github.io/#make-a-backup)
 
 У вас должен быть установлен на шлюзе SSH. Подключаемся к шлюза и запускаем консоль. Вводим команду   
 ```
