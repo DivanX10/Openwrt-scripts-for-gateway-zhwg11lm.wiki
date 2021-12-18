@@ -10,13 +10,15 @@
 ```
 /etc/init.d/zigbee2mqtt
 ```
-**Остановить службу zigbee2mqtt**
-```
-/etc/init.d/zigbee2mqtt stop
-```
+
 **Запустить службу zigbee2mqtt**
 ```
 /etc/init.d/zigbee2mqtt start
+```
+
+**Остановить службу zigbee2mqtt**
+```
+/etc/init.d/zigbee2mqtt stop
 ```
 
 **Перезагрузить службу zigbee2mqtt**
