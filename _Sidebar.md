@@ -19,6 +19,7 @@
 1. [Как обновить шлюз прошивкой squashfs sysupgrade.bin?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Как-обновить-шлюз-прошивкой-squashfs-sysupgrade.bin%3F)
 1. [Делаем резервное копирование на NAS Synology](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Делаем-резервное-копирование-на-NAS-Synology)
 1. [Подключаем USB накопитель для расширения памяти](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Подключаем-USB-накопитель-для-расширения-памяти)
+1. [При загрузке, светодиод шлюза горит белым цветом](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/При-загрузке,-светодиод-шлюза-горит-белым-цветом)
 
 </details>
 
