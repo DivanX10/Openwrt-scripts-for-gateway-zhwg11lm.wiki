@@ -3,7 +3,7 @@
 ## Справочная информация
 
 <details>
-  <summary><b>Что делать, если шлюз зависает на этом этапе?</b></summary>
+  <summary><b>Что делать, если шлюз зависает на umount: /mnt/.psplash: not mounted?</b></summary>
   
 
 ```
