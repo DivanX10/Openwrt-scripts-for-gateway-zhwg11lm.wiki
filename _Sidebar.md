@@ -57,6 +57,15 @@
 </details>
 
 <details>
+  <summary><b>FAQ Bluetooth для Xiaomi DGNWG05LM</b></summary>
+  
+
+1. [Подключаем к шлюзу телефон через bluetooth](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Подключаем-к-шлюзу-телефон-через-bluetooth)
+  
+</details>
+
+
+<details>
   <summary><b>FAQ HomeAssistant</b></summary>
 
 1. Cкрипты для установки и удаления Home Assistant, а также создания бэкапа находятся [здесь](https://github.com/DivanX10/OpenWRT-and-Home-Assistant)
