@@ -131,12 +131,13 @@ data:
 ```
 
 ### Как можно проверить работу MPD?
-Установите [MPD клиент Auremo для Windows](https://code.google.com/archive/p/auremo/) на Windows. В настройках укажите IP адрес шлюза и если настроено верно, то MPD клиент подключится и будет работать.
-
+Установите [MPD клиент Auremo для Windows](https://github.com/DivanX10/MPD-Server-Windows/raw/main/mpd%20client/Auremo-0.6.1-installer.exe) на Windows. В настройках укажите IP адрес шлюза и если настроено верно, то MPD клиент подключится и будет работать.
 
 
 ***
 
 # Источники
 * [Music Player Daemon](https://www.home-assistant.io/integrations/mpd/)
-* [Скачать MPD клиент Auremo для Windows](https://code.google.com/archive/p/auremo/)
+* [Скачать MPD клиент Auremo для Windows](https://github.com/DivanX10/MPD-Server-Windows/raw/main/mpd%20client/Auremo-0.6.1-installer.exe)
+
+
