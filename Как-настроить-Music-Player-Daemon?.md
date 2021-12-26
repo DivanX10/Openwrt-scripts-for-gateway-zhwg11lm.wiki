@@ -57,12 +57,12 @@ log_file			"/etc/homeassistant/mpd/log"
 > 1. Создать файлик mpd.state через консоль, командой
 
 ```
-touch /etc/mpd.state
+touch /mpd/state
 ```
 
 > 2. В конфиг mpd.conf добавить строчку 
 ```
-state_file "/etc/mpd.state" (пример конфига выше)
+state_file "/mpd/state" (пример конфига выше)
 ```
 
 ***
