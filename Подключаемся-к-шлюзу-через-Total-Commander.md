@@ -1,6 +1,6 @@
 Данный способ удобен, если вы привыкли пользоваться Total Commander и не хочется переключаться между WinSCP и Total Commander. Тоже самое можно сделать и на телефоне с android, ставим Total Commander, скачиваем, ставим плагин и подключаемся к шлюзу.
 
-**1)** Скачиваем [плагин SFTP](https://www.ghisler.com/plugins.htm)
+**1)** Скачиваем [плагин SFTP](https://www.totalcommander.ch/win/fs/sftpplug.zip)
 
 **2)** В Total Commander выбираем архивный файл с плагином и нажимаем на Enter
 
