@@ -20,6 +20,7 @@
 1. [Делаем резервное копирование на NAS Synology](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Делаем-резервное-копирование-на-NAS-Synology)
 1. [Подключаем USB накопитель для расширения памяти](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Подключаем-USB-накопитель-для-расширения-памяти)
 1. [При загрузке, светодиод шлюза горит белым цветом](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/При-загрузке,-светодиод-шлюза-горит-белым-цветом)
+1. [Подключаемся к шлюзу через Total Commander](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Подключаемся-к-шлюзу-через-Total-Commander)
 
 </details>
 
