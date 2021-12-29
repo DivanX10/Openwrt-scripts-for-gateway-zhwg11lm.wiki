@@ -56,6 +56,15 @@
 </details>
 
 <details>
+  <summary><b>FAQ LuCI</b></summary>
+  
+
+1. [Как вывести терминал в веб интерфейс LuCI](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Как-вывести-терминал-в-веб-интерфейс-LuCI)
+  
+</details>
+
+
+<details>
   <summary><b>FAQ Bluetooth для Xiaomi DGNWG05LM</b></summary>
   
 
