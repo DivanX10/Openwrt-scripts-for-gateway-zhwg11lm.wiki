@@ -3,6 +3,15 @@
 
 # Установка
 
+## Установка автоматом
+Устанавливается MPD плеер. Сам конфиг mpd.conf находится в /etc/mpd.conf
+
+```
+wget https://raw.githubusercontent.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/main/scripts/install_mpd.sh -O - | sh
+```
+
+## Установка вручную
+
 **Установить пакет mpd-full через LuCI. Делаем как на скриншоте**
 1. Обновить список пакетов
 1. В поиске ввести mpd-full
