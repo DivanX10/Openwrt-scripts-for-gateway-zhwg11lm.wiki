@@ -4,7 +4,7 @@
 # Установка
 
 ## Установка автоматом
-Устанавливается MPD плеер. Сам конфиг mpd.conf находится в /etc/mpd.conf
+Устанавливается MPD плеер. Сам конфиг mpd.conf находится в /etc/mpd.conf. Папка /mpd находится в корне системы шлюза. Например папка /etc, она также находится в корне системы.
 
 ```
 wget https://raw.githubusercontent.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/main/scripts/install_mpd.sh -O - | sh
