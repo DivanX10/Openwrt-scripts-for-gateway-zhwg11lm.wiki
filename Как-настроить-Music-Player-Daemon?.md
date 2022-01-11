@@ -54,6 +54,18 @@ audio_output {
 
 ```
 
+**Создадим папку `mpd` в корне системы и подпапки `music` и `playlists`**
+
+```
+mkdir -p /mpd/music /mpd/playlists
+```
+
+**Создадим файлик `state` для сохранения громкости и файл `database` для базы данных**
+
+```
+touch /mpd/state /mpd/database
+```
+
 ## Справочная информация
 
 ### Можно ли указать другие пути?
