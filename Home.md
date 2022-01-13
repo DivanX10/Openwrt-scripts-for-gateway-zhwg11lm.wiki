@@ -104,6 +104,5 @@
 
 * [Openlumi](https://github.com/openlumi)
 * [Lumi custom feed](https://github.com/Alx2000y/lumi-custom-feed)
-* [Сборки в виде бэкапов](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Сборки-в-виде-бэкапов)
 
 </details>
