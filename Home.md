@@ -94,6 +94,6 @@
 
 * [Openlumi](https://github.com/openlumi)
 * [Lumi custom feed](https://github.com/Alx2000y/lumi-custom-feed)
-* [Скачать готовый бэкап](https://drive.google.com/drive/folders/19KsWIy0LidL06h0uHl8pnJG0dp6sGM2z?usp=sharing)
+* [Сборки в виде бэкапов](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Сборки-в-виде-бэкапов)
 
 </details>
