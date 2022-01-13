@@ -90,6 +90,16 @@
 
 </details>
 
+
+<details>
+  <summary><b>Сборки</b></summary>
+
+
+* [Сборки в виде бэкапов](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Сборки-в-виде-бэкапов)
+
+</details>
+
+
 <details>
   <summary><b>Ссылки на различные проекты для OpenWRT</b></summary>
 
