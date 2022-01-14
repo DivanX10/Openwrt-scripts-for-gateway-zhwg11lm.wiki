@@ -102,6 +102,7 @@ hciconfig hci0 reset
 ```
 
 **Что делать, если не работает интеграция Passive BLE Monitor?**
+
 При установке Home Assistant с 0, то ставится пакет python3-light без включенного bluetooth, следовательно мы получаем в логах вот такую ошибку `module socket has no attribute AF_BLUETOOTH`, можно также запустить в консоли `aioblescan`, предварительно установив нужную версию aioblescan из манифеста. Если в python3-light включен bluetooth, то `aioblescan` запустится и покажет найденные девайсы, если в python3-light не включен bluetooth, то при запуске `aioblescan` мы увидим ошибку `module socket has no attribute AF_BLUETOOTH`. Данная ошибка говорит о том, что в питон не включен bluetooth
 
 
