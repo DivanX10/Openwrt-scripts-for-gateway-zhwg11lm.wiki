@@ -166,11 +166,42 @@ src-git telephony https://git.openwrt.org/feed/telephony.git;openwrt-21.02
 ```
 
 
-**b)** Чтобы собрать всё дерево пакетов
+**b)** Чтобы собрать всё дерево пакетов. В этом случае загрузятся все имеющиеся пакеты
 
 ```
 ./scripts/feeds install -a
 ```
+
+**9)** Запустим конфигуратор OpenWrt Buildroot и находим пункт Languages
+
+```
+make menuconfig
+```
+
+![image](https://user-images.githubusercontent.com/64090632/149780593-9cdb51f9-84b3-48a5-8ca1-962e0b1331cf.png)
+
+
+**10)** Проваливаемся в Languages и находим пункт Python
+
+![image](https://user-images.githubusercontent.com/64090632/149780791-920ae7da-aa32-45bf-96fb-cd0cb383256a.png)
+
+
+**11)** Выбираем нужные пакеты и нажимаем на пробел. Например нужно скомпилировать пакет `python3-light` с включенным `bluetooth`. Выбираем пакет `python3-light` нажимаем на пробел и выбираем букву `M`, потом проваливаемся в `Configuration` и ставим `*` напротив `bluetooth`
+
+> В конфигурации ядра Linux, каждая опция имеет 3 значения: * / M / пусто ,которые представлены следующим образом:
+> * (нажав `*`) Этот пакет будет включен в образ прошивки
+> * (нажав `M`) Этот пакет будет скомпилирован (и может быть установлен с помощью opkg после прошивки OpenWrt), но не будет включен в образ прошивки
+> * (нажав `пусто`) Этот пакет не будет скомпилирован
+
+![image](https://user-images.githubusercontent.com/64090632/149780940-47a16b38-2b98-4355-81d0-b6fb7e81e5b0.png)
+![image](https://user-images.githubusercontent.com/64090632/149781548-759ec28a-54ba-4a20-bad4-7284c9349080.png)
+
+
+
+
+
+
+
 
 
 ## Литература
