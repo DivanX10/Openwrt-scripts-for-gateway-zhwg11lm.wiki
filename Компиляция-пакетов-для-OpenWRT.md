@@ -86,16 +86,24 @@ tar xvzf v21.02.1-20211002.tar.gz
 
 **3)** Для удобства переименуем openwrt-21.02.1-20211002 на openwrt
 
-**Вариант 1**. Переименовываем папку openwrt-21.02.1-20211002 на openwrt через консоль
+
+<details>
+  <summary><b>Вариант 1. Переименовываем папку openwrt-21.02.1-20211002 на openwrt через консоль</b></summary>
+  
 
 ```
 mv openwrt-21.02.1-20211002 openwrt
 ```
+  
+</details>
 
-
-**Вариант 2**. Переименовываем папку openwrt-21.02.1-20211002 на openwrt через Midnight Commander. Выделяем нужную папку => Файл => Переименовать
+<details>
+  <summary><b>Вариант 2. Переименовываем папку openwrt-21.02.1-20211002 на openwrt через Midnight Commander. Выделяем нужную папку => Файл => Переименовать</b></summary>
+  
 
 ![image](https://user-images.githubusercontent.com/64090632/149773416-15219426-d482-4f85-a997-b225168a786d.png)
+  
+</details>
 
 
 **4)** Открываем папку openwrt и копируем файлик с переименованием(согласно какой у нас шлюз) config_xiaomi_dgnwg05lm или aqara_zhwg11lm
