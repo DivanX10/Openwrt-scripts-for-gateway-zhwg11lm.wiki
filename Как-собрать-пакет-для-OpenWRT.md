@@ -141,6 +141,38 @@ src-git telephony https://git.openwrt.org/feed/telephony.git;openwrt-21.02
 
 
 
+**7)** Обновление репозитория
+
+```
+./scripts/feeds update -a
+```
+
+**8)** Установим пакеты. Установка пакетов в нескольких вариантов
+
+**a)** Установка индивидуальных пакетов
+
+```
+./scripts/feeds install <PACKAGENAME>
+```
+
+Например нам нужно добавить и собрать эти пакеты `python3` и `python3-cryptodomex`
+```
+./scripts/feeds install python3 python3-cryptodomex
+```
+
+или нужно добавить один пакет python3-light
+```
+./scripts/feeds install python3-light
+```
+
+
+**b)** Чтобы собрать всё дерево пакетов
+
+```
+./scripts/feeds install -a
+```
+
+
 ## Литература
 
 * [Build system setup](https://openwrt.org/docs/guide-developer/toolchain/install-buildsystem)
