@@ -130,6 +130,11 @@ src-git routing https://git.openwrt.org/feed/routing.git;openwrt-21.02
 src-git telephony https://git.openwrt.org/feed/telephony.git;openwrt-21.02
 ```
 
+Для удобства я просто закомментировал ссылки и добавил нужные
+
+![image](https://user-images.githubusercontent.com/64090632/149777188-af6a3603-dfab-45a5-b4a4-f892b910a3fa.png)
+
+
 Для понимания, перейдите по ссылке,  которая указана в фиде https://git.openwrt.org/feed/packages.git и откроется страница, где ниже будут разные версии openwrt, чтобы не загрузились пакеты всех версии, мы указываем конкретную версию openwrt-21.02
 
 ![image](https://user-images.githubusercontent.com/64090632/149776703-ec926b3f-8825-4520-ae4a-4f193d293fb3.png)
