@@ -17,7 +17,7 @@ OpenWRT обновляется и пакеты со временем устар�
 
 
 
-**1)** Ставим OpenWrt Buildroot на Ubuntu server 20.04 LTS через консоль
+**1)** Ставим необходимые пакеты для разворачивания OpenWrt Buildroot на Ubuntu server 20.04 LTS через консоль
 
 ```
 sudo apt update
@@ -28,9 +28,15 @@ python3-distutils python3-setuptools python3-dev rsync subversion \
 swig time xsltproc zlib1g-dev 
 ```
 
+**2)** 
 
 
 
+## Литература
+
+* [Build system setup](https://openwrt.org/docs/guide-developer/toolchain/install-buildsystem)
+* [OpenWrt Buildroot – Использование](https://openwrt.org/ru/doc/howto/build)
+* [Using the SDK](https://openwrt.org/docs/guide-developer/toolchain/using_the_sdk)
 
 
 
