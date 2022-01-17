@@ -67,7 +67,11 @@ sudo service vsftpd restart
 
 # Установка OpenWrt Buildroot
 
-**1)** Cкачиваем исходники в домашнюю папку
+**1)** Cкачиваем исходники в домашнюю папку. Версия openwrt может меняться, поэтому, рекомендую зайти страницу openwrt с [архивами](https://github.com/openlumi/openwrt/releases) и скопировать ссылку на нужный архив.
+
+![image](https://user-images.githubusercontent.com/64090632/149811976-bed96b08-479b-407b-8efc-01904e941433.png)
+![image](https://user-images.githubusercontent.com/64090632/149812056-6a65cbf0-8320-44a3-9241-1eef76b21193.png)
+ 
 
 ```
 wget https://github.com/openlumi/openwrt/archive/refs/tags/v21.02.1-20211002.tar.gz -O ~/v21.02.1-20211002.tar.gz
