@@ -157,6 +157,8 @@ make defconfig
 
 Меняем содержимое в feeds.conf.default с
 
+ > Примечание! Символ ^ означает, что это указание на конкретный коммит, а ; это указание на ветку, а ветки смотреть на картинке
+
 ```
 src-git packages https://git.openwrt.org/feed/packages.git^ded142471e36831d2af63c7fe5062c4367f8ccd2
 src-git luci https://git.openwrt.org/project/luci.git^d24760e60a83b63f316c7b186e30636b5baa5481
