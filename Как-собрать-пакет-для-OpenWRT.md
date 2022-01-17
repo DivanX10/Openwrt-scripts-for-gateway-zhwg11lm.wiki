@@ -9,9 +9,8 @@ OpenWRT обновляется и пакеты со временем устар�
 
 ***
 
-# Как установить OpenWrt Buildroot?
 
-### Подготовка Ubuntu перед установкой OpenWrt Buildroot
+# Подготовка Ubuntu перед установкой OpenWrt Buildroot
 * В зависимости от того, какую ОС семейства Linux вы используете, установите Buildroot согласно этой [инструкции](https://openwrt.org/docs/guide-developer/toolchain/install-buildsystem)
 
 * Для удобства я буду использовать Ubuntu server 20.04 LTS. Скачать образ [Ubuntu server 20.04 LTS](https://releases.ubuntu.com/20.04/ubuntu-20.04.3-live-server-amd64.iso)
@@ -66,7 +65,7 @@ sudo service vsftpd restart
 
 
 
-### Установка OpenWrt Buildroot
+# Установка OpenWrt Buildroot
 
 **1)** Заходим в свою домашнюю папку
 
@@ -78,6 +77,17 @@ cd /home/ваша УЗ
 ```
 wget https://github.com/openlumi/openwrt/archive/refs/tags/v21.02.1-20211002.tar.gz
 ```
+
+**3)** Распаковываем в домашней папке
+
+```
+tar xvzf v21.02.1-20211002.tar.gz
+```
+
+**4)** Для удобства переименуем openwrt-21.02.1-20211002 на openwrt. Делаю через Midnight Commander. Выделяю нужную папку => Файл => Переименовать.
+
+![image](https://user-images.githubusercontent.com/64090632/149773416-15219426-d482-4f85-a997-b225168a786d.png)
+
 
 
 
