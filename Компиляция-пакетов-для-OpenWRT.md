@@ -87,15 +87,23 @@ tar xvzf v21.02.1-20211002.tar.gz
 mv openwrt-21.02.1-20211002 openwrt
 ```
 
-**Вариант 2**. Через Midnight Commander. Выделяем нужную папку => Файл => Переименовать.
+**Вариант 2**. Через Midnight Commander. Выделяем нужную папку => Файл => Переименовать, после делаем `make menuconfig`
 
 ![image](https://user-images.githubusercontent.com/64090632/149773416-15219426-d482-4f85-a997-b225168a786d.png)
 
 
 **4)** Открываем папку openwrt и копируем файлик с переименованием(согласно какой у нас шлюз) config_xiaomi_dgnwg05lm или aqara_zhwg11lm
  в `.config`. Выделяю нужный файл(у меня шлюз XIAOMI DGNWG05LM, следовательно выбираю файл `config_xiaomi_dgnwg05lm`и копирую его с переименованием. Выбираю файл `config_xiaomi_dgnwg05lm`=> Файл => Копировать. В этих файлах находятся готовые надстройки для шлюза и нам не потребуется вручную делать настройки для шлюза.
+> Важно! Не удаляйте оригинальные файлы config_xiaomi_dgnwg05lm или aqara_zhwg11lm, просто копируйте с переименованием в `.config`. После переименования надо обязательно сделать make (def|menu)config, иначе не соберётся
 
-> Важно! Не удаляйте оригинальные файлы config_xiaomi_dgnwg05lm или aqara_zhwg11lm, просто копируйте с переименованием в `.config`.
+**Вариант 1**. Переименовываем через консоль
+
+```
+cp config_xiaomi_dgnwg05lm .config && make -j$(nproc) defconfig
+```
+
+
+**Вариант 2**. Переименовываем через Midnight Commander
 
 ![image](https://user-images.githubusercontent.com/64090632/149774474-3c2edb16-0a42-4d88-a3c5-5cea838d6ce5.png)
 
