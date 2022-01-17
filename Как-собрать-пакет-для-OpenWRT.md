@@ -108,9 +108,31 @@ tar xvzf v21.02.1-20211002.tar.gz
 
 
 
+**6)** Добавим фиды в feeds.conf.default
 
+![image](https://user-images.githubusercontent.com/64090632/149776277-743ea4e2-cc50-46fb-aaff-faa80d7ba59d.png)
 
+Меняем содержимое в feeds.conf.default с
 
+```
+src-git packages https://git.openwrt.org/feed/packages.git^ded142471e36831d2af63c7fe5062c4367f8ccd2
+src-git luci https://git.openwrt.org/project/luci.git^d24760e60a83b63f316c7b186e30636b5baa5481
+src-git routing https://git.openwrt.org/feed/routing.git^9e7698f20d1edf8f912fbce2f21400f3cc772b31
+src-git telephony https://git.openwrt.org/feed/telephony.git^ed2719867150a9bfc85bf41dff52ef8443820f2a
+```
+
+на и указываем версию openwrt-21.02, чтобы загрузились пакеты только для openwrt-21.02
+
+```
+src-git packages https://git.openwrt.org/feed/packages.git;openwrt-21.02
+src-git luci https://git.openwrt.org/project/luci.git;openwrt-21.02
+src-git routing https://git.openwrt.org/feed/routing.git;openwrt-21.02
+src-git telephony https://git.openwrt.org/feed/telephony.git;openwrt-21.02
+```
+
+Для понимания, перейдите по ссылке,  которая указана в фиде https://git.openwrt.org/feed/packages.git и откроется страница, где ниже будут разные версии openwrt, чтобы не загрузились пакеты всех версии, мы указываем конкретную версию openwrt-21.02
+
+![image](https://user-images.githubusercontent.com/64090632/149776703-ec926b3f-8825-4520-ae4a-4f193d293fb3.png)
 
 
 
