@@ -122,15 +122,23 @@ cp config_xiaomi_dgnwg05lm .config && make -j$(nproc) defconfig
 
 
 **Вариант 2**. Переименовываем и копируем через Midnight Commander, а после применяем стандартные параметры для профиля
+<details>
+  <summary><b>Скриншот</b></summary>
+  
 
 ![image](https://user-images.githubusercontent.com/64090632/149774474-3c2edb16-0a42-4d88-a3c5-5cea838d6ce5.png)
+  
+</details>
+
 
 ```
 cd ~/openwrt
 make defconfig
 ```
 
-**Для понимания и для сравнения, зачем  это делается.**
+<details>
+  <summary><b>Для понимания и для сравнения, зачем  это делается</b></summary>
+  
 
 **а)** Без копирования и переименования config_xiaomi_dgnwg05lm или aqara_zhwg11lm. Здесь нет нашего шлюза и нужно настраивать вручную
 ![image](https://user-images.githubusercontent.com/64090632/149775540-451cd874-e414-47ca-87bc-f8bac12fe8ef.png)
@@ -138,6 +146,8 @@ make defconfig
 **b)** Копируем и переименовываем config_xiaomi_dgnwg05lm или aqara_zhwg11lm в `.config`. Здесь есть настройки для нашего шлюза и настраивать ничего не нужно
 
 ![image](https://user-images.githubusercontent.com/64090632/149775940-c827e304-e66e-4633-bcfe-59f4189afd1d.png)
+  
+</details>
 
 
 
