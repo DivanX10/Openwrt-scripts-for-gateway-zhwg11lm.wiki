@@ -64,13 +64,20 @@ sudo service vsftpd restart
 ![image](https://user-images.githubusercontent.com/64090632/149769226-6b7222d3-1567-43ca-9d2e-db40f2e99292.png)
 
 
-
 # Установка OpenWrt Buildroot
 
 **1)** Cкачиваем исходники в домашнюю папку. Версия openwrt может меняться, поэтому, рекомендую зайти на страницу openwrt с [архивами](https://github.com/openlumi/openwrt/releases) и скопировать ссылку на нужный архив.
 
+
+
+<details>
+  <summary><b>Скриншоты</b></summary>
+  
+
 ![image](https://user-images.githubusercontent.com/64090632/149811976-bed96b08-479b-407b-8efc-01904e941433.png)
 ![image](https://user-images.githubusercontent.com/64090632/149812056-6a65cbf0-8320-44a3-9241-1eef76b21193.png)
+  
+</details>
  
 
 На текущий момент, это openwrt версии v21.02.1-20211002, обращайте внимание на ссылки, где указана версия openwrt
@@ -87,18 +94,15 @@ tar xvzf v21.02.1-20211002.tar.gz
 **3)** Для удобства переименуем openwrt-21.02.1-20211002 на openwrt
 
 
-<details>
-  <summary><b>Вариант 1. Переименовываем папку openwrt-21.02.1-20211002 на openwrt через консоль</b></summary>
+**Вариант 1.** Переименовываем папку openwrt-21.02.1-20211002 на openwrt через консоль
   
-
 ```
 mv openwrt-21.02.1-20211002 openwrt
 ```
   
-</details>
-
+**Вариант 2.** Переименовываем папку openwrt-21.02.1-20211002 на openwrt через Midnight Commander. Выделяем нужную папку => Файл => Переименовать
 <details>
-  <summary><b>Вариант 2. Переименовываем папку openwrt-21.02.1-20211002 на openwrt через Midnight Commander. Выделяем нужную папку => Файл => Переименовать</b></summary>
+  <summary><b>Скриншоты</b></summary>
   
 
 ![image](https://user-images.githubusercontent.com/64090632/149773416-15219426-d482-4f85-a997-b225168a786d.png)
