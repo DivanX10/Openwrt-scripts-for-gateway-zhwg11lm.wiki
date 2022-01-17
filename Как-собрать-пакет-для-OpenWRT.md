@@ -11,9 +11,24 @@ OpenWRT обновляется и пакеты со временем устар�
 
 ## Как установить OpenWrt Buildroot?
 
-Выберите для себя ОС семейства линукс. Для удобства я буду использовать Ubuntu server 20.04 LTS. Скачать образ [тут](https://releases.ubuntu.com/20.04/ubuntu-20.04.3-live-server-amd64.iso)
-
 В зависимости от того какую ОС семейства линукс вы используете, установите Buildroot согласно этой [инструкции](https://openwrt.org/docs/guide-developer/toolchain/install-buildsystem)
+
+Для удобства я буду использовать Ubuntu server 20.04 LTS. Скачать образ [Ubuntu server 20.04 LTS](https://releases.ubuntu.com/20.04/ubuntu-20.04.3-live-server-amd64.iso)
+
+
+
+**1)** Ставим OpenWrt Buildroot на Ubuntu server 20.04 LTS через консоль
+
+```
+sudo apt update
+sudo apt install build-essential ccache ecj fastjar file g++ gawk \
+gettext git java-propose-classpath libelf-dev libncurses5-dev \
+libncursesw5-dev libssl-dev python python2.7-dev python3 unzip wget \
+python3-distutils python3-setuptools python3-dev rsync subversion \
+swig time xsltproc zlib1g-dev 
+```
+
+
 
 
 
