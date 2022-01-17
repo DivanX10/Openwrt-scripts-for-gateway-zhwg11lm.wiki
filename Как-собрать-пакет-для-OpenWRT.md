@@ -89,7 +89,10 @@ tar xvzf v21.02.1-20211002.tar.gz
 ![image](https://user-images.githubusercontent.com/64090632/149773416-15219426-d482-4f85-a997-b225168a786d.png)
 
 
+**5)** Открываем папку openwrt и копируем файлик с переименованием(согласно какой у нас шлюз) config_xiaomi_dgnwg05lm или aqara_zhwg11lm
+ в `.config`. Выделяю нужный файл(у меня шлюз XIAOMI DGNWG05LM, следовательно выбираю файл `config_xiaomi_dgnwg05lm`и копирую его с переименованием. Выбираю файл `config_xiaomi_dgnwg05lm`=> Файл => Копировать.
 
+![image](https://user-images.githubusercontent.com/64090632/149774474-3c2edb16-0a42-4d88-a3c5-5cea838d6ce5.png)
 
 
 
