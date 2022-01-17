@@ -11,7 +11,7 @@ OpenWRT обновляется и пакеты со временем устар�
 
 ## Как установить OpenWrt Buildroot?
 
-В зависимости от того какую ОС семейства линукс вы используете, установите Buildroot согласно этой [инструкции](https://openwrt.org/docs/guide-developer/toolchain/install-buildsystem)
+В зависимости от того, какую ОС семейства Linux вы используете, установите Buildroot согласно этой [инструкции](https://openwrt.org/docs/guide-developer/toolchain/install-buildsystem)
 
 Для удобства я буду использовать Ubuntu server 20.04 LTS. Скачать образ [Ubuntu server 20.04 LTS](https://releases.ubuntu.com/20.04/ubuntu-20.04.3-live-server-amd64.iso)
 
@@ -29,7 +29,7 @@ swig time xsltproc zlib1g-dev
 ```
 
 **2)** Ставим пакеты Midnight Commander (MC), nano и FTP сервер.
-* Midnight Commander - файловый менеджер, удобно работать с файлами и не нужно использовать консоль с командами
+* Midnight Commander - файловый менеджер, мне удобно работать с файлами и не нужно использовать консоль с командами
 * Nano - текстовый редактор
 * FTP сервер - откроем доступ к скомпилированным пакетам
 
@@ -58,6 +58,22 @@ connect_from_port_20=YES
 
 **3)** Перезагрузим службу FTP
 sudo service vsftpd restart
+
+**4)** Проверяем подключение по FTP к Ubuntu Server. Я подключаюсь к Ubuntu Server через Total CMD
+
+![image](https://user-images.githubusercontent.com/64090632/149769226-6b7222d3-1567-43ca-9d2e-db40f2e99292.png)
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
