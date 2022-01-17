@@ -5,7 +5,7 @@ OpenWRT обновляется и пакеты со временем устар�
  
 > **1)** Если видите, что тут написано неправильно, то сообщите мне. Пришлите ваш вариант инструкции. Можете скопировать тут инструкцию и указать что надо исправить и скинуть мне исправленный вариант, а я внесу исправления.
 
-> **2)** Делайте все под обычным пользователем (не под суперпользователем, non-root)
+> **2)** Ставить и сбирать пакеты в OpenWrt Buildroot нужно под обычным пользователем (не под суперпользователем, non-root)
 
 ***
 
@@ -28,7 +28,37 @@ python3-distutils python3-setuptools python3-dev rsync subversion \
 swig time xsltproc zlib1g-dev 
 ```
 
-**2)** 
+**2)** Ставим пакеты Midnight Commander (MC), nano и FTP сервер.
+* Midnight Commander - файловый менеджер, удобно работать с файлами и не нужно использовать консоль с командами
+* Nano - текстовый редактор
+* FTP сервер - откроем доступ к скомпилированным пакетам
+
+```
+sudo apt-get update && sudo apt-get upgrade -y
+sudo apt-get install mc nano vsftpd -y
+```
+
+**3)** Настроим FTP сервер, чтобы у нас был доступ к пакетам
+
+**1)** Отредактируем файл конфигурации vsftpd. для удобства я его просто удаляю и создаю новый и вставляю свои параметры
+```
+sudo rm -f /etc/vsftpd.conf && sudo nano /etc/vsftpd.conf
+```
+
+**2)** добавим эти параметры
+```
+listen=YES
+listen_ipv6=NO
+anonymous_enable=YES
+local_enable=YES
+write_enable=YES
+pam_service_name=vsftpd
+connect_from_port_20=YES
+```
+
+**3)** Перезагрузим службу FTP
+sudo service vsftpd restart
+
 
 
 
