@@ -85,55 +85,26 @@ sudo service vsftpd restart
 wget https://github.com/openlumi/openwrt/archive/refs/tags/v21.02.1-20211002.tar.gz -O ~/v21.02.1-20211002.tar.gz
 ```
 
-**2)** Распаковываем архив v21.02.1-20211002.tar.g в домашней папке. На текущий момент, это openwrt v21.02.1-20211002.tar.gz, обращайте внимание на архив и указывайте тот архив, который скачали 
+**2)** Разархивируем архив v21.02.1-20211002.tar.g в домашней папке и сразу же переименуем папку openwrt-21.02.1-20211002 в openwrt
 
 ```
-tar xvzf v21.02.1-20211002.tar.gz
+tar xvzf v21.02.1-20211002.tar.gz && mv openwrt-21.02.1-20211002 openwrt
 ```
 
-**3)** Для удобства переименуем openwrt-21.02.1-20211002 на openwrt
+**3)** Перейдем в папку openwrt которая находится в домашней папке
 
-
-**Вариант 1.** Переименовываем папку openwrt-21.02.1-20211002 на openwrt через консоль
-  
 ```
-mv openwrt-21.02.1-20211002 openwrt
+cd ~/openwrt
 ```
-  
-**Вариант 2.** Переименовываем папку openwrt-21.02.1-20211002 на openwrt через Midnight Commander. Выделяем нужную папку => Файл => Переименовать
-<details>
-  <summary><b>Скриншоты</b></summary>
-  
-
-![image](https://user-images.githubusercontent.com/64090632/149773416-15219426-d482-4f85-a997-b225168a786d.png)
-  
-</details>
-
 
 **4)** Открываем папку openwrt и копируем файлик с переименованием(согласно какой у нас шлюз) config_xiaomi_dgnwg05lm или aqara_zhwg11lm
  в `.config`. Выделяю нужный файл(у меня шлюз XIAOMI DGNWG05LM, следовательно выбираю файл `config_xiaomi_dgnwg05lm` и копирую его с переименованием. Выбираю файл `config_xiaomi_dgnwg05lm`=> Файл => Копировать. В этих файлах находятся готовые надстройки для шлюза и нам не потребуется вручную делать настройки для шлюза.
 > Важно! Не удаляйте оригинальные файлы config_xiaomi_dgnwg05lm или aqara_zhwg11lm, просто копируйте с переименованием в `.config`. После переименования надо обязательно сделать make (def|menu)config, иначе не соберётся
 
-**Вариант 1**. Переименовываем и копируем через консоль, а после применяем стандартные параметры для профиля
+Переименовываем и копируем через консоль, а после применяем стандартные параметры для профиля
 
 ```
 cp config_xiaomi_dgnwg05lm .config && make -j$(nproc) defconfig
-```
-
-
-**Вариант 2**. Переименовываем и копируем через Midnight Commander, а после применяем стандартные параметры для профиля
-<details>
-  <summary><b>Скриншот</b></summary>
-  
-
-![image](https://user-images.githubusercontent.com/64090632/149774474-3c2edb16-0a42-4d88-a3c5-5cea838d6ce5.png)
-  
-</details>
-
-
-```
-cd ~/openwrt
-make defconfig
 ```
 
 <details>
@@ -153,7 +124,9 @@ make defconfig
 
 **5)** Добавим фиды в feeds.conf.default
 
-![image](https://user-images.githubusercontent.com/64090632/149776277-743ea4e2-cc50-46fb-aaff-faa80d7ba59d.png)
+```
+nano feeds.conf.default
+```
 
 Меняем содержимое в feeds.conf.default с
 
@@ -281,18 +254,6 @@ make или make world
 <details>
   <summary><b>Вариант 2. Сборка одиночных пакетов</b></summary>
 
-Например соберем пакет для nano, а также его зависимости. 
-
-```
-# opkg info nano
-Package: nano
-Version: 2.2.5-1
-Depends: libncurses
-Provides:
-Status: install user installed
-Architecture: ar71xx
-Installed-Time: 1300757537
-``` 
 
 Перед сборкой одиночных пакетов запускаем установку инструментов
 
@@ -301,21 +262,28 @@ make tools/install
 make toolchain/install
 ```
 
-Создадим зависимости
+Компилируем пакет
 
 ```
-make package/ncurses/compile
-make package/ncurses/install
+make package/python3/compile
 ```
 
-Финальная сборка
+Пример компилирования пакета с использованием нескольких ядер для ускорения сборки
 
 ```
-make package/nano/compile
-make package/nano/install
-make package/index
+make -j 2 package/python3/compile
 ```
-  
+
+> Примечание! Процесс сборки можно ускорить запустив несколько параллельных задания с использованием параметра -j
+
+```
+make -j 3
+```
+
+* Используйте стандартную формулу <количество процессоров + 1>
+* Если это приводит к случайным ошибкам сборки запустите компиляцию еще раз, но без параметра -j
+
+
 </details>
 
 
