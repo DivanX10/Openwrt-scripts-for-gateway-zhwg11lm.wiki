@@ -152,6 +152,9 @@ pip install PyXiaomiGateway==0.13.4
 * Удаляем пакет PyXiaomiGateway `pip uninstall PyXiaomiGateway`
 
 ### Видео инструкция
+
+Кликаем на скриншот и смотрим видео
+
 [![Watch the video](https://user-images.githubusercontent.com/64090632/150529844-7cf1715e-1dc2-46ff-958f-d8906b7024ea.png)](https://user-images.githubusercontent.com/64090632/150529255-52d35e91-b321-4d69-b0a4-e2abf91d900b.mp4)
 
 
