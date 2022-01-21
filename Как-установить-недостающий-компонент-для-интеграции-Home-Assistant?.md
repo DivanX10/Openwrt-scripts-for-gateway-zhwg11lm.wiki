@@ -5,6 +5,9 @@
 
 
 ## Инструкция
+
+> **Внимание! В самом низу вы можете посмотреть видео инструкцию по установке flux_led. Принцип установки точно такой же как и в текстовой инструкции. данная инструкция может помочь вам лучше понять как ставить недостающий компонент для интеграции Home Assistant.**
+
 1) Сперва вы должны знать версию установленного Home Assistant, если вы не знаете какая у вас стоит версия Home Assistant, то посмотреть версию можно перейти 
 * По адресу http://ip:8123/config/info
 * Настройки => О системе
@@ -147,6 +150,12 @@ pip install PyXiaomiGateway==0.13.4
 Примеры
 * Удаляем пакет wled `pip uninstall wled`
 * Удаляем пакет PyXiaomiGateway `pip uninstall PyXiaomiGateway`
+
+### Видео инструкция
+[![Watch the video](https://user-images.githubusercontent.com/64090632/150529844-7cf1715e-1dc2-46ff-958f-d8906b7024ea.png)](https://user-images.githubusercontent.com/64090632/150529255-52d35e91-b321-4d69-b0a4-e2abf91d900b.mp4)
+
+
+
 
 
 ## Литература
