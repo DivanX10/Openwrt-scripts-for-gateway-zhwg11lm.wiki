@@ -29,7 +29,7 @@
 
 ***
 
-Стандартный конфиг для zigbee2mqtt, только смотрим на строку `baudrate:`. Если вы прошивали свой модуль zigbee прошивкой с baudrate 115200, то указываем `baudrate:115200`, а если прошивали прошивкой baudrate 1000000, то указываем `baudrate:1000000 `
+Стандартный конфиг `configuration.yaml` для zigbee2mqtt. Сам конфиг `configuration.yaml` находится по пути `/etc/zigbee2mqtt/configuration.yaml`, только смотрим на строку `baudrate:`. Если вы прошивали свой модуль zigbee прошивкой с baudrate 115200, то указываем `baudrate:115200`, а если прошивали прошивкой baudrate 1000000, то указываем `baudrate:1000000 `
 ```
 homeassistant: true
 permit_join: false
