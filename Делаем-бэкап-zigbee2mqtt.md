@@ -28,3 +28,8 @@ tar cvz -f /tmp/backup_zigbee2mqtt$(date +%d-%m-20%y_%H-%M).tar.gz -C /etc/zigbe
 
 ## Как восстановить девайсы zigbee2mqtt из бэкапа?
 
+Есть два способа восстановления zigbee2mqtt из бэкапа
+
+```
+tar xzv -C / -f /tmp/backup_zigbee2mqtt_XXXXXX.tar.gz /etc/zigbee2mqtt
+```
