@@ -16,12 +16,15 @@
 
 Есть два варианта бэкапа, полный или выборочный
 
-**1)** Полный бэкап
+**1)** Полный бэкап. Здесь делается бэкап всего шлюза.
 ```
 tar cvz -f /tmp/backup_$(date +%d-%m-20%y_%H-%M).tar.gz -C /overlay/upper/ /overlay/upper/
 ```
 
-**2)** Выборочный бэкап
+**2)** Выборочный бэкап. Здесь делается бэкап только zigbee2mqtt
 ```
 tar cvz -f /tmp/backup_zigbee2mqtt$(date +%d-%m-20%y_%H-%M).tar.gz -C /etc/zigbee2mqtt
 ```
+
+## Как восстановить девайсы zigbee2mqtt из бэкапа?
+
