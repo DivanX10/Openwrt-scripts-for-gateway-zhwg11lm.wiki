@@ -52,6 +52,7 @@
 1. [Чем отличается Erase PDM от Soft reset?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Чем-отличается-Erase-PDM-от-Soft-reset%3F)
 1. [Как перепрошить чип ZigBee?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Как-перепрошить-чип-ZigBee%3F)
 1. [Делаем бэкап zigbee2mqtt](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Делаем-бэкап-zigbee2mqtt)
+1. [Обновляем zigbee2mqtt](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Обновляем-zigbee2mqtt)
 
 
 </details>
