@@ -28,6 +28,18 @@ tar cvz -f /tmp/backup_zigbee2mqtt$(date +%d-%m-20%y_%H-%M).tar.gz /etc/zigbee2m
 
 ## Как восстановить девайсы zigbee2mqtt из бэкапа?
 
+> Важно! Перед восстановлением из бэкапа, сперва нужно остановить службу zigbee2mqtt, а после восстановления из бэкапа запустить службу zigbee2mqtt
+
+Остановить zigbee2mqtt
+```
+/etc/init.d/zigbee2mqtt stop
+```
+
+Запустить zigbee2mqtt
+```
+/etc/init.d/zigbee2mqtt start
+```
+
 **1)** Если сделали выборочный бэкап, то достаточно закинуть бэкап в папку tmp и распаковать бэкап командой.
 
 ```
