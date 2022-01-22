@@ -6,10 +6,10 @@
 
 **В папке /etc/zigbee2mqtt хранятся файлы которые отвечают за:**
 
-* configuration.yaml - настройки zigbee2mqtt
-* database.db - база, которая хранит в себе записи настроек и девайсов
-* devices.yaml - записываются ID, имена и параметры девайсов
-* groups.yaml - группа девайсов
+* configuration.yaml - настройки zigbee2mqtt Подробно читаем [здесь](https://www.zigbee2mqtt.io/guide/configuration/)
+* database.db - база данных
+* devices.yaml - записываются ID, имена и параметры девайсов [здесь](https://www.zigbee2mqtt.io/guide/configuration/devices-groups.html#common-device-options)
+* groups.yaml - группа девайсов. Подробно читаем [здесь](https://www.zigbee2mqtt.io/guide/usage/groups.html#configuration)
 
 
 ## Как сделать бэкап? 
@@ -28,8 +28,15 @@ tar cvz -f /tmp/backup_zigbee2mqtt$(date +%d-%m-20%y_%H-%M).tar.gz /etc/zigbee2m
 
 ## Как восстановить девайсы zigbee2mqtt из бэкапа?
 
-Есть два способа восстановления zigbee2mqtt из бэкапа
+**1)** Если сделали выборочный бэкап, то достаточно закинуть бэкап в папку tmp и распаковать бэкап командой.
 
 ```
 tar xzv -C / -f /tmp/backup_zigbee2mqtt_XXXXXX.tar.gz /etc/zigbee2mqtt
 ```
+
+**2)** Если сделали полный бэкап, то можете вручную извлечь файлики из папки /etc/zigbee2mqtt и скопировать вручную на шлюз в папку /etc/zigbee2mqtt средствами WinSCP или TotalCMD. Как подключиться к шлюзу через Total Commander [читаем здесь](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Подключаемся-к-шлюзу-через-Total-Commander). 
+
+
+## Литература
+
+[Zigbee2MQTT документация](https://www.zigbee2mqtt.io)
