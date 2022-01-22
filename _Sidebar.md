@@ -51,6 +51,7 @@
 1. [Устройства Zigbee часто отваливаются](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Устройства-zigbee-часто-отваливаются)
 1. [Чем отличается Erase PDM от Soft reset?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Чем-отличается-Erase-PDM-от-Soft-reset%3F)
 1. [Как перепрошить чип ZigBee?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Как-перепрошить-чип-ZigBee%3F)
+1. [Делаем бэкап zigbee2mqtt](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Делаем-бэкап-zigbee2mqtt)
 
 
 
