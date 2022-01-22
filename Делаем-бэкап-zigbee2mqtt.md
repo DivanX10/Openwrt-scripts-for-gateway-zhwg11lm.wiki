@@ -23,7 +23,7 @@ tar cvz -f /tmp/backup_$(date +%d-%m-20%y_%H-%M).tar.gz -C /overlay/upper/ /over
 
 **2)** Выборочный бэкап. Здесь делается бэкап только zigbee2mqtt
 ```
-tar cvz -f /tmp/backup_zigbee2mqtt$(date +%d-%m-20%y_%H-%M).tar.gz -C /etc/zigbee2mqtt
+tar cvz -f /tmp/backup_zigbee2mqtt$(date +%d-%m-20%y_%H-%M).tar.gz /etc/zigbee2mqtt
 ```
 
 ## Как восстановить девайсы zigbee2mqtt из бэкапа?
