@@ -97,8 +97,9 @@
   <summary><b>Сборки</b></summary>
 
 
-* [Сборки в виде бэкапов](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Сборки-в-виде-бэкапов)
-* [Компиляция пакетов для OpenWRT](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Компиляция-пакетов-для-OpenWRT)
+1. [Сборки в виде бэкапов](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Сборки-в-виде-бэкапов)
+1. [Компиляция пакетов для OpenWRT](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Компиляция-пакетов-для-OpenWRT)
+1. [Собираем свой бэкап](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Собираем-свой-бэкап)
 
 </details>
 
