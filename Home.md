@@ -1,6 +1,11 @@
-###  Обновление\даунгрейд OpenWRT
+<details>
+  <summary><b>FAQ Обновление\даунгрейд OpenWRT</b></summary>
+
+
 * [Xiaomi DGNWG05LM](https://github.com/DivanX10/Openwrt-scripts-for-gateway-dgnwg05lm)
 * [Aqara ZHWG11LM](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm)
+* [Как в Openwrt 21.02 можно обновится до Openwrt 21.02.1 и откатиться до Openwrt 21.02 через LuCI?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Как-в-Openwrt-21.02-можно-обновится-до-Openwrt-21.02.1-и-откатиться-до-Openwrt-21.02-через-LuCI%3F)
+</details>
 
 <details>
   <summary><b>FAQ Общее</b></summary>
