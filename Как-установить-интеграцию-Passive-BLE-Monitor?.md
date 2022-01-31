@@ -57,6 +57,8 @@ reboot
 
 **Что делать, если не работает интеграция Passive BLE Monitor?**
 
+> Внимание! Если у вас установлен Home Assistant, то python3-light не удалять для переустановки. Нельзя удалять python3-light и снова ставить. Только переустановка с заменой. Если удалите и установите python3-light другой версии, то Home Assistant не запустится. Ниже есть код как заменить версию python3-light
+
 При установке Home Assistant с 0 ставится пакет python3-light без включенного bluetooth, следовательно, установив интеграцию Passive BLE Monitor, то в логах Home Assistant мы получаем вот такую ошибку `module socket has no attribute AF_BLUETOOTH`. Также можно запустить в консоли `aioblescan`, предварительно установив нужную версию `aioblescan` из манифеста. Если в python3-light включен bluetooth, то запустив `aioblescan` мы увидим найденные девайсы, если в python3-light не включен bluetooth, то при запуске `aioblescan` мы увидим ошибку `module socket has no attribute AF_BLUETOOTH`. Данная ошибка говорит о том, что в питон не включен bluetooth. Как это исправить?
 
 Скачайте этот пакет [python3-light_3.9.9-2_arm_cortex-a9_neon_for_ble_monitor.ipk](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/raw/main/packages/python3-light_3.9.9-2_arm_cortex-a9_neon_for_ble_monitor.ipk) в папку tmp и запустите командой, а после того, как переустановите пакет python3-light, перезагрузите шлюз командой `reboot`.
