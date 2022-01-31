@@ -8,4 +8,14 @@ recorder:
   db_url: 'sqlite:///:memory:'
 ```
 
-Если у вас имеется внешний сервер с поднятой базой MariaDB, то можно на шлюзе
+Для того, чтобы подключить Home Assistant к внешней СУБД MariaDB, необходимо сделать следующее:
+
+1) Установить через LucI пакет python3-pymysql
+
+2) В `/etc/homeassistant/configuration.yaml` изменить строку db_url
+
+```
+recorder:
+  purge_keep_days: 2
+  db_url: 'mysql+pymysql://user:password@SERVER_IP/DB_NAME?charset=utf8mb4'
+```
