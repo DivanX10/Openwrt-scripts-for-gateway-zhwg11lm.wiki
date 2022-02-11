@@ -9,12 +9,25 @@
 
 # Инструкция
 
-Сперва нужно установить и настроить tftp сервер. Использовать будем [Tftpd64](https://pjo2.github.io/tftpd64/). Скачать tftpd64 можно [здесь](https://bitbucket.org/phjounin/tftpd64/downloads/) 
+**1)** Припаиваем к контактам GND, TX, RX провода и подключаем к USB TTL следующим образом
 
-Настройки простые
+USB TTL  =>    Контакты на шлюзе
+* GND    =>    GND
+* RXD    =>    TX
+* TXD    =>    RX
+
+![Припаиваем провода](https://user-images.githubusercontent.com/64090632/153684422-f507674b-4a71-4f98-a39c-afe6c141f8e5.jpg)
 
 
-[![Watch the video](https://i.imgur.com/vKb2F1B.png)](https://user-images.githubusercontent.com/64090632/153681658-25fcfd13-1437-4ffd-8ac6-d77b380a4982.mp4) 
+
+**1)** Сперва нужно установить и настроить tftp сервер. Использовать будем [Tftpd64](https://pjo2.github.io/tftpd64/). Запускаем Tftpd32 или Tftpd64, все зависит от разрядности ОС. В настройках Tftpd сервера указываем путь к папке, это может быть любая папка и находиться может в любом месте. Важно, чтобы в этой папке лежал файлик 0201A8C0.img, который мы позже загрузим на шлюз командой tftpboot. Из списка выбираем IP адрес ПК, где запущена программа Tftpd, но это по сути не так важно, так как файлик может загрузиться, даже, если будет локальный адрес 127.0.0.1
+
+![image](https://user-images.githubusercontent.com/64090632/153683220-9c11c519-3517-4c4b-984c-05d39a097e58.png) 
+
+2)
+
+[![Watch the video](https://user-images.githubusercontent.com/64090632/153683074-6efaccf0-c8b3-456d-9cc4-b6bcc4200725.jpg)](https://user-images.githubusercontent.com/64090632/153681658-25fcfd13-1437-4ffd-8ac6-d77b380a4982.mp4) 
+
 
 
 
