@@ -8,7 +8,7 @@ https://github.com/zigbee2mqtt/hassio-zigbee2mqtt
 
 **2)** Ставим аддон zigbee2mqtt
 
-**3)** В конфигурации аддона указываем конфиг ниже. Так, где есть коммент "#указываем свое", укажите свои параметры. В строке `serial` мы указываем IP адрес шлюза Perenio PEACG01
+**3)** В конфигурации аддона указываем конфиг ниже. Там, где есть коммент "#указываем свое", укажите свои параметры. В строке `serial` мы указываем IP адрес шлюза Perenio PEACG01 и порт 5000.
 
 ```
 data_path: /config/zigbee2mqtt
@@ -68,3 +68,32 @@ socat:
   log: false
 
 ``` 
+
+**Для понимания, где взяли порт 5000? В службе ser2net указан порт 5000**
+
+![image](https://user-images.githubusercontent.com/64090632/153722980-9173d9fb-5e5d-4e47-8d2a-d0f867638a99.png)
+
+**4)** Запускаем аддон zigbee2mqtt и заглядываем в журнал. Там должно быть как  ниже, где не будет никаких ошибок и должна открыться веб-страница zigbee2mqtt. Если есть ошибки, значит анализируем проблему, возможно неверно указали IP адрес шлюза или порт, или неправильно настроили доступ к MQTT. 
+
+```
+[s6-init] making user provided files available at /var/run/s6/etc...exited 0.
+[s6-init] ensuring user provided files have correct perms...exited 0.
+[fix-attrs.d] applying ownership & permissions fixes...
+[fix-attrs.d] done.
+[cont-init.d] executing container initialization scripts...
+[cont-init.d] socat.sh: executing... 
+[18:57:10] INFO: Socat not enabled, marking service as down
+[cont-init.d] socat.sh: exited 0.
+[cont-init.d] zigbee2mqtt.sh: executing... 
+[18:57:10] INFO: MQTT available, fetching server detail ...
+[18:57:10] INFO: Previous config file found, checking backup
+[18:57:10] INFO: Creating backup config in '/config/zigbee2mqtt/.configuration.yaml.bk'
+[18:57:10] INFO: Adjusting Zigbee2mqtt core yaml config with add-on quirks ...
+[cont-init.d] zigbee2mqtt.sh: exited 0.
+[cont-init.d] done.
+[services.d] starting services
+[services.d] done.
+[18:57:11] INFO: Handing over control to Zigbee2mqtt Core ...
+> zigbee2mqtt@1.23.0 start
+> node index.js
+```
