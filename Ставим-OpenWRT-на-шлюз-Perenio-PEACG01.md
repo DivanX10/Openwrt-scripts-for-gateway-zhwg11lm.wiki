@@ -35,9 +35,6 @@ USB TTL  =>    Контакты на шлюзе
 
 ![image](https://user-images.githubusercontent.com/64090632/153683220-9c11c519-3517-4c4b-984c-05d39a097e58.png)
 
-### Пример загрузки файлика [0201A8C0.img](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/raw/main/firmware%20for%20perenio/0201A8C0.img) на шлюз
-
-[![Watch the video](https://user-images.githubusercontent.com/64090632/153683074-6efaccf0-c8b3-456d-9cc4-b6bcc4200725.jpg)](https://user-images.githubusercontent.com/64090632/153681658-25fcfd13-1437-4ffd-8ac6-d77b380a4982.mp4) 
 
 ***
 
@@ -52,6 +49,20 @@ USB TTL  =>    Контакты на шлюзе
 ### Пример правильной загрузки u-boot
 
 [![Watch the video](https://user-images.githubusercontent.com/64090632/153687384-2aceeac1-9e9d-41ad-9b0f-2d82631ff73b.jpg)](https://user-images.githubusercontent.com/64090632/153687254-abc1e4d3-c8f9-439c-a5c2-c038d9eacf02.mp4) 
+
+***
+
+**5)** Загрузим файлик [0201A8C0.img](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/raw/main/firmware%20for%20perenio/0201A8C0.img) на шлюз. 
+
+а) Сначала вводим `tftpboot` и если все верно настроено, то на шлюз загрузится файлик 0201A8C0.img. 
+* Если увидите, что загрузка идет вот таким образом `Loading: T T T T T T T T`, значит шлюз не может скачать файлик, значит неправильно настроили tftp сервер или не подключили шлюз к компьютеру через патч-корд. 
+* Если все верно, то будет вот так `Loading: ############`
+
+b) Когда появится сообщение `done`, вводим `bootm`
+
+
+Смотрим краткое видео, это поможет вам понять как это должно работать
+[![Watch the video](https://user-images.githubusercontent.com/64090632/153683074-6efaccf0-c8b3-456d-9cc4-b6bcc4200725.jpg)](https://user-images.githubusercontent.com/64090632/153681658-25fcfd13-1437-4ffd-8ac6-d77b380a4982.mp4) 
 
 
 
