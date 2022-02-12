@@ -2,9 +2,12 @@
 
 ![image](https://user-images.githubusercontent.com/64090632/153680808-0c785ec9-a2d3-43dc-babe-204e58c81644.png)
 
-[Шлюз Perenio PEACG01](https://perenio.ru/catalog/tsentr-upravleniya-peacg01-peacg01), который входит в комплект, на него можно установить OpenWRT, что позволит развернуть zigbee2mqtt и добавлять любые zigbee2mqtt устройства. 
+* Про [Шлюз Perenio PEACG01 на оф.сайте](https://perenio.ru/catalog/tsentr-upravleniya-peacg01-peacg01)
+* Комплект умного дома Perenio PEKIT01 на [Яндекс Маркете](https://market.yandex.ru/product--komplekt-umnogo-doma-perenio-pekit01/484835118?sku=484835118&cpa=1&nid=28973490)
 
-> Важно! Проект в зачаточном состоянии и развитие проекта зависит от нашей с вами в нем заинтересованности. Каждый из нас может внести вклад в развитие проекта.
+Ставим на [шлюз Perenio PEACG01](https://perenio.ru/catalog/tsentr-upravleniya-peacg01-peacg01) OpenWRT, это позволит развернуть zigbee2mqtt и добавлять любые zigbee2mqtt устройства. Как заявляет производитель Perenio, что на шлюз можно добавить до 100 устройств, что весьма не плохо, но на практике, пока, это не было опробовано. Дополнительным бонусом у шлюза является LAN разъем, что позволит подключить шлюз как по Wi-Fi, так и по LAN.
+
+Выражаю благодарность @CEBEPYC за такой замечательный проект, а также в помощь установки OpenWRT на шлюз и благодаря ему вышла эта инструкция. Обсуждения в этом чате [xiaomi gw hack](https://t.me/xiaomi_gw_hack)
 
 
 # Инструкция
