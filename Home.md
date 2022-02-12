@@ -115,5 +115,5 @@
 
 * [Openlumi](https://github.com/openlumi)
 * [Lumi custom feed](https://github.com/Alx2000y/lumi-custom-feed)
-
+* [Ставим OpenWRT на шлюз Perenio PEACG01](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Ставим-OpenWRT-на-шлюз-Perenio-PEACG01)
 </details>
