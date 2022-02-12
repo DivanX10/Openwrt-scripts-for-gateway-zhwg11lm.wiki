@@ -16,7 +16,17 @@
 
 # Инструкция
 
-**1)** Делаем бэкап стоковой прошивки, без этого бэкапа нельзя будет сделать откат на стоковую прошивку. Выполняем пункты с 2 по 7, только этот файл [0201A8C0_stockpart.img](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/raw/main/firmware%20for%20perenio/0201A8C0_stockpart.img) нужно переименовать на 0201A8C0.img. Когда поднимется точка доступа OpenWRT и зайдете в нее, то 
+**1)** Делаем бэкап стоковой прошивки, без этого бэкапа нельзя будет сделать откат на стоковую прошивку. Выполняем пункты с 2 по 7, только этот файл [0201A8C0_stockpart.img](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/raw/main/firmware%20for%20perenio/0201A8C0_stockpart.img) нужно переименовать на 0201A8C0.img. Когда поднимется точка доступа OpenWRT, делаем следующее: 
+
+**а)** Открываем страницу "Восстановление"
+
+![image](https://user-images.githubusercontent.com/64090632/153721857-f7805d68-33a5-4321-a95e-fbcbd6d3208a.png)
+
+**b)** Из списка выбираем поочередности каждый раздел и после нажимаем на сохранить и так сохраняем каждый раздел.
+
+![image](https://user-images.githubusercontent.com/64090632/153721935-2296989d-dc63-4264-98c4-5f513c97c1a6.png)
+![image](https://user-images.githubusercontent.com/64090632/153721957-b819d112-d81b-4fa4-bb41-42d3c64085d9.png)
+
 
 **2)** Припаиваем к контактам GND, TX, RX провода и подключаем USB TTL к шлюзу следующим образом
 
