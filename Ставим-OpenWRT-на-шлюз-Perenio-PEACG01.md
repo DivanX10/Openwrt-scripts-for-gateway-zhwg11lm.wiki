@@ -75,7 +75,40 @@ USB TTL  =>    Контакты на шлюзе
 [![Watch the video](https://user-images.githubusercontent.com/64090632/153689371-81fe6684-9a00-4ad5-9c2a-0a0f6b5080da.jpg)](https://user-images.githubusercontent.com/64090632/153689145-75c931f7-ca92-4c5d-af46-e0ddac2a26c7.mp4) 
 
 
+***
 
+**7)** Финальный этап. Повторно подключаемся к точке доступа OpenWRT и настраиваем беспроводное подключение и приводим вот к такому виду
+
+![image](https://user-images.githubusercontent.com/64090632/153689855-26879661-01c0-47df-b7e1-823553cc5f16.png)
+
+или можете открыть файлик wireless по пути `/etc/config/wireless` и указать следующим образом
+
+```
+
+config wifi-device 'radio0'
+        option type 'mac80211'
+        option hwmode '11g'
+        option path 'platform/ahb/18100000.wmac'
+        option htmode 'HT20'
+        option channel 'auto'
+        option cell_density '0'
+
+config wifi-iface 'wifinet1'
+        option device 'radio0'
+        option mode 'sta'
+        option ssid 'укажите свой SSID от Wi-FI'
+        option key 'укажите свой пароль от Wi-FI'
+        option encryption 'psk2'
+        option network 'wwan'
+
+config wifi-iface 'wifinet2'
+        option device 'radio0'
+        option mode 'ap'
+        option ssid 'OpenWrt'
+        option encryption 'none'
+        option disabled '1'
+
+```
 
 
 
