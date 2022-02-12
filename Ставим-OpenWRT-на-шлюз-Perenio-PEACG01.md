@@ -62,9 +62,15 @@ USB TTL  =>    Контакты на шлюзе
 
 > Важно! Шлюз не перезагружать. Если все таки перезагрузили, то повторите процедуру сначала
 
-Смотрим краткое видео, это поможет вам понять как это должно работать
+### Смотрим краткое видео, это поможет вам понять как это должно работать
 
 [![Watch the video](https://user-images.githubusercontent.com/64090632/153683074-6efaccf0-c8b3-456d-9cc4-b6bcc4200725.jpg)](https://user-images.githubusercontent.com/64090632/153681658-25fcfd13-1437-4ffd-8ac6-d77b380a4982.mp4) 
+
+**6)** Подключившись к точке доступа OpenWRT, в браузере вводим IP адрес 192.168.11.1. Далее смотрим видео инструкцию как загрузить [openwrt-ath79-nand-perenio_peacg01-squashfs-sysupgrade.bin](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/raw/main/firmware%20for%20perenio/openwrt-ath79-nand-perenio_peacg01-squashfs-sysupgrade.bin)
+
+
+[![Watch the video](https://user-images.githubusercontent.com/64090632/153689371-81fe6684-9a00-4ad5-9c2a-0a0f6b5080da.jpg)](https://user-images.githubusercontent.com/64090632/153689145-75c931f7-ca92-4c5d-af46-e0ddac2a26c7.mp4) 
+
 
 
 
