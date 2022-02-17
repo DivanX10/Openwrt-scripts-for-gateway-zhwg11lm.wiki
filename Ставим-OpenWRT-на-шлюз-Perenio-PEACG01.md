@@ -16,29 +16,6 @@
 
 # Инструкция
 
-**1)** Делаем бэкап стоковой прошивки, без этого бэкапа нельзя будет сделать откат на стоковую прошивку
-
-***
-> Внимание! Бэкап стоковой прошивки делается точно также, как и ставится OpenWRT, разница лишь в том, что у них разные файлы, но, если переименовать файл 0201A8C0_stockpart.img в 0201A8C0.img, то можно легко перепутать, так как название файла одно и то же. Итак, когда будете выполнять пункты 2 по 7, то обратите внимание, что там указывается файл 0201A8C0.img, но это не для создания стоковой прошивки, а для того, чтобы установить openwrt-ath79-nand-perenio-peacg01-access-point-squashfs-sysupgrade_v.0.1.bin.
-
-**Скачать файлы**
-
-> * Файл [0201A8C0_stockpart.img](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/raw/main/firmware%20for%20perenio/0201A8C0_stockpart.img) переименовываем в 0201A8C0.img (не путать с нижним) нужен для создания бэкапа стоковой прошивки
-> * Файл [0201A8C0.img](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/raw/main/firmware%20for%20perenio/0201A8C0.img) (это уже другой файл и не переименованный) нужен для установки [openwrt-ath79-nand-perenio-peacg01-access-point-squashfs-sysupgrade_v.0.1.bin](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/raw/main/firmware%20for%20perenio/openwrt-ath79-nand-perenio-peacg01-access-point-squashfs-sysupgrade_v.0.1.bin)
-
-***
-
-**Когда поднимется точка доступа OpenWRT, делаем следующее:**
-
-**а)** Открываем страницу "Восстановление"
-
-![image](https://user-images.githubusercontent.com/64090632/153721857-f7805d68-33a5-4321-a95e-fbcbd6d3208a.png)
-
-**b)** Из списка выбираем поочередности каждый раздел и после нажимаем на сохранить и так сохраняем каждый раздел.
-
-![image](https://user-images.githubusercontent.com/64090632/153721935-2296989d-dc63-4264-98c4-5f513c97c1a6.png)
-![image](https://user-images.githubusercontent.com/64090632/153721957-b819d112-d81b-4fa4-bb41-42d3c64085d9.png)
-
 
 **2)** Припаиваем к контактам GND, TX, RX провода и подключаем USB TTL к шлюзу следующим образом
 
@@ -85,7 +62,38 @@ USB TTL  =>    Контакты на шлюзе
 
 ***
 
-**7)** Загрузим файлик [0201A8C0.img](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/raw/main/firmware%20for%20perenio/0201A8C0.img) на шлюз. 
+**7)** 111111
+
+> Внимание! Бэкап стоковой прошивки делается точно также, как и ставится OpenWRT, разница лишь в том, что у них разные файлы, но, если переименовать файл 0201A8C0_stockpart.img в 0201A8C0.img, то можно легко перепутать, так как название файла одно и то же. Итак, когда будете выполнять пункты 2 по 7, то обратите внимание, что там указывается файл 0201A8C0.img, но это не для создания стоковой прошивки, а для того, чтобы установить openwrt-ath79-nand-perenio-peacg01-access-point-squashfs-sysupgrade_v.0.1.bin.
+
+**Скачать файлы**
+
+> * Файл [0201A8C0_stockpart.img](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/raw/main/firmware%20for%20perenio/0201A8C0_stockpart.img) переименовываем в 0201A8C0.img (не путать с нижним) нужен для создания бэкапа стоковой прошивки
+> * Файл [0201A8C0.img](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/raw/main/firmware%20for%20perenio/0201A8C0.img) (это уже другой файл и не переименованный) нужен для установки [openwrt-ath79-nand-perenio-peacg01-access-point-squashfs-sysupgrade_v.0.1.bin](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/raw/main/firmware%20for%20perenio/openwrt-ath79-nand-perenio-peacg01-access-point-squashfs-sysupgrade_v.0.1.bin)
+
+<details>
+  <summary><b>Если делаем первый раз и не сделали бэкап стоковой прошивки, то делаем бэкап стоковой прошивки, без этого бэкапа нельзя будет сделать откат на стоковую прошивку</b></summary>
+  
+
+**Когда поднимется точка доступа OpenWRT, делаем следующее:**
+
+**а)** Открываем страницу "Восстановление"
+
+![image](https://user-images.githubusercontent.com/64090632/153721857-f7805d68-33a5-4321-a95e-fbcbd6d3208a.png)
+
+**b)** Из списка выбираем поочередности каждый раздел и после нажимаем на сохранить и так сохраняем каждый раздел.
+
+![image](https://user-images.githubusercontent.com/64090632/153721935-2296989d-dc63-4264-98c4-5f513c97c1a6.png)
+![image](https://user-images.githubusercontent.com/64090632/153721957-b819d112-d81b-4fa4-bb41-42d3c64085d9.png)
+  
+</details>
+
+
+<details>
+  <summary><b>Когда сделали бэкап стоковой прошивки и нужно установить OpenWRT</b></summary>
+  
+
+Загрузим файлик [0201A8C0.img](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/raw/main/firmware%20for%20perenio/0201A8C0.img) на шлюз. 
 
 **а)** Сначала вводим `tftpboot` и если все верно настроено, то на шлюз загрузится файлик 0201A8C0.img. 
 * Если увидите, что загрузка идет вот таким образом `Loading: T T T T T T T T`, значит шлюз не может скачать файлик, значит неправильно настроили tftp сервер или не подключили шлюз к компьютеру через патч-корд. 
@@ -97,7 +105,10 @@ USB TTL  =>    Контакты на шлюзе
 
 ### Смотрим краткое видео, это поможет вам понять как это должно работать
 
-[![Watch the video](https://user-images.githubusercontent.com/64090632/153683074-6efaccf0-c8b3-456d-9cc4-b6bcc4200725.jpg)](https://user-images.githubusercontent.com/64090632/153681658-25fcfd13-1437-4ffd-8ac6-d77b380a4982.mp4) 
+[![Watch the video](https://user-images.githubusercontent.com/64090632/153683074-6efaccf0-c8b3-456d-9cc4-b6bcc4200725.jpg)](https://user-images.githubusercontent.com/64090632/153681658-25fcfd13-1437-4ffd-8ac6-d77b380a4982.mp4)
+  
+</details>
+
 
 
 ***
