@@ -16,15 +16,19 @@
 
 # Инструкция
 
-**1)** Делаем бэкап стоковой прошивки, без этого бэкапа нельзя будет сделать откат на стоковую прошивку. Выполняем пункты с 2 по 7, только этот файл [0201A8C0_stockpart.img](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/raw/main/firmware%20for%20perenio/0201A8C0_stockpart.img) нужно переименовать на 0201A8C0.img. Когда поднимется точка доступа OpenWRT, делаем следующее:
+**1)** Делаем бэкап стоковой прошивки, без этого бэкапа нельзя будет сделать откат на стоковую прошивку
 
 ***
 > Внимание! Бэкап стоковой прошивки делается точно также, как и ставится OpenWRT, разница лишь в том, что у них разные файлы, но, если переименовать файл 0201A8C0_stockpart.img в 0201A8C0.img, то можно легко перепутать, так как название файла одно и то же. Итак, когда будете выполнять пункты 2 по 7, то обратите внимание, что там указывается файл 0201A8C0.img, но это не для создания стоковой прошивки, а для того, чтобы установить openwrt-ath79-nand-perenio-peacg01-access-point-squashfs-sysupgrade_v.0.1.bin.
 
-> * Файл 0201A8C0_stockpart.img переименованный в 0201A8C0.img нужен для создания бэкапа стоковой прошивки
-> * Файл 0201A8C0.img нужен для установки openwrt-ath79-nand-perenio-peacg01-access-point-squashfs-sysupgrade_v.0.1.bin
+**Скачать файлы**
+
+> * Файл [0201A8C0_stockpart.img](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/raw/main/firmware%20for%20perenio/0201A8C0_stockpart.img) переименовываем в 0201A8C0.img (не путать с нижним) нужен для создания бэкапа стоковой прошивки
+> * Файл [0201A8C0.img](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/raw/main/firmware%20for%20perenio/0201A8C0.img) (это уже другой файл и не переименованный) нужен для установки [openwrt-ath79-nand-perenio-peacg01-access-point-squashfs-sysupgrade_v.0.1.bin](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/raw/main/firmware%20for%20perenio/openwrt-ath79-nand-perenio-peacg01-access-point-squashfs-sysupgrade_v.0.1.bin)
 
 ***
+
+**Когда поднимется точка доступа OpenWRT, делаем следующее:**
 
 **а)** Открываем страницу "Восстановление"
 
@@ -60,7 +64,7 @@ USB TTL  =>    Контакты на шлюзе
 
 ***
 
-**5)** Установим и настроим tftp сервер. Использовать будем [Tftpd64](https://pjo2.github.io/tftpd64/). Запускаем Tftpd32 или Tftpd64, все зависит от разрядности ОС. В настройках Tftpd сервера указываем путь к папке, это может быть любая папка и находиться может в любом месте. Важно, чтобы в этой папке лежал файлик [0201A8C0.img](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/raw/main/firmware%20for%20perenio/0201A8C0.img), который мы позже загрузим на шлюз командой tftpboot. Из списка выбираем IP адрес ПК, где запущена программа Tftpd, но это по сути не так важно, так как файлик может загрузиться, даже, если будет локальный адрес 127.0.0.1
+**5)** Установим и настроим tftp сервер. Использовать будем [Tftpd64](https://pjo2.github.io/tftpd64/). Запускаем Tftpd32 или Tftpd64, все зависит от разрядности ОС. В настройках Tftpd сервера указываем путь к папке, это может быть любая папка и находиться может в любом месте. Важно, чтобы в этой папке лежал файлик 0201A8C0.img, который мы позже загрузим на шлюз командой tftpboot. Из списка выбираем IP адрес ПК, где запущена программа Tftpd, но это по сути не так важно, так как файлик может загрузиться, даже, если будет локальный адрес 127.0.0.1
 
 ![image](https://user-images.githubusercontent.com/64090632/153683220-9c11c519-3517-4c4b-984c-05d39a097e58.png)
 
@@ -99,7 +103,7 @@ USB TTL  =>    Контакты на шлюзе
 ***
 
 
-**8)** Подключившись к точке доступа OpenWRT, в браузере вводим IP адрес 192.168.11.1. Далее смотрим видео инструкцию как загрузить [openwrt-ath79-nand-perenio-peacg01-access-point-squashfs-sysupgrade_v.0.1.bin](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/raw/main/firmware%20for%20perenio/openwrt-ath79-nand-perenio-peacg01-access-point-squashfs-sysupgrade_v.0.1.bin). Ждем терпеливо когда установится прошивка. Во время перепрошивки будет гореть один светодиод, а когда прошивка будет установлена успешно, то на шлюзе заморгает второй светодиод. После этого ждем когда появится точка доступа OpenWRT.
+**8)** Подключившись к точке доступа OpenWRT, в браузере вводим IP адрес 192.168.11.1. Далее смотрим видео инструкцию как загрузить openwrt-ath79-nand-perenio-peacg01-access-point-squashfs-sysupgrade_v.0.1.bin. Ждем терпеливо когда установится прошивка. Во время перепрошивки будет гореть один светодиод, а когда прошивка будет установлена успешно, то на шлюзе заморгает второй светодиод. После этого ждем когда появится точка доступа OpenWRT.
 
 [![Watch the video](https://user-images.githubusercontent.com/64090632/153689371-81fe6684-9a00-4ad5-9c2a-0a0f6b5080da.jpg)](https://user-images.githubusercontent.com/64090632/153689145-75c931f7-ca92-4c5d-af46-e0ddac2a26c7.mp4) 
 
