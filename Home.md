@@ -83,6 +83,7 @@
 <details>
   <summary><b>FAQ HomeAssistant</b></summary>
 
+1. [Установка, удаление и бэкап Home Assistant](https://github.com/DivanX10/OpenWRT-and-Home-Assistant)
 1. Cкрипты для установки и удаления Home Assistant, а также создания бэкапа находятся [здесь](https://github.com/DivanX10/OpenWRT-and-Home-Assistant)
 1. [Как установить недостающий компонент для интеграции Home Assistant?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Как-установить-недостающий-компонент-для-интеграции-Home-Assistant%3F)
 1. [Как установить интеграцию Passive BLE Monitor?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Как-установить-интеграцию-Passive-BLE-Monitor%3F)
