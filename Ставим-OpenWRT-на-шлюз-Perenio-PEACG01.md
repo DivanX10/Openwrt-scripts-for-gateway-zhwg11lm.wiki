@@ -167,5 +167,11 @@ config wifi-iface 'wifinet2'
 ![image](https://user-images.githubusercontent.com/64090632/153690098-bcddb47f-b88d-4f0d-85cc-8a3e330a7052.png)
 
 
+# Справочник
+**1.** Все сделано правильно, но при загрузке не появляется `Hit any key to stop autoboot` и не могу прервать загрузку u-boot. Что делать?
 
+Ждем полной загрузки до момента, когда появится OpenWRT и строка root, далее вводим команду `fw_setenv bootdelay 3` и перезагружаем шлюз, после чего должна появиться строчка `Hit any key to stop autoboot 3`. Нам дается 3 секунды, чтобы нажать на любую кнопку на клавиатуре. 
 
+```
+fw_setenv bootdelay 3
+```
