@@ -39,3 +39,7 @@ Connecting to.. /dev/ttyUSB0 115200 True False
 ```
 
 **5)** Запускаем службу service ser2net start
+
+**6)** В аддоне zigbee2mqtt повторно добавляем девайс и должно быть успешно
+
+![Девайс успешно добавился в z2m](https://user-images.githubusercontent.com/64090632/155992687-398bd210-1afa-4376-a181-bdc1d5da96d7.JPG)
