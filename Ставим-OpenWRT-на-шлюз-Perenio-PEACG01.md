@@ -26,7 +26,7 @@ USB TTL  =>    Контакты на шлюзе
 * RXD    =>    TX
 * TXD    =>    RX
 
-![Припаиваем провода](https://user-images.githubusercontent.com/64090632/153684422-f507674b-4a71-4f98-a39c-afe6c141f8e5.jpg)
+![Схема распайки шлюза перенио](https://user-images.githubusercontent.com/64090632/155997085-741002c1-4e20-4bdc-9363-570536fe2975.jpg)
 
 
 ***
