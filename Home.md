@@ -128,4 +128,5 @@
 * [Home Assistant. Как настроить zigbee2mqtt для работы с Perenio PEACG01?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Home-Assistant.-Как-настроить-zigbee2mqtt-для-работы-с-Perenio-PEACG01%3F)
 * [Home Assistant. Как настроить ZHA для работы с Perenio PEACG01?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Home-Assistant.-Как-настроить-ZHA-для-работы-с-Perenio-PEACG01%3F)
 * [Home Assistant. Аддон zigbee2mqtt. Не добавляются девайсы в zigbee2mqtt](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Home-Assistant.-Аддон-zigbee2mqtt.-Не-добавляются-девайсы-в-zigbee2mqtt)
+* [Home Assistant. Как установить несколько аддонов zigbee2mqtt для нескольких шлюзов?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Home-Assistant.-Как-установить-несколько-аддонов-zigbee2mqtt-для-нескольких-шлюзов%3F)
 </details>
