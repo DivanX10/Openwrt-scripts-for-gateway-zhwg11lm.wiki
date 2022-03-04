@@ -60,7 +60,8 @@ ntpdate -q ip адрес шлюза Perenio
 
 
 ## Источники
-* [NTP client / NTP server](https://openwrt.org/docs/guide-user/services/ntp/client-server)
+* [OpenWrt NTP](https://openwrt.org/docs/guide-user/advanced/ntp_configuration)
+* [OpenWrt NTP client / NTP server](https://openwrt.org/docs/guide-user/services/ntp/client-server)
 
 
 
