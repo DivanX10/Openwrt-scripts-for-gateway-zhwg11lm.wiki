@@ -28,6 +28,11 @@ ntpdate -q 192.168.1.208
 
 ![image](https://user-images.githubusercontent.com/64090632/156754566-7cda511c-d7a0-4267-81b1-5ed8a9f61192.png)
 
+**5)** Проверяем синхронизацию времени на шлюзе xiaomi\aqara. Сперва удалите адреса к серверам NTP, примените сохранение и выключите шлюз на 1-5 минут. Спустя 1-5 минут включите шлюз и посмотрите время на шлюзе. Время на шлюзе xiaomi\aqara будет уже не актуальным. 
+
+![image](https://user-images.githubusercontent.com/64090632/156756677-712ffffa-dba9-4697-8616-e83f3d5ce4f1.png)
+![image](https://user-images.githubusercontent.com/64090632/156757185-08082b24-550f-4dac-a65d-b4e4b3b50aa0.png)
+
 
 
 
