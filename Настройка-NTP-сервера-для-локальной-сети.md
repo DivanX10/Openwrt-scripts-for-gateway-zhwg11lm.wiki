@@ -17,21 +17,48 @@
 opkg update && opkg install ntpdate
 ```
 
-4) На шлюзе xiaomi\aqara через консоль проверяем синхронизацию времени со шлюзом Perenio
+**4)** На шлюзе xiaomi\aqara через консоль проверяем состояние синхронизации сервера NTP на шлюзе Perenio 
 
-Указываем IP адрес шлюза Perenio
 ```
-ntpdate -q 192.168.1.208
+ntpdate -q ip адрес шлюза Perenio
 ```
 
 Должны получить от Perenio ответ
 
 ![image](https://user-images.githubusercontent.com/64090632/156754566-7cda511c-d7a0-4267-81b1-5ed8a9f61192.png)
 
-**5)** Проверяем синхронизацию времени на шлюзе xiaomi\aqara. Сперва удалите адреса к серверам NTP, примените сохранение и выключите шлюз на 1-5 минут. Спустя 1-5 минут включите шлюз и посмотрите время на шлюзе. Время на шлюзе xiaomi\aqara будет уже не актуальным. 
+## Проверка работы синхронизации времени в локальной сети
 
-![image](https://user-images.githubusercontent.com/64090632/156756677-712ffffa-dba9-4697-8616-e83f3d5ce4f1.png)
-![image](https://user-images.githubusercontent.com/64090632/156757185-08082b24-550f-4dac-a65d-b4e4b3b50aa0.png)
+**1)** На шлюзе xiaomi\aqara удалите адреса к серверам NTP и укажите IP адрес шлюза Perenio где включен сервер NTP
+
+![image](https://user-images.githubusercontent.com/64090632/156764102-b5b19d58-01f6-4000-ba52-62cc44478011.png)
+
+**2)** На шлюзе Perenio выключите сервер NTP, сняв галочку "Включить NTP-сервер". Это нужно для того, чтобы наш xiaomi\aqara не смог получить актуальное время и время после включения шлюза было не корректным. Если этого не сделать, то при включении шлюза подтянется актуальное время и мы не сможем проверить работает или нет локальная синхронизация времени.
+
+![image](https://user-images.githubusercontent.com/64090632/156764723-3cc1f8fc-bbf1-47fa-a7eb-53a2c32350eb.png)
+
+**3)** В консоли шлюза xiaomi\aqara введите команду ntpdate -q ip адрес шлюза Perenio, где мы должны получить сообщение, что наш локальный NTP сервер недоступен
+ 
+![image](https://user-images.githubusercontent.com/64090632/156766287-9b38a9c1-01c5-454d-aad4-2e5fee291d5e.png)
+
+**4)** Выключите шлюз xiaomi\aqara на несколько минут, чтобы время отставало на несколько минут
+
+**5)** Включите шлюз xiaomi\aqara и смотрим во вкладе, время должно отставать на несколько минут
+
+![image](https://user-images.githubusercontent.com/64090632/156767875-6a28b883-c6da-4b42-8091-847d0bb9e515.png)
+
+**6)** На шлюзе Perenio включите сервер NTP, поставив галочку "Включить NTP-сервер"
+
+![image](https://user-images.githubusercontent.com/64090632/156768928-3aad1dd3-d7ca-45de-afae-98b0f96efb7b.png)
+
+**7)** В консоли шлюза xiaomi\aqara введите команду ntpdate -q ip адрес шлюза Perenio, где мы должны получить сообщение, что наш локальный NTP сервер доступен
+
+![image](https://user-images.githubusercontent.com/64090632/156768536-05ad14f6-a582-407f-b9d3-1ccab6d3d77d.png)
+
+**8)** На шлюзе xiaomi\aqara во вкладке "General Settings" нажимаем на "Sync with NTP-Server" и время должно синхронизироваться со шлюзом Perenio
+![image](https://user-images.githubusercontent.com/64090632/156768642-deb9c855-54b9-4516-90e2-11de6a6659f3.png)
+
+
 
 
 
