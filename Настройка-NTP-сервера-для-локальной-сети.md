@@ -59,7 +59,8 @@ ntpdate -q ip адрес шлюза Perenio
 ![image](https://user-images.githubusercontent.com/64090632/156768642-deb9c855-54b9-4516-90e2-11de6a6659f3.png)
 
 
-
+## Источники
+* [NTP client / NTP server](https://openwrt.org/docs/guide-user/services/ntp/client-server)
 
 
 
