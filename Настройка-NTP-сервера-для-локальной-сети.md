@@ -27,6 +27,15 @@ ntpdate -q ip адрес шлюза Perenio
 
 ![image](https://user-images.githubusercontent.com/64090632/156754566-7cda511c-d7a0-4267-81b1-5ed8a9f61192.png)
 
+**5)** На шлюзе xiaomi\aqara во вкладке "Time Synchronization" добавляем IP адрес шлюза Perenio где запущен NTP сервер и нажимаем "Сохранить и применить".
+
+![image](https://user-images.githubusercontent.com/64090632/156785649-eecd6333-7c81-4256-8c80-8ba48e82c1ee.png)
+
+
+
+***
+
+
 ## Проверка работы синхронизации времени в локальной сети
 
 **1)** На шлюзе xiaomi\aqara удалите адреса к серверам NTP и укажите IP адрес шлюза Perenio где включен сервер NTP
