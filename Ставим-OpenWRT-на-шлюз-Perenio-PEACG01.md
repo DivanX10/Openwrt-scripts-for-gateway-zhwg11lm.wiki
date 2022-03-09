@@ -228,3 +228,7 @@ cat /etc/config/wireless
 ```
 
 * Ждем когда появится точка доступа OpenWRT
+
+
+# Источники
+* [Прошивки](http://powermac.su:8080/perenio/)
