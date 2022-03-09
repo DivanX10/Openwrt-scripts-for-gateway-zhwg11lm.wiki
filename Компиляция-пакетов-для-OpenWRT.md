@@ -80,15 +80,16 @@ sudo service vsftpd restart
 </details>
  
 
-На текущий момент, это openwrt версии v21.02.1-20211002, обращайте внимание на ссылки, где указана версия openwrt
+На текущий момент, это openwrt версии v21.02.2-20220218, обращайте внимание на ссылки, где указана версия openwrt
+
 ```
-wget https://github.com/openlumi/openwrt/archive/refs/tags/v21.02.1-20211002.tar.gz -O ~/v21.02.1-20211002.tar.gz
+wget https://github.com/openlumi/openwrt/archive/refs/tags/v21.02.2-20220218.tar.gz -O ~/v21.02.2-20220218.tar.gz
 ```
 
 **2)** Разархивируем архив v21.02.1-20211002.tar.g в домашней папке и сразу же переименуем папку openwrt-21.02.1-20211002 в openwrt
 
 ```
-tar xvzf v21.02.1-20211002.tar.gz && mv openwrt-21.02.1-20211002 openwrt
+tar xvzf v21.02.2-20220218.tar.gz && mv openwrt-21.02.2-20220218 openwrt
 ```
 
 **3)** Перейдем в папку openwrt которая находится в домашней папке
