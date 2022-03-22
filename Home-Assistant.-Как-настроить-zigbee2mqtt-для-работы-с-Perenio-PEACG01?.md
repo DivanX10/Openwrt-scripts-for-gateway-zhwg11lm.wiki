@@ -54,6 +54,7 @@ advanced:
     - 13
   availability_blocklist: []
   availability_passlist: []
+  last_seen: ISO_8601_local
 device_options: {}
 blocklist: []
 passlist: []
