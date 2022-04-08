@@ -12,6 +12,11 @@ https://github.com/zigbee2mqtt/hassio-zigbee2mqtt
 
 **2)** В конфигурации аддона указываем конфиг ниже. Там, где есть коммент "#указываем свое", укажите свои параметры. В строке `serial` мы указываем IP адрес шлюза Perenio PEACG01 и порт 5000.
 
+
+<details>
+  <summary><b>1) Конфиг актуален до версии аддона zigbee2mqtt 1.25.0-1</b></summary>
+  
+
 ```
 data_path: /config/zigbee2mqtt
 external_converters: []
@@ -71,6 +76,31 @@ socat:
   log: false
 
 ``` 
+  
+</details>
+
+<details>
+  <summary><b>2) Начиная с версии аддона zigbee2mqtt 1.25.0-1 конфиг изменился</b></summary>
+
+В аддоне zigbee2mqtt 1.25.0-1 версии упросили конфиг. Теперь конфиг выглядит вот так. Если у вас остался старый конфиг, то справа, где 3 точки, нажмите на Настройки по умолчанию, а после добавьте mqtt и serial
+```
+data_path: /config/zigbee2mqtt
+socat:
+  enabled: false
+  master: pty,raw,echo=0,link=/tmp/ttyZ2M,mode=777
+  slave: tcp-listen:8485,keepalive,nodelay,reuseaddr,keepidle=1,keepintvl=1,keepcnt=5
+  options: '-d -d'
+  log: false
+mqtt:
+  server: mqtt://homeassistant:1883
+  user: логин
+  password: пароль
+serial:
+  port: tcp://IP шлюза:5000
+  adapter: ezsp
+```  
+</details>
+
 
 **Для понимания, где взяли порт 5000? В службе ser2net указан порт 5000**
 
