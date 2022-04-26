@@ -16,7 +16,7 @@
 
 ### Вариант 3. Home Assistant не может самостоятельно запуститься
 
-Проверяем, запустится ли Home Assistant, если мы запустим службу homeassistant вручную, если Home Assistant после запуска службы homeassistant заработает, значит проблема в автозагрузке службы и нужно добавить в `/etc/init.d/homeassistant` строку `procd_set_param respawn 3600 5 10`. У Home Assistant версии 2022.3.1 наблюдается проблема с перезапуском и после чего Home Assistant не стартует. Можете почитать подробнее [здесь](https://github.com/home-assistant/core/issues/65450).
+Проверяем, запустится ли Home Assistant, если мы запустим службу homeassistant вручную, если Home Assistant после запуска службы homeassistant заработает, значит проблема в автозагрузке службы и нужно добавить в `/etc/init.d/homeassistant` строку `procd_set_param respawn 3600 5 10`. У Home Assistant с версии 2022 наблюдается проблема с перезапуском и после чего Home Assistant не стартует. Можете почитать подробнее [здесь](https://github.com/home-assistant/core/issues/65450).
 
 **Запуск службы Home Assistant**
 ```
