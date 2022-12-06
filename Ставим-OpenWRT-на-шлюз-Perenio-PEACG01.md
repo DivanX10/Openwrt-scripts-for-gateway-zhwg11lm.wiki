@@ -68,7 +68,7 @@ USB TTL  =>    Контакты на шлюзе
 > Внимание! Бэкап стоковой прошивки делается точно также, как и ставится OpenWRT, разница лишь в том, что у них разные файлы, но, если переименовать файл 0201A8C0_stockpart.img в 0201A8C0.img, то можно легко перепутать, так как название файла одно и то же.
 
 > * Файл [0201A8C0_stockpart.img](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/raw/main/firmware%20for%20perenio/0201A8C0_stockpart.img) переименовываем в 0201A8C0.img (не путать с нижним) нужен для создания бэкапа стоковой прошивки
-> * Файл [0201A8C0.img](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/raw/main/firmware%20for%20perenio/0201A8C0.img) (это уже другой файл и не переименованный) нужен для установки [openwrt-ath79-nand-perenio-peacg01-access-point-squashfs-sysupgrade_v.0.1.bin](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/raw/main/firmware%20for%20perenio/openwrt-ath79-nand-perenio-peacg01-access-point-squashfs-sysupgrade_v.0.1.bin)
+> * Файл [0201A8C0.img](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/raw/main/firmware%20for%20perenio/0201A8C0.img) (это уже другой файл и не переименованный) нужен для установки [openwrt-perenio_peacg01-22.03.2-ser2net-sysupgrade.bin](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/raw/main/firmware%20for%20perenio/openwrt-perenio_peacg01-22.03.2-ser2net-sysupgrade.bin)
 
 <details>
   <summary><b>Если делаем первый раз и не сделали бэкап стоковой прошивки, то делаем бэкап стоковой прошивки, без этого бэкапа нельзя будет сделать откат на стоковую прошивку</b></summary>
@@ -125,7 +125,7 @@ USB TTL  =>    Контакты на шлюзе
 ***
 
 
-**7)** Подключившись к точке доступа OpenWRT, в браузере вводим IP адрес 192.168.11.1. Далее смотрим видео инструкцию как загрузить `openwrt-ath79-nand-perenio-peacg01-access-point-squashfs-sysupgrade_v.0.1.bin`. Ждем терпеливо когда установится прошивка. Во время перепрошивки будет гореть один светодиод, а когда прошивка будет установлена успешно, то на шлюзе заморгает второй светодиод. По умолчанию точка доступа OpenWRT выключена. Чтобы ее включить, необходимо пролистать в самый низ, в раздел **Справочник** и найти **Не появляется точка доступа OpenWRT**
+**7)** Подключившись к точке доступа OpenWRT, в браузере вводим IP адрес 192.168.11.1. Далее смотрим видео инструкцию как загрузить `openwrt-perenio_peacg01-22.03.2-ser2net-sysupgrade.bin`. Ждем терпеливо когда установится прошивка. Во время перепрошивки будет гореть один светодиод, а когда прошивка будет установлена успешно, то на шлюзе заморгает второй светодиод. По умолчанию точка доступа OpenWRT выключена. Чтобы ее включить, необходимо пролистать в самый низ, в раздел **Справочник** и найти **Не появляется точка доступа OpenWRT**
 
 [![Watch the video](https://user-images.githubusercontent.com/64090632/153689371-81fe6684-9a00-4ad5-9c2a-0a0f6b5080da.jpg)](https://user-images.githubusercontent.com/64090632/153689145-75c931f7-ca92-4c5d-af46-e0ddac2a26c7.mp4) 
 
