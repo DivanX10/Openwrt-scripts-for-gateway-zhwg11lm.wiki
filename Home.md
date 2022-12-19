@@ -95,6 +95,7 @@
 1. [Network UPS Tools. Мониторинг и управление ИБП](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Network-UPS-Tools.-Мониторинг-и-управление-ИБП)
 1. [Как подключиться к внешней базе MariaDB?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Как-подключиться-к-внешней-базе-MariaDB%3F)
 1. [Home Assistant на шлюзе не запускается](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Home-Assistant-на-шлюзе-не-запускается)
+1. [Home Assistant: Как настроить связку ser2net и аддон zigbee2mqtt?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Home-Assistant:-Как-настроить-связку-ser2net-и-аддон-zigbee2mqtt%3F)
 
 </details>
 
