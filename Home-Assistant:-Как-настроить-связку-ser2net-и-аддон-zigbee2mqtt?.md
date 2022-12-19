@@ -7,7 +7,7 @@
 3) Перезаходим в LuCI, нажимаем на Services => ser2net
 ![image](https://user-images.githubusercontent.com/64090632/208483240-f7ac3135-a5fb-481b-8b11-b9ae4b45a041.png)
 
-4) В настройках ser2net во вкладке Setting выставляем как на скриншоте 
+4) В настройках ser2net во вкладке Settings выставляем как на скриншоте 
 ![image](https://user-images.githubusercontent.com/64090632/208483562-4ef6f15f-bb59-498a-863a-7e45a1f88743.png)
 
 5) В настройках ser2net во вкладке Proxies удаляем все дублирующиеся настройки путем нажатия на Delete и оставляем только это, см. скриншот. Настройки выставляем как на скриншоте. Девайс указываем `/dev/ttymxc1`
