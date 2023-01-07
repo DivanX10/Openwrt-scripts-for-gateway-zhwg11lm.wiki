@@ -58,9 +58,6 @@ USB TTL  =>    Контакты на шлюзе
 
 ![image](https://user-images.githubusercontent.com/64090632/153685070-0f64e152-5984-41b8-920f-6a3bb8bd1939.png)
 
-### Пример правильной загрузки u-boot
-
-[![Watch the video](https://user-images.githubusercontent.com/64090632/153687384-2aceeac1-9e9d-41ad-9b0f-2d82631ff73b.jpg)](https://user-images.githubusercontent.com/64090632/153687254-abc1e4d3-c8f9-439c-a5c2-c038d9eacf02.mp4) 
 
 ***
 
@@ -115,10 +112,6 @@ USB TTL  =>    Контакты на шлюзе
 
 > Важно! Шлюз не перезагружать. Если все таки перезагрузили, то повторите процедуру сначала
 
-### Смотрим краткое видео, это поможет вам понять как это должно работать
-
-[![Watch the video](https://user-images.githubusercontent.com/64090632/153683074-6efaccf0-c8b3-456d-9cc4-b6bcc4200725.jpg)](https://user-images.githubusercontent.com/64090632/153681658-25fcfd13-1437-4ffd-8ac6-d77b380a4982.mp4)
-  
 </details>
 
 
@@ -127,8 +120,6 @@ USB TTL  =>    Контакты на шлюзе
 
 
 **7)** Подключившись к точке доступа OpenWRT, в браузере вводим IP адрес 192.168.11.1. Далее смотрим видео инструкцию как загрузить `openwrt-ath79-nand-perenio-peacg01-access-point-squashfs-sysupgrade_v.0.1.bin`. Ждем терпеливо когда установится прошивка. Во время перепрошивки будет гореть один светодиод, а когда прошивка будет установлена успешно, то на шлюзе заморгает второй светодиод. По умолчанию точка доступа OpenWRT выключена. Чтобы ее включить, необходимо пролистать в самый низ, в раздел **Справочник** и найти **Не появляется точка доступа OpenWRT**
-
-[![Watch the video](https://user-images.githubusercontent.com/64090632/153689371-81fe6684-9a00-4ad5-9c2a-0a0f6b5080da.jpg)](https://user-images.githubusercontent.com/64090632/153689145-75c931f7-ca92-4c5d-af46-e0ddac2a26c7.mp4) 
 
 
 ***
