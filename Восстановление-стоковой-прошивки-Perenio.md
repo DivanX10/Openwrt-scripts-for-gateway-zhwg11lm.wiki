@@ -1,5 +1,3 @@
-Восстановление стоковой прошивки PERENIO
-
 1. Выполняем первые 5 шагов из этой инструкции: https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Ставим-OpenWRT-на-шлюз-Perenio-PEACG01
 2. На 4-ом шаге вместо файла 0201A8C0.img кладем файлы бекапа раздела mtd0(kernel) и mtd1(root) в папку  Tftpd32 или Tftpd64. Файлы mtd0(kernel) и mtd1 (root) должны иметь название kernel.bin и root.bin соответственно
 3. По окончании 5-го шага в терминале будет ath>
