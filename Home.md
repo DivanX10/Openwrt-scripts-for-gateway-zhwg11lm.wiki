@@ -127,6 +127,7 @@
 
 
 * [Ставим OpenWRT на шлюз Perenio PEACG01](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Ставим-OpenWRT-на-шлюз-Perenio-PEACG01)
+* [Восстановление стоковой прошивки PERENIO](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Восстановление-стоковой-прошивки-PERENIO)
 * [Настройка NTP сервера для локальной сети](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Настройка-NTP-сервера-для-локальной-сети)
 * [Home Assistant. Как настроить zigbee2mqtt для работы с Perenio PEACG01?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Home-Assistant.-Как-настроить-zigbee2mqtt-для-работы-с-Perenio-PEACG01%3F)
 * [Home Assistant. Как настроить ZHA для работы с Perenio PEACG01?](https://github.com/DivanX10/Openwrt-scripts-for-gateway-zhwg11lm/wiki/Home-Assistant.-Как-настроить-ZHA-для-работы-с-Perenio-PEACG01%3F)
